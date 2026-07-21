@@ -1,0 +1,1789 @@
+{
+  "level": "H",
+  "paper": "specimen",
+  "question_count": 16,
+  "subquestion_count": 48,
+  "index": {
+    "questions": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9,
+      "11": 10,
+      "12": 11,
+      "13": 12,
+      "14": 13,
+      "15": 14,
+      "16": 15
+    },
+    "subquestions": {
+      "1(a)": {
+        "question_index": 0,
+        "subquestion_index": 0
+      },
+      "1(b)": {
+        "question_index": 0,
+        "subquestion_index": 1
+      },
+      "2(a)": {
+        "question_index": 1,
+        "subquestion_index": 0
+      },
+      "2(b)": {
+        "question_index": 1,
+        "subquestion_index": 1
+      },
+      "3": {
+        "question_index": 2,
+        "subquestion_index": 0
+      },
+      "4": {
+        "question_index": 3,
+        "subquestion_index": 0
+      },
+      "5": {
+        "question_index": 4,
+        "subquestion_index": 0
+      },
+      "6(a)(i)": {
+        "question_index": 5,
+        "subquestion_index": 0
+      },
+      "6(a)(ii)": {
+        "question_index": 5,
+        "subquestion_index": 1
+      },
+      "6(b)": {
+        "question_index": 5,
+        "subquestion_index": 2
+      },
+      "6(c)": {
+        "question_index": 5,
+        "subquestion_index": 3
+      },
+      "6(d)": {
+        "question_index": 5,
+        "subquestion_index": 4
+      },
+      "7(a)": {
+        "question_index": 6,
+        "subquestion_index": 0
+      },
+      "7(b)": {
+        "question_index": 6,
+        "subquestion_index": 1
+      },
+      "7(c)": {
+        "question_index": 6,
+        "subquestion_index": 2
+      },
+      "7(d)(i)": {
+        "question_index": 6,
+        "subquestion_index": 3
+      },
+      "7(d)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 4
+      },
+      "7(d)(iii)": {
+        "question_index": 6,
+        "subquestion_index": 5
+      },
+      "7(e)": {
+        "question_index": 6,
+        "subquestion_index": 6
+      },
+      "8(a)": {
+        "question_index": 7,
+        "subquestion_index": 0
+      },
+      "8(b)": {
+        "question_index": 7,
+        "subquestion_index": 1
+      },
+      "8(c)(i)": {
+        "question_index": 7,
+        "subquestion_index": 2
+      },
+      "8(c)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 3
+      },
+      "8(c)(iii)": {
+        "question_index": 7,
+        "subquestion_index": 4
+      },
+      "8(d)": {
+        "question_index": 7,
+        "subquestion_index": 5
+      },
+      "9": {
+        "question_index": 8,
+        "subquestion_index": 0
+      },
+      "10": {
+        "question_index": 9,
+        "subquestion_index": 0
+      },
+      "11(a)": {
+        "question_index": 10,
+        "subquestion_index": 0
+      },
+      "11(b)": {
+        "question_index": 10,
+        "subquestion_index": 1
+      },
+      "11(c)": {
+        "question_index": 10,
+        "subquestion_index": 2
+      },
+      "11(d)": {
+        "question_index": 10,
+        "subquestion_index": 3
+      },
+      "12(a)": {
+        "question_index": 11,
+        "subquestion_index": 0
+      },
+      "12(b)": {
+        "question_index": 11,
+        "subquestion_index": 1
+      },
+      "12(c)": {
+        "question_index": 11,
+        "subquestion_index": 2
+      },
+      "13(a)": {
+        "question_index": 12,
+        "subquestion_index": 0
+      },
+      "13(b)": {
+        "question_index": 12,
+        "subquestion_index": 1
+      },
+      "14": {
+        "question_index": 13,
+        "subquestion_index": 0
+      },
+      "15(a)(i)": {
+        "question_index": 14,
+        "subquestion_index": 0
+      },
+      "15(a)(ii)": {
+        "question_index": 14,
+        "subquestion_index": 1
+      },
+      "15(b)(i)": {
+        "question_index": 14,
+        "subquestion_index": 2
+      },
+      "15(b)(ii)": {
+        "question_index": 14,
+        "subquestion_index": 3
+      },
+      "15(c)": {
+        "question_index": 14,
+        "subquestion_index": 4
+      },
+      "15(d)": {
+        "question_index": 14,
+        "subquestion_index": 5
+      },
+      "16(a)": {
+        "question_index": 15,
+        "subquestion_index": 0
+      },
+      "16(b)": {
+        "question_index": 15,
+        "subquestion_index": 1
+      },
+      "16(c)": {
+        "question_index": 15,
+        "subquestion_index": 2
+      },
+      "16(d)(i)": {
+        "question_index": 15,
+        "subquestion_index": 3
+      },
+      "16(d)(ii)": {
+        "question_index": 15,
+        "subquestion_index": 4
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "1",
+      "question_number": 1,
+      "question_context": "Two\u2019s complement can be used to represent positive and negative integers.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["1(a)", "1(b)"],
+      "qp_top": {
+        "page": 2,
+        "top": 16
+      },
+      "subquestions": [
+        {
+          "question_id": "1(a)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 16,
+              "bottom": 38
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 38,
+              "top": 15,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "1111 0111",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Data representation",
+          "description": "Convert a negative denary integer into 8-bit two's complement representation.",
+          "context": "",
+          "question_text": "Convert the denary number \u22129 into 8-bit two\u2019s complement.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "1(b)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 37,
+              "bottom": 57
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 38,
+              "top": 18,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "-128 to 127\nOR\n-2^7 to 2^7 - 1",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Data representation",
+          "description": "State the range of denary values that can be represented using 8-bit two's complement.",
+          "context": "",
+          "question_text": "State the range of denary values that can be represented using 8-bit two\u2019s complement.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "2",
+      "question_number": 2,
+      "question_context": "Increasing clock speed is one method of improving processor performance.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["2(a)", "2(b)"],
+      "qp_top": {
+        "page": 2,
+        "top": 56
+      },
+      "subquestions": [
+        {
+          "question_id": "2(a)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 56,
+              "bottom": 68
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 38,
+              "top": 26,
+              "bottom": 35
+            }
+          ],
+          "expected_response": "\u2022 increase the number of cores\n\u2022 increase width of data bus\n\u2022 add cache/increase cache\n\u2022 any other valid response",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for any one bullet.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Computer structure",
+          "description": "Identify a method of improving processor performance other than increasing clock speed.",
+          "context": "",
+          "question_text": "State one other method of improving processor performance.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 67,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 38,
+              "top": 34,
+              "bottom": 48
+            }
+          ],
+          "expected_response": "Matching explanation:\n\u2022 multiple instructions simultaneously\n\u2022 more bits transferred in a single operation\n\u2022 reduces number of accesses to slower main memory\n\u2022 any other valid response",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for bullet that matches method stated in part (a). Do not award the mark for increasing clock speed as it is in the stem.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Computer structure",
+          "description": "Explain how the identified method improves the performance of the computer system.",
+          "context": "",
+          "question_text": "Explain how your answer to part (a) improves performance.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "3",
+      "question_number": 3,
+      "question_context": "Intelligent systems are used in vehicles to provide various benefits, including environmental improvements.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["3"],
+      "qp_top": {
+        "page": 3,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "3",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 7,
+              "bottom": 32
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 38,
+              "top": 47,
+              "bottom": 86
+            }
+          ],
+          "expected_response": "\u2022 autonomous driving (1) is more fuel efficient due to system controlling accelerating/decelerating and detecting/anticipating braking (1)\n\u2022 intelligent route planning (1) reduces driving time by monitoring external factors such as accidents/volume of traffic which reduces fuel consumption (1)\n\u2022 tracking parking (1) reduces driving time searching for space and therefore fuel consumption (1)\n\u2022 engine management system (1) optimises engine efficiency reducing fuel consumption (1)\n\u2022 intelligent road traffic management systems (1) adjusting speed limits to optimise traffic flow reducing fuel consumption (1)\n\u2022 any other valid response",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for feature and 1 mark for justification related to fuel.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Environmental impact",
+          "description": "Describe an intelligent system used in vehicles and justify its benefit to the environment.",
+          "context": "",
+          "question_text": "Describe an intelligent system used on a car journey that is beneficial for the environment. Justify your answer.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "4",
+      "question_number": 4,
+      "question_context": "A software development project can be progressed using an agile methodology or an iterative development process.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["4"],
+      "qp_top": {
+        "page": 3,
+        "top": 32
+      },
+      "subquestions": [
+        {
+          "question_id": "4",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 32,
+              "bottom": 66
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 39,
+              "top": 9,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "\u2022 Communication/feedback between client and developer occurs throughout the process\n\u2022 Prototypes/software available (for review)\n\u2022 Repeated testing/evaluation\n\u2022 Reduced documentation\n\u2022 Communication within the development team",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for each bullet. Maximum 2 marks.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Development methodologies",
+          "description": "Describe two advantages of using agile methodologies compared to iterative development processes.",
+          "context": "",
+          "question_text": "Describe two advantages of the agile methodology when compared to iterative.",
+          "answer_template_md": "Advantage 1 <input (1)>\nAdvantage 2 <input (2)>",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "5",
+      "question_number": 5,
+      "question_context": "A check digit is the number at the end of a series of characters that can confirm that something is correct.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["5"],
+      "qp_top": {
+        "page": 4,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "5",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 7,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 39,
+              "top": 26,
+              "bottom": 41
+            }
+          ],
+          "expected_response": "\u2022 Initialise and update total\n\u2022 Loop for length of password and get ASCII value of current character\n\u2022 Use of mod 11 to get remainder\n\u2022 Concatenate remainder to original password",
+          "max_mark": 4,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design an algorithm using pseudocode or structure diagrams to generate a check digit for a password.",
+          "context": "A program is to be written to add a check digit to a user\u2019s password. The password is input and then the program totals the ASCII values of all the characters, divides the total by 11 and calculates the remainder. This remainder is then attached to the original password as a check digit. For example, for the password \u2018Fox\u2019:\n\n| Character | ASCII Value |\n|---|---|\n| F | 70 |\n| o | 111 |\n| x | 120 |\n| Total | 301 |\n| | 301/11 = 27 remainder 4 |\n\nThe updated password is \u2018Fox4\u2019.",
+          "question_text": "Using a recognised design technique, design an algorithm that would create the updated password.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Input: password\n' - Process: total ASCII values, divide by 11, calculate remainder\n' - Output: updated password (original password + remainder)\n' Design the algorithm below:\n<input>\n@enduml",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "6",
+      "question_number": 6,
+      "question_context": "An athletics competition between different clubs includes four throwing events: shot put, discus, hammer, and javelin. Results for each competitor are stored in a CSV file and processed by a program.",
+      "subquestion_count": 5,
+      "subquestion_ids": ["6(a)(i)", "6(a)(ii)", "6(b)", "6(c)", "6(d)"],
+      "qp_top": {
+        "page": 5,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "6(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 7,
+              "bottom": 58
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 40,
+              "top": 9,
+              "bottom": 80
+            }
+          ],
+          "expected_response": "\u2022 record structure with name\n\u2022 four fields specified\n\nExample Answers:\nSQARL\nRECORD competitorData IS (\nSTRING name, STRING club,\nSTRING event, REAL\ndistance)\n\nVB\nPrivate/Public/Structure\nType competitorData\nname as string\nclub as string\nevent as string\ndistance as single\nEND TYPE\n\nLivecode\nGlobal CompetitorDATA\nPut empty into CompetitorData[1][name]\nPut empty into CompetitorData[1][club]\nPut empty into CompetitorData[1][event]\nPut empty into CompetitorData[1][distance]\n\nPython Class method\nclass Competitor ():\ndef __init__(self):\nself.name = \"\"\nself.club = \"\"\nself.event = \"\"\nself.distance = 0.0\n\nPython Dataclass method\nClass Competitor:\nname: str = \"\"\nclub: str = \"\"\nevent: str = \"\"\ndistance: float = 0.0",
+          "max_mark": 2,
+          "additional_guidance": "Record structure could be Type, Structure, Class, Named Tuple, Record name IS",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (data types and structures)",
+          "description": "Define a suitable record structure to store data extracted from a CSV file.",
+          "context": "The result for each competitor is stored in a CSV file. The file stores the competitor\u2019s name, club, event name and distance thrown in metres. \n\nA sample of the data is shown below.\n\n\"\"\"text\nF Dean,Rothesay Rovers,Discus,58.04\nJ Smith,Hawick Harriers,Shot Put,17.23\nK Singh,Rothesay Rovers,Javelin,71.75\n...\n\"\"\"\n\nThe data from the file is imported into an array of records.",
+          "question_text": "Using a programming language of your choice, define a suitable data structure to store the data.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "6(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 57,
+              "bottom": 83
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 41,
+              "top": 9,
+              "bottom": 30
+            }
+          ],
+          "expected_response": "\u2022 array structure\n\u2022 using data type created in (i)\n\nExample answers:\nPython\ncompetitors=[datatype_a() for x in range (800)]\n\nVB\nDIM competitors(799) AS datatype_a\n\nLivecode\nSet the data of EventData to CompetitorData",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (data types and structures)",
+          "description": "Declare an array of records variable capable of storing a specific number of results.",
+          "context": "The CSV file contains 800 results.",
+          "question_text": "Using a programming language of your choice, declare a variable that can store the data for the 800 results. Your answer should include the data structure from part (i).",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)(i)"]
+        },
+        {
+          "question_id": "6(b)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 7,
+              "bottom": 91
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 41,
+              "top": 29,
+              "bottom": 46
+            }
+          ],
+          "expected_response": "\u2022 open and close file\n\u2022 loop traversing the array with termination\n\u2022 IF with condition event=\u201cJavelin\u201d\n\u2022 AND condition distance>=70\n\u2022 writing name and club to file\n\nExample answer:\nOpen file\nLoop for all 800/to end of array\n If event=\u201cJavelin\u201d AND distance>=70 then\n Write name, club to file\nEnd if\nEnd loop\nClose file",
+          "max_mark": 5,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design an algorithm using a recognised technique to create a file based on specific search criteria.",
+          "context": "In order to qualify for the javelin final, a competitor must throw a distance of 70 metres or more.\n\nThe event organisers would like the program to create a file with the name and club of all the competitors who have qualified for the javelin final.",
+          "question_text": "Using a recognised design technique, design an algorithm that would create this file.",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)(i)"]
+        },
+        {
+          "question_id": "6(c)",
+          "qp_bounds": [
+            {
+              "page": 7,
+              "top": 4,
+              "bottom": 88
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 42,
+              "top": 9,
+              "bottom": 91
+            }
+          ],
+          "expected_response": "\u2022 ask for searchName/searchEvent and their use in the IF statement\n\u2022 loop that traverses correctly with termination\nIF condition with:\n\u2022 correct use of array variable\n\u2022 comparison of current name and event fields to targets\n\u2022 display if found with correctly concatenated message\n\u2022 display if not found using any suitable flag, for example -1 or found is false\n\nExample answers:\nRECEIVE searchName FROM KEYBOARD\nRECEIVE searchEVENT FROM KEYBOARD\nDECLARE found INITIALLY false\nSET counter TO -1\nREPEAT\n counter=counter+1\n IF searchName=competitors[counter].name AND searchEvent=searchName=competitors[counter].event then\n SET found TO true\n END IF\nUNTIL found=true OR counter=799\nIF found =true THEN\n SEND competitors[counter].name & \" threw \" &competitors[counter].distance & \" in the \" & competitors[counter].event TO DISPLAY\nELSE\n SEND \" Competitor not found \" TO DISPLAY\nEND IF\n\nUsing a fixed loop:\nRECEIVE searchName FROM KEYBOARD\nRECEIVE searchEVENT FROM KEYBOARD\nDECLARE found INITIALLY false\nFOR index FROM 0 TO 799 DO\n IF searchName=competitors[index].name AND searchEvent=competitors[index].event then\n SEND competitors[index].name & \" threw \" & competitors[index].distance & \" in the \" & competitors[index].event TO DISPLAY\n SET found TO true\n END IF\nEND FOR\nIF found =false THEN\nSEND \u2018Competitor not found\u2019 TO DISPLAY\nEND IF",
+          "max_mark": 6,
+          "additional_guidance": "Candidates\u2019 solutions will vary in terms of efficiency but marks are awarded for any correct implementation.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "Write code to search an array of records and display specific fields or a 'not found' message.",
+          "context": "The event organisers would like to be able to display the distance thrown by a competitor in a particular event.",
+          "question_text": "Using a programming language of your choice, write code that:\n- asks for the name of a competitor and the event\n- displays the competitor name, distance and event, for example \u2018J Smith threw 17.23 in the Shot Put\u2019 or displays the message \u2018Competitor not found\u2019.\n\nYour answer should make use of the data structure defined in part (a).",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)(i)", "Q6(a)(ii)"]
+        },
+        {
+          "question_id": "6(d)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 7,
+              "bottom": 32
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 43,
+              "top": 9,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "\u2022 Unauthorised access\n\u2022 Intent to commit (a further) offence\n\u2022 Unauthorised modification",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for each bullet. Maximum 2 marks.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Security risks and precautions",
+          "description": "Identify breaches of the Computer Misuse Act related to unauthorized access and modification of files.",
+          "context": "A participant manages to access the file and change their own score.",
+          "question_text": "State two ways in which the participant has breached the Computer Misuse Act.",
+          "answer_template_md": "<input (1)>\n<input (2)>",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "7",
+      "question_number": 7,
+      "question_context": "An app uses three selected letters from a user's password to help identify a user when logging in. The system follows a top-level design to handle password retrieval, position generation, and verification.",
+      "subquestion_count": 7,
+      "subquestion_ids": ["7(a)", "7(b)", "7(c)", "7(d)(i)", "7(d)(ii)", "7(d)(iii)", "7(e)"],
+      "qp_top": {
+        "page": 9,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "7(a)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 7,
+              "bottom": 67
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 9,
+              "bottom": 15
+            }
+          ],
+          "expected_response": "STEP 2 IN: password\nSTEP 3 IN: randPos1, randPos2, randPos3, password",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for each step",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Complete a table showing the data flow between steps in a top-level design.",
+          "context": "\"\"\"text\nAn example of the login prompt is shown below:\n\nPlease enter the letters requested from your password.\nFor example, if your password was \"London\" and you are asked for letters 1, 3 and 5 then you should enter L, n, o\n\n| Letter 1 | Letter 3 | Letter 5 |\n|---|---|---|\n| * | * | * |\n\nThe top-level design for this part of the program is shown below.\n1. Ask user for username and find password.\n2. Generate three random positions within length of password.\n3. Ask user for letters at generated random positions and check for a match.\n\"\"\"",
+          "question_text": "Complete the table below to show the missing data flow in steps 2 and 3.",
+          "answer_template_md": "| Step | IN/OUT | Data Flow |\n|---|---|---|\n| 1 | IN | |\n| | OUT | password |\n| 2 | IN | <input (1)> |\n| | OUT | randPos1, randPos2, randPos3 |\n| 3 | IN | <input (2)> |\n| | OUT | valid |",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(b)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 66,
+              "bottom": 82
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 15,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "Returns a value",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "Explain why a function is more appropriate than a procedure based on data flow requirements.",
+          "context": "",
+          "question_text": "By considering the data flow in part (a), explain why it would be appropriate to make use of a function rather than a procedure for step 3.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(a)"]
+        },
+        {
+          "question_id": "7(c)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 7,
+              "bottom": 26
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 17,
+              "bottom": 28
+            }
+          ],
+          "expected_response": "The data flow informs parameter passing.",
+          "max_mark": 1,
+          "additional_guidance": "The mark is for identifying the relationship to parameter passing. Candidates that use actual or formal incorrectly here should not be penalised as part (d) assesses the use of formal and actual parameters.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Explain the importance of data flow in a design when implementing modular code.",
+          "context": "",
+          "question_text": "Explain why the programmer refers to the data flow in the top-level design when implementing the code for the program.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 7,
+              "bottom": 49
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 27,
+              "bottom": 39
+            }
+          ],
+          "expected_response": "\u2022 correct identification of any formal parameter\n\u2022 corresponding actual parameter\n\n| Formal | Actual |\n|---|---|\n| word | password |\n| first | ranPos1 |\n| second | ranPos2 |\n| third | ranPos3 |",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "Identify a formal parameter and its associated actual parameter from given sub-program code.",
+          "context": "\"\"\"text\nThe code for step 2 is shown below.\n\n...\nLine 45 PROCEDURE getLetters (STRING word, INTEGER first, INTEGER second, INTEGER third)\nLine 46 DECLARE wordLength AS INTEGER INITIALLY length(word)\nLine 47 SET first TO <random number from 1 to wordLength>\nLine 48 SET second TO <random number from 1 to wordLength>\nLine 49 SET third TO <random number from 1 to wordLength>\nLine 50 END PROCEDURE\n...\nLine 60 getLetters(password, randPos1, randPos2, randPos3)\n...\n\nFormal and actual parameters are used in the code above.\n\"\"\"",
+          "question_text": "Identify one formal parameter and its associated actual parameter.",
+          "answer_template_md": "Formal parameter <input (1)>\nActual parameter <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 48,
+              "bottom": 58
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 38,
+              "bottom": 43
+            }
+          ],
+          "expected_response": "Local / only in the getLetters sub program",
+          "max_mark": 1,
+          "additional_guidance": "Award mark if candidate references appropriate line numbers.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "State the scope of a variable declared within a specific sub-program.",
+          "context": "",
+          "question_text": "State the scope of the variable wordLength.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(d)(i)"]
+        },
+        {
+          "question_id": "7(d)(iii)",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 57,
+              "bottom": 82
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 42,
+              "bottom": 48
+            }
+          ],
+          "expected_response": "\u2022 use of conditional loop\n\u2022 use of comparison to number(s) already generated",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "Describe how to alter a sub-program to ensure it generates unique random values.",
+          "context": "\"\"\"text\nDuring testing it was found that users were asked for duplicate letters, for example asking for letters 1, 1 and 7 of their password.\n\"\"\"",
+          "question_text": "Describe how the procedure could be altered to ensure three different letters are requested from the user.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(d)(i)"]
+        },
+        {
+          "question_id": "7(e)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 7,
+              "bottom": 27
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 44,
+              "top": 48,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "\u2022 A public key is used to encrypt data.\n\u2022 A private key is used to decrypt data.",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Computer systems",
+          "course_subsection": "Security risks and precautions",
+          "description": "Describe the roles of public and private keys in the secure transmission of data via encryption.",
+          "context": "\"\"\"text\nUsers log into the app and details are transferred securely.\n\"\"\"",
+          "question_text": "Describe the role of public and private keys when transferring secure data.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "8",
+      "question_number": 8,
+      "question_context": "JustDine is developing a smartphone app to allow users to identify restaurants based on food type and city. The app stores name, city, type of food, and rating for each restaurant and provides search and display features.",
+      "subquestion_count": 6,
+      "subquestion_ids": ["8(a)", "8(b)", "8(c)(i)", "8(c)(ii)", "8(c)(iii)", "8(d)"],
+      "qp_top": {
+        "page": 13,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "8(a)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 7,
+              "bottom": 82
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 9,
+              "bottom": 15
+            }
+          ],
+          "expected_response": "\u2022 count number of matching restaurants\n\u2022 find highest rated restaurant",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Analysis",
+          "description": "Identify and describe software processes required to meet specified functional requirements.",
+          "context": "Features of the app:\n* users can enter the type of food and city\n* displays the number of matching restaurants\n* displays the name and rating of the highest rated matching restaurant.\n\nThe user interface for the app is shown below.\n\n\"\"\"plantuml\n@startuml\nrectangle \"Smartphone App Interface\" {\n  label \"JustDine\"\n  label \"Type of Food: [ Vegan ]\"\n  label \"City: [ Aberdeen ]\"\n  [Submit]\n  rectangle \"Output Area\" {\n    label \"There are 3 vegan restaurants in Aberdeen\"\n    label \"The highest rated vegan restaurant in Aberdeen\"\n    label \"is Leaves & Green with a rating of 4.51 out of 5\"\n  }\n}\n@enduml\n\"\"\"\n\nDuring analysis the inputs, processes and outputs were identified.",
+          "question_text": "Describe two processes.",
+          "answer_template_md": "1. <input (1)>\n2. <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(b)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 7,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 15,
+              "bottom": 29
+            }
+          ],
+          "expected_response": "\u2022 initialising total and incrementing total by 1\n\u2022 loop that traverses array with termination\nIF statement with\n\u2022 condition for food type AND\n\u2022 condition for city",
+          "max_mark": 4,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design an algorithm using a recognized technique to count matching records across parallel arrays.",
+          "context": "Details for registered restaurants are stored in four parallel 1-D arrays:\n* restaurantName\n* foodType\n* city\n* rating",
+          "question_text": "Using a recognised design technique, design an algorithm that would count the number of restaurants that match the user\u2019s food type and city.",
+          "answer_template_md": "@startuml\n' Assets:\n' - restaurantName array\n' - foodType array\n' - city array\n' - rating array\n' - target food type\n' - target city\n' - match count\n' Design the algorithm below:\n<input>\n@enduml",
+          "extra_context": ["Q8(a)"]
+        },
+        {
+          "question_id": "8(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 4,
+              "bottom": 72
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 28,
+              "bottom": 35
+            }
+          ],
+          "expected_response": "\u2022 A=4.12\n\u2022 B=4.99\n\u2022 C=false",
+          "max_mark": 3,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Testing",
+          "description": "Identify missing values in a trace table used for testing a specific function.",
+          "context": "The following function is to be used to find the highest rating for a restaurant. During testing it is found that this code contains an error.\n\n\"\"\"text\n...\nLine 26 FUNCTION findMax (ARRAY OF REAL list) RETURNS REAL\nLine 27 DECLARE upper INITIALLY length(list) -1\nLine 28 DECLARE highest INITIALLY list[0]\nLine 29 FOR index FROM 1 TO upper DO\nLine 30 IF highest > list[index] THEN\nLine 31 SET highest TO list[index]\nLine 32 END IF\nLine 33 END FOR\nLine 34 RETURN highest\nLine 35 END FUNCTION\n...\n\"\"\"\n\nA trace table is used when the function is tested with the following values [4.51, 4.12, 4.99].\n\n| Line Number | index | list [index] | highest | highest > list [index] |\n|---|---|---|---|---|\n| ... | | | | |\n| 28 | | | 4.51 | |\n| 29 | 1 | | | |\n| 30 | | 4.12 | 4.51 | true |\n| 31 | | | A | |\n| 29 | 2 | | | |\n| 30 | | B | 4.12 | C |\n| 34 | | | 4.12 | |",
+          "question_text": "Identify the missing values A, B and C.",
+          "answer_template_md": "A: <input (1)>\nB: <input (2)>\nC: <input (3)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 71,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 34,
+              "bottom": 47
+            }
+          ],
+          "expected_response": "\u2022 a breakpoint will halt execution of the code at a predefined point (various line numbers are suitable)\n\u2022 then the values of variable can be inspected to compare with trace table values/expected values",
+          "max_mark": 2,
+          "additional_guidance": "Award second mark if candidates refer to stepping through the code to compare with trace table values as this is another expression of second bullet point.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Testing",
+          "description": "Describe how a breakpoint can be used to debug code and verify variable values.",
+          "context": "A trace table is used when the function is tested.",
+          "question_text": "Describe how a breakpoint could be used to check the values in the trace table.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(c)(i)"]
+        },
+        {
+          "question_id": "8(c)(iii)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 8,
+              "bottom": 25
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 46,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "Change > to <\nOR\nswap highest and list[index]",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Testing",
+          "description": "Identify and describe the correction for a logic error found in a find-maximum algorithm.",
+          "context": "During testing it is found that this code contains an error.",
+          "question_text": "Describe how the error in this code can be corrected.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(c)(i)"]
+        },
+        {
+          "question_id": "8(d)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 24,
+              "bottom": 48
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 45,
+              "top": 55,
+              "bottom": 61
+            }
+          ],
+          "expected_response": "\u2022 function called correctly with parameter\n\u2022 assigning result to myHighest",
+          "max_mark": 2,
+          "additional_guidance": "SET myHighest TO findMax(rating)",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT, AND COMPUTER SYSTEMS",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation (computational constructs)",
+          "description": "Write code to call a function with a parameter and assign the return value to a variable.",
+          "context": "The function findMax in part (c) is used to assign the highest rating from the array rating to the variable myHighest.",
+          "question_text": "Using a programming language of your choice, write the line of code that assigns the highest rating to myHighest.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(c)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "9",
+      "question_number": 9,
+      "question_context": "A relational database is used to store data about the products that a shop sells.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["9"],
+      "qp_top": {
+        "page": 17,
+        "top": 14
+      },
+      "subquestions": [
+        {
+          "question_id": "9",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 14,
+              "bottom": 70
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 46,
+              "top": 12,
+              "bottom": 30
+            }
+          ],
+          "expected_response": "@startuml\nentity Courier {}\nentity Manufacturer {}\nentity Product {}\nentity Category {}\nCourier \"1\" -- \"M\" Manufacturer\nManufacturer \"1\" -- \"M\" Product\nProduct \"M\" -- \"1\" Category\n@enduml",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for each relationship:\n\u2022 Courier \u2013 Manufacturer (1:M)\n\u2022 Manufacturer \u2013 Product (1:M)\n\u2022 Product \u2013 Category (M:1)",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Draw an entity-relationship diagram showing entity names and cardinality for a relational database.",
+          "context": "The database has the following tables.\n\n| Product | Category | Courier | Manufacturer |\n|---|---|---|---|\n| productID<br>name<br>description<br>price<br>categoryName*<br>manufacturerName* | categoryName<br>categoryDescrip<br>currentDiscount | courierID<br>courierName<br>courierAddress<br>courierTelNo | manufacturerName<br>manufacturerAddress<br>manufacturerTelNo<br>courierID* |",
+          "question_text": "Draw an entity\u2011relationship diagram to show the relationships that exist in this database. Your answer should show the entity names and cardinality. Attributes are not required on the diagram.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Product\n' - Category\n' - Courier\n' - Manufacturer\n' Draw the relationships and cardinality below:\n<input>\n@enduml",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "10",
+      "question_number": 10,
+      "question_context": "A database table named Film contains records of movies including their ID, title, release date, run time, and rating. A SQL statement is provided to process and display results from this table.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["10"],
+      "qp_top": {
+        "page": 18,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "10",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 7,
+              "bottom": 74
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 46,
+              "top": 30,
+              "bottom": 44
+            }
+          ],
+          "expected_response": "\u2022 grouping on rating\n\u2022 corresponding values for each rating\n\u2022 sort in descending order\n\n| rating | Longest movie |\n|---|---|\n| PG | 143 |\n| 12A | 130 |\n| 15 | 119 |",
+          "max_mark": 3,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Determine the expected output of an SQL statement using GROUP BY, aggregate functions, and ORDER BY.",
+          "context": "A database table is shown below.\n\nFilm\n| filmID | title | releaseDate | runTime | rating |\n|---|---|---|---|---|\n| SC1 | Spider craze | 01/12/2018 | 117 | 12A |\n| WM1 | Waterman | 21/12/2018 | 143 | PG |\n| IL1 | Isn\u2019t it love | 13/02/2019 | 89 | 12A |\n| BW1 | Battle of the world | 14/02/2019 | 122 | 12A |\n| HT1 | How to train your puppy | 22/02/2019 | 104 | PG |\n| IC2 | Ice cold | 22/02/2019 | 119 | 15 |\n| MB1 | Miss Becca | 03/03/2019 | 104 | 15 |\n| TA1 | The afterlife | 05/03/2019 | 109 | 15 |\n| CD1 | Captain Delsie | 08/03/2019 | 124 | 12A |\n| GB1 | Green band | 12/03/2019 | 130 | 12A |\n\n\"\"\"sql\nSELECT rating, MAX(runTime) AS [Longest movie]\nFROM Film\nGROUP BY rating\nORDER BY MAX(runTime) DESC;\n\"\"\"",
+          "question_text": "Complete the table below showing the expected output from the SQL statement.",
+          "answer_template_md": "| rating | Longest movie |\n|---|---|\n| <input (1)> | <input (2)> |\n| <input (3)> | <input (4)> |\n| <input (5)> | <input (6)> |",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "11",
+      "question_number": 11,
+      "question_context": "A shop uses a relational database to keep track of stock. One of the database tables, named Snack, stores information about products including their names, categories, and inventory details.",
+      "subquestion_count": 4,
+      "subquestion_ids": ["11(a)", "11(b)", "11(c)", "11(d)"],
+      "qp_top": {
+        "page": 19,
+        "top": 6
+      },
+      "subquestions": [
+        {
+          "question_id": "11(a)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 6,
+              "bottom": 64
+            },
+            {
+              "page": 20,
+              "top": 8,
+              "bottom": 56
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 46,
+              "top": 44,
+              "bottom": 84
+            }
+          ],
+          "expected_response": "Field(s) and Calculation(s)\n\u2022 Use of both type and alias [Most Expensive Item]\n\u2022 Maximum aggregate function on the price field\nSearch Criteria\n\u2022 Use of complex condition / wildcard\nGrouping\n\u2022 type\n\nExample answer:\n| Field(s) and calculation(s) | type, MAX(price) AS [Most Expensive Item] |\n|---|---|\n| Tables(s) and query | Snack |\n| Search criteria | WHERE type = \"Multi-bag\" or type=\"Family bag\" |\n| Grouping | type |\n| Sort order | |",
+          "max_mark": 4,
+          "additional_guidance": "Search criteria can also use a wildcard, for example type LIKE \u201c*bag\u201d\nAllow use of % for wildcard.\nAllow use of \u2018maximum\u2019 in the design of a query.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Complete a design for a database query including fields, criteria, grouping, and sort order.",
+          "context": "The table structure for Snack is shown below.\n\n| productID | productName | type | weight | price | stock |\n|---|---|---|---|---|---|\n| 001 | Baked Cheese Snacks | Single | 37.5 | 0.65 | 565 |\n| 002 | Sweet Chilli Flakes | Single | 28 | 0.65 | 300 |\n| 003 | Chicken Crisps | Single | 32.5 | 0.55 | 240 |\n| 004 | Ready Salted Crisps | Single | 30 | 0.58 | 654 |\n| 005 | Cheese Straws | Single | 12 | 0.70 | 120 |\n| 006 | Tomato Puffs | Single | 20 | 0.70 | 400 |\n| 007 | Prawn Cocktail Crisps | Multi-bag | 78.6 | 1.00 | 335 |\n| 008 | Wheat Crunch Crisps | Multi-bag | 138 | 1.00 | 356 |\n| 009 | Assorted Flat Crisps | Multi-bag | 153 | 1.50 | 545 |\n| 010 | Variety Pack | Multi-bag | 150 | 0.56 | 678 |\n| 011 | Salted Pack | Multi-bag | 150 | 1.30 | 614 |\n| 012 | Salted Pretzels | Family bag | 80 | 0.45 | 450 |\n| 013 | Tortilla Chips | Family bag | 200 | 0.46 | 456 |\n| 014 | Aberdeen Angus Crisps | Family bag | 225 | 1.89 | 684 |\n| 015 | Salt and Pepper Shakes | Family bag | 150 | 0.99 | 600 |\n\nTarget query output:\n\n| type | Most Expensive Item |\n|---|---|\n| Multi-bag | 1.50 |\n| Family bag | 1.89 |",
+          "question_text": "Design a query to display the most expensive multi-bag and family bag as shown below.",
+          "answer_template_md": "| Field(s) and calculation(s) | <input (1)> |\n|---|---|\n| Tables(s) and query | Snack |\n| Search criteria | <input (2)> |\n| Grouping | <input (3)> |\n| Sort order | <input (4)> |",
+          "extra_context": null
+        },
+        {
+          "question_id": "11(b)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 55,
+              "bottom": 87
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 47,
+              "top": 9,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "\u2022 UPDATE Snack table\n\u2022 SET price to new value (price*0.5 OR price/2)\n\u2022 WHERE criteria based on stock level\n\nExample answer:\nUPDATE Snack\nSET price = 0.5*price\nWHERE stock > 500",
+          "max_mark": 3,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write an SQL UPDATE statement to modify field values based on specific criteria.",
+          "context": "The manager wants to half the price of all products with stock levels of more than 500.",
+          "question_text": "Write the SQL statement that would make these changes.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(a)"]
+        },
+        {
+          "question_id": "11(c)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 7,
+              "bottom": 58
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 47,
+              "top": 18,
+              "bottom": 30
+            }
+          ],
+          "expected_response": "\u2022 SELECT clause with type and SUM(stock)\n\u2022 Alias as [Total Stock] with FROM and GROUP BY unchanged\n\u2022 ORDER BY with sum(stock) in descending order\n\nExample answer:\nSELECT type, sum(stock) AS [Total Stock]\nFROM Snack\nGROUP BY type\nORDER BY sum(stock) DESC",
+          "max_mark": 3,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Correct an SQL SELECT statement to properly use aggregate functions and aliases.",
+          "context": "A query is written to display the total amount of stock for each type of snack. The expected ordered output is shown below.\n\n| type | Total Stock |\n|---|---|\n| Multi-bag | 2528 |\n| Single | 2279 |\n| Family bag | 2190 |\n\nWhen the SQL statement below is tested the actual output does not match the expected output.\n\n\"\"\"sql\nSELECT type, COUNT(stock)\nFROM Snack\nGROUP BY type;\n\"\"\"",
+          "question_text": "Re-write the SQL statement to produce the expected output.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(a)"]
+        },
+        {
+          "question_id": "11(d)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 57,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 47,
+              "top": 29,
+              "bottom": 53
+            }
+          ],
+          "expected_response": "\u2022 DELETE FROM Snack\n\u2022 WHERE criteria on product name uses both wildcards\n\nExample answers:\nDELETE FROM Snack\nWHERE productName LIKE \"*Salt*\";\n\nDelete FROM Snack\nWHERE productName LIKE \"%Salt%\";",
+          "max_mark": 2,
+          "additional_guidance": "Note \"*salt*\" or \u201c%salt%\u201d is allowed.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write an SQL DELETE statement using wildcards to remove records based on partial string matches.",
+          "context": "The database needs to be updated to remove specific items.",
+          "question_text": "Write the SQL statement to remove all records of snacks that include \u2018Salt\u2019 in any part of their product name.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "12",
+      "question_number": 12,
+      "question_context": "A holiday rental shop rents a range of items to customers. It uses a relational database consisting of three linked tables storing data on items, customers and rentals.",
+      "subquestion_count": 3,
+      "subquestion_ids": ["12(a)", "12(b)", "12(c)"],
+      "qp_top": {
+        "page": 22,
+        "top": 4
+      },
+      "subquestions": [
+        {
+          "question_id": "12(a)",
+          "qp_bounds": [
+            {
+              "page": 22,
+              "top": 4,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 48,
+              "top": 9,
+              "bottom": 15
+            }
+          ],
+          "expected_response": "A customer may rent the same item more than once (which would not be unique).",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Explain the limitations of a specific compound key in ensuring database uniqueness.",
+          "context": "When initially designing the Rental table for this database, the primary key was designed using a compound key of customerID and itemID.\n\n| Rental |\n|---|\n| customerID* |\n| itemID* |\n| startDate |\n| noOfDays |\n\nAn example of the data to be stored in the Rental table is shown below.\n\n| Rental | | | |\n|---|---|---|---|\n| customerID | itemID | startDate | noOfDays |\n| AM974 | CB001 | 26/06/2021 | 14 |\n| AM974 | KB001 | 30/06/2021 | 3 |\n| DR734 | MS003 | 05/07/2021 | 7 |\n| AM974 | RB002 | 30/06/2021 | 3 |\n| JS003 | KB002 | 04/07/2021 | 2 |\n| JS003 | KB002 | 10/07/2021 | 1 |\n| JS003 | RB001 | 04/07/2021 | 2 |\n| KW001 | WH001 | 10/07/2021 | 14 |\n| RB435 | MS003 | 15/07/2021 | 14 |\n| SP234 | CB001 | 02/08/2021 | 7 |\n| DR734 | KB001 | 06/07/2021 | 6 |\n| DR734 | IR001 | 07/07/2021 | 2 |\n| ... | ... | ... | ... |",
+          "question_text": "Explain why a compound key of customerID and itemID would mean that the table is not fit for purpose.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "12(b)",
+          "qp_bounds": [
+            {
+              "page": 23,
+              "top": 6,
+              "bottom": 80
+            },
+            {
+              "page": 24,
+              "top": 8,
+              "bottom": 92
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 48,
+              "top": 15,
+              "bottom": 63
+            }
+          ],
+          "expected_response": "Field(s) and Calculation(s)\n\u2022 Use of three fields customerID, itemType and startDate, and the calculated field (noOfDays * dailyRentalPrice)\nTables\n\u2022 Two tables i.e. Rental, Items\nSearch Criteria\n\u2022 Use of complex condition OR of wildcard for July 2020 dates\nSort order\n\u2022 startDate with correct sort order\n\nExample answer:\n| Field(s) and calculation(s) | customerID, itemType, startDate, (noOfDays * dailyRentalPrice) |\n|---|---|\n| Tables(s) and query | Rental, Item |\n| Search criteria | AND startDate LIKE \"*/07/2020\" OR AND startDate LIKE \"%/07/2020\" (AND Item.itemID = Rental.itemID AND Customer.customerID = Rental.customerID) |\n| Grouping | |\n| Sort order | startDate ASC |",
+          "max_mark": 4,
+          "additional_guidance": "Equi-join not needed in design.\nSearch criteria could be expressed as startDate>=\u201c01/07/2020\u201d AND startDate<=\u201c31/07/2020\u201d\nAllow use of # around date.\nAs SQL defaults to sorting by ascending order, ASCs does not need to be specified.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Design a complex query involving multiple tables, calculated fields, and specific date criteria.",
+          "context": "The Rental table was re\u2011designed with a primary key called rentalID. Extracts from the three tables are shown below.\n\n| Rental | | | | |\n|---|---|---|---|---|\n| rentalID | customerID | itemID | startDate | noOfDays |\n| REN14 | AM232 | EK001 | 01/08/2021 | 14 |\n| REN1 | AM974 | CB001 | 26/06/2021 | 14 |\n| REN2 | AM974 | KB001 | 30/06/2021 | 3 |\n| ... | ... | ... | ... | ... |\n\n| Customer | | | | |\n|---|---|---|---|---|\n| customerID | firstName | surname | hotel | resort |\n| AM232 | Amy | Moore | Esmerelda | Caleta |\n| AM974 | Amy | Moore | Labranda | Jandia |\n| DR734 | Darcia | Rycroft | Arenas | Corralejo |\n| ... | ... | ... | ... | ... |\n\n| Item | | | |\n|---|---|---|---|\n| itemID | itemType | itemModel | dailyRentalPrice |\n| CB001 | Children\u2019s buggy | Basic | \u00a36.00 |\n| CB002 | Children\u2019s buggy | Mid | \u00a37.00 |\n| CB003 | Children\u2019s buggy | Deluxe | \u00a39.00 |\n| EK001 | Kettle | Mid | \u00a34.00 |\n| IR001 | Iron | Mid | \u00a33.00 |\n| KB001 | Kid\u2019s bike | Basic | \u00a314.00 |\n| ... | ... | ... | ... |\n\nA list is required to show details of all rentals with a start date in July 2021. The list should display the calculated rental cost for each rental, as shown below.\n\n| customerID | itemType | startDate | Rental Cost |\n|---|---|---|---|\n| JS001 | Manual wheelchair | 02/07/2021 | \u00a332.00 |\n| JS003 | Road bike | 04/07/2021 | \u00a340.00 |\n| JS003 | Kid\u2019s bike | 04/07/2021 | \u00a330.00 |\n| DR734 | Mobility scooter | 05/07/2021 | \u00a3126.00 |\n| DR734 | Kid\u2019s bike | 06/07/2021 | \u00a384.00 |\n| DR734 | Iron | 07/07/2021 | \u00a36.00 |\n| AM974 | Road bike | 08/07/2021 | \u00a342.00 |\n| KW001 | Manual wheelchair | 10/07/2021 | \u00a3112.00 |\n| JS003 | Kid\u2019s bike | 10/07/2021 | \u00a315.00 |\n| KW001 | Kettle | 12/07/2021 | \u00a348.00 |\n| RB435 | Mobility scooter | 15/07/2021 | \u00a3252.00 |",
+          "question_text": "Design a query to produce this sorted output.",
+          "answer_template_md": "| | |\n|---|---|\n| Field(s) and calculation(s) | <input> |\n| Tables(s) and query | <input> |\n| Search criteria | <input> |\n| Grouping | <input> |\n| Sort order | <input> |",
+          "extra_context": null
+        },
+        {
+          "question_id": "12(c)",
+          "qp_bounds": [
+            {
+              "page": 25,
+              "top": 7,
+              "bottom": 54
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 48,
+              "top": 63,
+              "bottom": 73
+            }
+          ],
+          "expected_response": "\u2022 FROM clause includes Item and MaxRental\n\u2022 WHERE clause is dailyRentalPrice = [Max daily rental]\n\nExample answer:\nSELECT itemType, itemModel\nFROM Item, MaxRental\nWHERE dailyRentalPrice = [Max daily rental];",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete an SQL statement that utilizes the result of a pre-existing query.",
+          "context": "A query was created to display the highest daily rental price. This query was saved as \u2018MaxRental\u2019.\n\n| Max daily rental |\n|---|\n| 23.00 |",
+          "question_text": "Using the \u2018MaxRental\u2019 query, complete the SQL statement below to display the item type and item model of any item matching this highest price.",
+          "answer_template_md": "SELECT itemType, itemModel\n<input>",
+          "extra_context": ["Q12(b)"]
+        }
+      ]
+    },
+    {
+      "question_id": "13",
+      "question_number": 13,
+      "question_context": "The provided HTML and JavaScript code changes the colour of text dynamically when a mouse interaction occurs.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["13(a)", "13(b)"],
+      "qp_top": {
+        "page": 26,
+        "top": 14
+      },
+      "subquestions": [
+        {
+          "question_id": "13(a)",
+          "qp_bounds": [
+            {
+              "page": 26,
+              "top": 14,
+              "bottom": 52
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 49,
+              "top": 12,
+              "bottom": 24
+            }
+          ],
+          "expected_response": "\u2022 Appropriate function name with parameter in brackets and subsequent use of parameter for colour change to black\n\nExample answer:\nfunction displayBlack(my_text)\n{\nmy_text.style.color=\"Black\"\n; }",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (JavaScript)",
+          "description": "Implement a JavaScript function to dynamically change the style property of an HTML element.",
+          "context": "The HTML code and JavaScript function below changes the colour of text when the \nmouse moves over it.\n\n\"\"\"javascript\n<script>\nfunction displayRed(my_text)\n{my_text.style.color='red';}\n</script>\n\n<p onmouseover=\"displayRed(this)\">Sale now on</p>\n\"\"\"",
+          "question_text": "Write an additional JavaScript function to change the colour of Sale now on to black.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "13(b)",
+          "qp_bounds": [
+            {
+              "page": 26,
+              "top": 51,
+              "bottom": 70
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 49,
+              "top": 24,
+              "bottom": 38
+            }
+          ],
+          "expected_response": "\u2022 Add onmouseout event to element\n\u2022 Match function name to name created in part (a)\n\nExample answer:\n<p onmouseover=\"displayRed(this)\" onmouseout=\"displayBlack (this)\" >\nSale now on</p>",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (JavaScript)",
+          "description": "Apply a JavaScript function call to an HTML element using an appropriate mouse event attribute.",
+          "context": "",
+          "question_text": "Re-write the paragraph element to include a call to your function from part (a), so that the text can also be changed to black when the mouse moves away.",
+          "answer_template_md": null,
+          "extra_context": ["Q13(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "14",
+      "question_number": 14,
+      "question_context": "A website developer is implementing CSS properties for several elements including headers, navigation, and logos.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["14"],
+      "qp_top": {
+        "page": 27,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "14",
+          "qp_bounds": [
+            {
+              "page": 27,
+              "top": 7,
+              "bottom": 60
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 49,
+              "top": 38,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "\u2022 Grouping of floorplan and event to width 700px\n\u2022 Grouping gaminglogo and eventlogo to width/height 75 px, float right and margin-right 20 px\n\u2022 Implementing the 10 px margins in any of the grouping selectors\n\nExample answers:\nHeader,nav,footer { margin-left 10px;margin-right: 10px;}\n#gaminglogo,eventlogo { width: 75px; height: 75px; float:right; margin-right: 20px;}\n#event,#floorplans {width: 700px; margin-left: 10px; }\n\nOR\n\nHeader, nav, footer{margin-right:10px}\nHeader, #event, footer, nav, #floorplan{margin-left:10px}\n#gaminglogo, #eventlogo{width:75px; height:75px; float:right; margin-right:20px}\n#floorplan, #event{Width:700px}",
+          "max_mark": 3,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (CSS)",
+          "description": "Refactor CSS code using grouping selectors to improve efficiency and reduce repetition.",
+          "context": "Some CSS properties for a website are implemented as follows:\n\n\"\"\"css\nheader {margin-right:10px; margin-left:10px;}\nnav {margin-right:10px; margin-left:10px;}\n#event {width:700px; margin-left:10px;}\n#gaminglogo {width:75px; height: 75px; float:right; margin-right: 20px;}\n#eventlogo {float:right; width:75px; height:75px; margin-right:20px;}\n#floorplan {margin-left:10px; width:700px;}\nfooter {margin-left:10px; margin-right:10px;}\n\"\"\"",
+          "question_text": "Using grouping selectors to remove any repetition, re\u2011write the code to make it more efficient.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "15",
+      "question_number": 15,
+      "question_context": "Music Tutor is a company that offers music lessons. They are creating a website to advertise the business including a contact form and specific layout styling for their header and images.",
+      "subquestion_count": 6,
+      "subquestion_ids": ["15(a)(i)", "15(a)(ii)", "15(b)(i)", "15(b)(ii)", "15(c)", "15(d)"],
+      "qp_top": {
+        "page": 28,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "15(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 28,
+              "top": 7,
+              "bottom": 82
+            },
+            {
+              "page": 29,
+              "top": 8,
+              "bottom": 17
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 9,
+              "bottom": 14
+            }
+          ],
+          "expected_response": "Submit (button)",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (HTML)",
+          "description": "Identify the missing essential form element required for data submission.",
+          "context": "A 'Contact Us' page will contain a form where customers supply their details and make an enquiry. The HTML code for the form is shown below.\n\n\"\"\"html\n<form>\nName: <br>\n<input type=\"text\" name=\"name\"><br><br>\nEmail Address:<br>\n<input type=\"text\" name=\"email\"><br><br>\nMobile Number:<br>\n<input type=\"text\" name=\"mobile\"><br><br>\nInstrument:<br>\n<select name=\"instrument\" size=\"3\">\n<option value=\"clarinet\">Clarinet</option>\n<option value=\"flute\">Flute</option>\n<option value=\"trumpet\">Trumpet</option>\n<option value=\"tuba\">Tuba</option>\n<option value=\"violin\">Violin</option>\n</select>\n<br><br>\nContact Method:<br>\n<input type=\"radio\" name=\"contact\"\nvalue=\"Phone\">Phone Call<br>\n<input type=\"radio\" name=\"contact\"\nvalue=\"Email\">Email<br>\n<input type=\"radio\" name=\"contact\" value=\"Text\">Text \nMessage<br>\n<br>\nAdditional Comments:<br>\n<input type=\"textarea\" name=\"comments\" rows=\"10\" \ncols=\"30\">\n<br><br>\n</form>\n\"\"\"",
+          "question_text": "State which essential HTML form element is missing from the form.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "15(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 17,
+              "bottom": 26
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 14,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "<input type=\u201csubmit\u201d>",
+          "max_mark": 1,
+          "additional_guidance": "Additional attributes for the input are not required.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (HTML)",
+          "description": "Write the HTML code required to implement a submit button in a web form.",
+          "context": "",
+          "question_text": "Write the additional line of HTML code to add the missing form element.",
+          "answer_template_md": null,
+          "extra_context": ["Q15(a)(i)"]
+        },
+        {
+          "question_id": "15(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 25,
+              "bottom": 41
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 18,
+              "bottom": 23
+            }
+          ],
+          "expected_response": "Checked",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (HTML)",
+          "description": "Identify the HTML attribute used to set a default selection in a radio button group.",
+          "context": "During usability testing of the form, feedback indicated that the preferred default contact method should be email.",
+          "question_text": "State the attribute that should be added to the email option to achieve this.",
+          "answer_template_md": null,
+          "extra_context": ["Q15(a)(i)"]
+        },
+        {
+          "question_id": "15(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 40,
+              "bottom": 56
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 22,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "<select name=\u201dinstrument\u201d size=\u201d3\u201d multiple>",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (HTML)",
+          "description": "Rewrite HTML code to enable multiple selections within a select element.",
+          "context": "A customer wants to select both violin and flute but the form does not allow this.",
+          "question_text": "Re\u2011write the line of HTML code to allow this.",
+          "answer_template_md": null,
+          "extra_context": ["Q15(a)(i)"]
+        },
+        {
+          "question_id": "15(c)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 55,
+              "bottom": 77
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 27,
+              "bottom": 42
+            }
+          ],
+          "expected_response": "\u2022 persona may be that of a non-technical, reading ability, accessibility issue\n\u2022 allows developer to assess/observe/gain feedback on aspects of the website for example navigation, use of form, visual layout etc.",
+          "max_mark": 2,
+          "additional_guidance": "Do not accept young, elderly or age on its own.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Testing",
+          "description": "Describe a suitable persona and explain its role in conducting usability testing.",
+          "context": "A range of personas are used when conducting usability testing of the website.",
+          "question_text": "State one suitable persona and explain why adopting this persona is helpful when conducting usability testing.",
+          "answer_template_md": "Persona: <input (1)>\nExplanation: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "15(d)",
+          "qp_bounds": [
+            {
+              "page": 30,
+              "top": 7,
+              "bottom": 89
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 50,
+              "top": 42,
+              "bottom": 53
+            }
+          ],
+          "expected_response": "\u2022 the heading is a block element\n\u2022 which takes up all of the width of its container element\n\u2022 changing it to an inline element allows the heading and the image to take up the width it requires",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for each bullet Maximum 2 marks",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (CSS)",
+          "description": "Explain the effect of changing an element's display property from block to inline.",
+          "context": "When designing the website the image and heading are to be on the same line as shown below.\n\n| Music tuition since 2006 | [X] |\n|---|---|\n\nThe following HTML and CSS code is used.\n\n\"\"\"html\n<head>\n<style>\nimg {float: right;}\n</style>\n</head>\n<body>\n<h1>Music tuition since 2006 </h1>\n<img src=\"musicnote.jpg\" width = 200>\n...\n\"\"\"\n\nHowever, the image appears on the line beneath the heading, as shown below.\n\n| Music tuition since 2006 |\n|---|\n| [music note image] |\n\nThe following CSS rule is added.\n\n\"\"\"css\nh1 {display: inline;}\n\"\"\"",
+          "question_text": "Explain why the display property of the h1 element had to be changed to achieve this layout.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "16",
+      "question_number": 16,
+      "question_context": "Pranav runs an escape room company that uses a website to promote the different themed escape rooms.",
+      "subquestion_count": 5,
+      "subquestion_ids": ["16(a)", "16(b)", "16(c)", "16(d)(i)", "16(d)(ii)"],
+      "qp_top": {
+        "page": 31,
+        "top": 7
+      },
+      "subquestions": [
+        {
+          "question_id": "16(a)",
+          "qp_bounds": [
+            {
+              "page": 31,
+              "top": 7,
+              "bottom": 68
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 51,
+              "top": 9,
+              "bottom": 22
+            }
+          ],
+          "expected_response": ".eventimage { margin-top: 10px; margin-left: 10px ; margin-right: 20px ;}\nOR\n.eventimage { padding-top: 10px; padding -left: 10px ; padding -right: 20px ;}",
+          "max_mark": 2,
+          "additional_guidance": "All 3 properties for 2 marks. Any 2 properties for 1 mark",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (CSS)",
+          "description": "Complete a CSS rule to set specific margin or padding values for an image.",
+          "context": "Part of the information page of the company\u2019s website is shown below. The image is too close to the top left of the section element. The layout should be as below. The gaps above and to the left of the image are 10 pixels. The gap to the right is 20 pixels.",
+          "question_text": "Complete the appropriate CSS rule for this image.",
+          "answer_template_md": ".eventimage {\n    <input>\n}",
+          "extra_context": null
+        },
+        {
+          "question_id": "16(b)",
+          "qp_bounds": [
+            {
+              "page": 32,
+              "top": 7,
+              "bottom": 79
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 51,
+              "top": 22,
+              "bottom": 62
+            }
+          ],
+          "expected_response": "\u2022 submit button\nAnd\n\u2022 text fields with validation indicated e,g, required or use of * for contact name, email and also with text area for additional information\n\u2022 date with validation, for example date picker or dd/mm/yyyy or similar\n\u2022 numeric field with validation for party size i.e. max 6\n\u2022 radio buttons/select element (drop-down) for game theme",
+          "max_mark": 4,
+          "additional_guidance": "Award 1 mark for submit AND Award 1 mark for each subsequent bullet to a maximum of 3 marks.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Design",
+          "description": "Draw a wireframe for a web form including labels, inputs, and validation indicators.",
+          "context": "Pranav wants to add a new web page with a form where customers can contact his company to enquire about bookings. Customers are required to enter a contact name, email address, date of booking and the party size (max of 6). Customers will have to choose a theme from Amazon Escape, Mayan Mayhem or Aztec Anarchy. They can also provide any additional information.",
+          "question_text": "Draw a suitable wireframe for this form which indicates validation.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Contact name input\n' - Email address input\n' - Date of booking input\n' - Party size input (max of 6)\n' - Theme selection (Amazon Escape, Mayan Mayhem, Aztec Anarchy)\n' - Additional information text area\n' - Submit button\n' - Validation indicators\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "16(c)",
+          "qp_bounds": [
+            {
+              "page": 33,
+              "top": 7,
+              "bottom": 32
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 51,
+              "top": 61,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "\u2022 developer benefit - changes based on feedback can be made by the developer before development or implementation time has been wasted\n\u2022 client benefit - can provide feedback on matching their requirements/fitness for purpose and suggest changes",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Design",
+          "description": "Describe benefits of using low-fidelity prototypes for developers and clients.",
+          "context": "The wireframe is then used to create a low-fidelity prototype.",
+          "question_text": "Describe one benefit for the developer and one benefit for the client of using this low-fidelity prototype.",
+          "answer_template_md": "Developer benefit: <input (1)>\nClient benefit: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "16(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 33,
+              "top": 31,
+              "bottom": 63
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 51,
+              "top": 76,
+              "bottom": 81
+            }
+          ],
+          "expected_response": "nav ul {list-style-type:none}",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (CSS)",
+          "description": "Write a CSS rule to remove default list styling from a navigation element.",
+          "context": "The navigation bar for the website is as shown below. \n\n| * Amazon Escape | Mayan Mayhem | Aztec Anarchy | Contact Us |\n\nThis version of the navigation bar used the code below.\n\n\"\"\"css\nnav {height:35px; background-color: darkgrey}\nnav ul li {float:left;width:150px;text-align:center;}\nnav ul li a {display:block; padding:8px;}\n\"\"\"",
+          "question_text": "Complete the CSS rule to remove the bullet points from the navigation bar.",
+          "answer_template_md": "nav ul {\n    <input>\n}",
+          "extra_context": null
+        },
+        {
+          "question_id": "16(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 33,
+              "top": 62,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 51,
+              "top": 81,
+              "bottom": 90
+            }
+          ],
+          "expected_response": "\u2022 use of the descendant selector\n\u2022 only selects unordered lists within the nav element/doesn\u2019t affect other unordered lists not within a nav element",
+          "max_mark": 2,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation (CSS)",
+          "description": "Explain how descendant selectors are used to target specific elements within a navigation bar.",
+          "context": "The version of the navigation bar used the code provided in part (i).",
+          "question_text": "Explain why the unordered list in the navigation bar will display differently from any other unordered list in the website.",
+          "answer_template_md": null,
+          "extra_context": ["Q16(d)(i)"]
+        }
+      ]
+    }
+  ]
+}

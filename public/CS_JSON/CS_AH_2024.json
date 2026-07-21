@@ -1,0 +1,1654 @@
+{
+  "level": "AH",
+  "paper": "2024",
+  "question_count": 11,
+  "subquestion_count": 45,
+  "index": {
+    "questions": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9,
+      "11": 10
+    },
+    "subquestions": {
+      "1": {
+        "question_index": 0,
+        "subquestion_index": 0
+      },
+      "2(a)": {
+        "question_index": 1,
+        "subquestion_index": 0
+      },
+      "2(b)": {
+        "question_index": 1,
+        "subquestion_index": 1
+      },
+      "3(a)": {
+        "question_index": 2,
+        "subquestion_index": 0
+      },
+      "3(b)": {
+        "question_index": 2,
+        "subquestion_index": 1
+      },
+      "4(a)": {
+        "question_index": 3,
+        "subquestion_index": 0
+      },
+      "4(b)": {
+        "question_index": 3,
+        "subquestion_index": 1
+      },
+      "5(a)": {
+        "question_index": 4,
+        "subquestion_index": 0
+      },
+      "5(b)(i)": {
+        "question_index": 4,
+        "subquestion_index": 1
+      },
+      "5(b)(ii)": {
+        "question_index": 4,
+        "subquestion_index": 2
+      },
+      "5(c)(i)": {
+        "question_index": 4,
+        "subquestion_index": 3
+      },
+      "5(c)(ii)": {
+        "question_index": 4,
+        "subquestion_index": 4
+      },
+      "5(d)(i)": {
+        "question_index": 4,
+        "subquestion_index": 5
+      },
+      "5(d)(ii)": {
+        "question_index": 4,
+        "subquestion_index": 6
+      },
+      "5(d)(iii)": {
+        "question_index": 4,
+        "subquestion_index": 7
+      },
+      "6(a)": {
+        "question_index": 5,
+        "subquestion_index": 0
+      },
+      "6(b)(i)": {
+        "question_index": 5,
+        "subquestion_index": 1
+      },
+      "6(b)(ii)": {
+        "question_index": 5,
+        "subquestion_index": 2
+      },
+      "6(b)(iii)": {
+        "question_index": 5,
+        "subquestion_index": 3
+      },
+      "7(a)": {
+        "question_index": 6,
+        "subquestion_index": 0
+      },
+      "7(b)": {
+        "question_index": 6,
+        "subquestion_index": 1
+      },
+      "7(c)": {
+        "question_index": 6,
+        "subquestion_index": 2
+      },
+      "8(a)": {
+        "question_index": 7,
+        "subquestion_index": 0
+      },
+      "8(b)": {
+        "question_index": 7,
+        "subquestion_index": 1
+      },
+      "8(c)": {
+        "question_index": 7,
+        "subquestion_index": 2
+      },
+      "8(d)": {
+        "question_index": 7,
+        "subquestion_index": 3
+      },
+      "8(e)(i)": {
+        "question_index": 7,
+        "subquestion_index": 4
+      },
+      "8(e)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 5
+      },
+      "8(f)(i)": {
+        "question_index": 7,
+        "subquestion_index": 6
+      },
+      "8(f)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 7
+      },
+      "8(g)": {
+        "question_index": 7,
+        "subquestion_index": 8
+      },
+      "9": {
+        "question_index": 8,
+        "subquestion_index": 0
+      },
+      "10(a)": {
+        "question_index": 9,
+        "subquestion_index": 0
+      },
+      "10(b)": {
+        "question_index": 9,
+        "subquestion_index": 1
+      },
+      "11(a)": {
+        "question_index": 10,
+        "subquestion_index": 0
+      },
+      "11(b)": {
+        "question_index": 10,
+        "subquestion_index": 1
+      },
+      "11(c)(i)": {
+        "question_index": 10,
+        "subquestion_index": 2
+      },
+      "11(c)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 3
+      },
+      "11(c)(iii)": {
+        "question_index": 10,
+        "subquestion_index": 4
+      },
+      "11(d)(i)": {
+        "question_index": 10,
+        "subquestion_index": 5
+      },
+      "11(d)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 6
+      },
+      "11(e)(i)": {
+        "question_index": 10,
+        "subquestion_index": 7
+      },
+      "11(e)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 8
+      },
+      "11(f)(i)": {
+        "question_index": 10,
+        "subquestion_index": 9
+      },
+      "11(f)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 10
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "1",
+      "question_number": 1,
+      "question_context": "This question concerns the application of a search algorithm to a sorted list of items.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["1"],
+      "qp_top": {
+        "page": 2,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "1",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 13,
+              "bottom": 24
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 15,
+              "bottom": 21
+            }
+          ],
+          "expected_response": "Compare with Oak.\nCompare with Willow.\nCompare with Sycamore.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for all comparisons correct.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "State the data item comparisons performed during a binary search to locate a target in a sorted list.",
+          "context": "Alphabetically sorted list:\n\nBeech, Birch, Cedar, Oak, Sycamore, Willow, Yew",
+          "question_text": "State the comparisons needed to locate Sycamore using a binary search on the list.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "2",
+      "question_number": 2,
+      "question_context": "A single linked list is used to store colour names. The contents of the linked list are sorted into alphabetical order of colour name.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["2(a)", "2(b)"],
+      "qp_top": {
+        "page": 2,
+        "top": 23
+      },
+      "subquestions": [
+        {
+          "question_id": "2(a)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 23,
+              "bottom": 57
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 21,
+              "bottom": 24
+            }
+          ],
+          "expected_response": "519",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Identify the memory address stored in the head pointer of a sorted single linked list.",
+          "context": "The contents of each node of the list are in the form:\n\n| memory address | |\n|---|---|\n| data item | pointer |\n\nThe diagram below shows the contents of the linked list.\n\n| 523 | |\n|---|---|\n| purple | |\n\n| 517 | |\n|---|---|\n| green | |\n\n| 519 | |\n|---|---|\n| blue | |\n\n| 514 | |\n|---|---|\n| red | |",
+          "question_text": "State the value that would be stored in the head pointer of the sorted linked list.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 55,
+              "bottom": 78
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 23,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "| Node | Pointer |\n|---|---|\n| 523 | 514 |\n| 517 | 523 |\n| 519 | 517 |\n| 514 | null |",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for pointers 523, 517 and 519 correct.\n1 mark for pointer 514 correct.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Determine the correct pointer values for nodes in a single linked list to maintain alphabetical order.",
+          "context": "",
+          "question_text": "Copy and complete the table below to indicate the value of the pointer of each node in the sorted linked list.",
+          "answer_template_md": "| Node | Contents | Pointer |\n|---|---|---|\n| 523 | purple | <input (1)> |\n| 517 | green | <input (2)> |\n| 519 | blue | <input (3)> |\n| 514 | red | <input (4)> |",
+          "extra_context": ["Q2(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "3",
+      "question_number": 3,
+      "question_context": "The Sudoku puzzle is played on a grid. Each row, column and cell in the grid must be filled using the numbers 1 to 9, without repeating any numbers within the row, column or mini-grid.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["3(a)", "3(b)"],
+      "qp_top": {
+        "page": 3,
+        "top": 4
+      },
+      "subquestions": [
+        {
+          "question_id": "3(a)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 4,
+              "bottom": 55
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 33,
+              "bottom": 48
+            }
+          ],
+          "expected_response": "DECLARE grid AS ARRAY OF ARRAY OF INTEGER [ ]\n<9 x 9 array, all set to zero>\n\nOR\n\nDECLARE grid TO [ [] ] * 9\nFOR count FROM 0 TO 8 DO \nSET grid [count] TO [0] * 9\nEND FOR",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for definition of 2D array of integer values with dimensions 9 \u00d7 9.\nAlso accept solutions in other programming languages eg DIM grid (8,8) AS INTEGER",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Define a two-dimensional array structure using a specific programming language to store grid data.",
+          "context": "A completed Sudoku puzzle is shown below.\n\n| 2 | 4 | 9 | 8 | 1 | 5 | 6 | 3 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| 6 | 8 | 3 | 2 | 7 | 9 | 5 | 1 | 4 |\n| 7 | 5 | 1 | 3 | 4 | 6 | 2 | 8 | 9 |\n| 8 | 2 | 5 | 7 | 9 | 3 | 4 | 6 | 1 |\n| 3 | 7 | 6 | 1 | 2 | 4 | 9 | 5 | 8 |\n| 1 | 9 | 4 | 5 | 6 | 8 | 7 | 2 | 3 |\n| 9 | 6 | 2 | 4 | 8 | 1 | 3 | 7 | 5 |\n| 4 | 3 | 8 | 6 | 5 | 7 | 1 | 9 | 2 |\n| 5 | 1 | 7 | 9 | 3 | 2 | 8 | 4 | 6 |",
+          "question_text": "Using a programming language of your choice, define a 2-D array structure that can be used to store the puzzle data in a program.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "3(b)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 53,
+              "bottom": 64
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 48,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "SET grid[3,4] TO 9",
+          "max_mark": 1,
+          "additional_guidance": "Also accept:\nSET grid[4,3] TO 9\nSET grid[4,5] TO 9\nSET grid[5,4] TO 9",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Write code to assign a value to a specific element within a two-dimensional array structure.",
+          "context": "The highlighted mini-grid in the middle of the puzzle contains the value 9.",
+          "question_text": "Using a programming language of your choice, write the code that would assign this value to the appropriate element of the array that you defined part (a).",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "4",
+      "question_number": 4,
+      "question_context": "A system is being developed for staff in a veterinary practice to book and manage appointments.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["4(a)", "4(b)"],
+      "qp_top": {
+        "page": 4,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "4(a)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 5,
+              "bottom": 35
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 55,
+              "bottom": 70
+            }
+          ],
+          "expected_response": "This is the description of a persona and test case that will be used during final testing.\n\nThe characteristics of the persona will be adopted by developers who perform the test case to find out how easy it was to use or on any problems encountered.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for description of persona and test case.\n1 mark for description of how the developers would use the persona and test case during final testing of the system.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Testing",
+          "description": "Explain how a user description is used to conduct usability testing and obtain feedback on ease of use.",
+          "context": "A system is being developed to allow staff in a veterinary practice to book appointments.\nPrior to testing the system, the developers produce the following description:\n\n\"\"\"text\nGreig is one of the admin staff at the veterinary practice. He is 58 years old and has over 20-years\u2019 experience of using the existing paper-based appointments system. However, he is a reluctant user of technology and has little experience of more modern systems. He has been asked to make an appointment for Marketa Jabeur\u2019s dog to be treated at 10 am on 23 June 2024.\n\"\"\"",
+          "question_text": "Explain how this description would be used to test the new appointments system and gain feedback on its ease of use.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(b)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 33,
+              "bottom": 44
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 70,
+              "bottom": 80
+            }
+          ],
+          "expected_response": "Perfective.\n\nThis maintenance is adding additional features to a project that was not part of the initial requirements.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for perfective maintenance with appropriate explanation.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Evaluation",
+          "description": "Identify and justify the specific type of maintenance required to integrate new functionality into an existing system.",
+          "context": "After the appointments system has been in use for a month, staff suggest that an integrated text messaging facility could be used to send reminders about upcoming appointments.",
+          "question_text": "Name the type of maintenance that would be required and justify your answer.",
+          "answer_template_md": "Type of maintenance: <input (1)>\nJustification: <input (2)>",
+          "extra_context": ["Q4(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "5",
+      "question_number": 5,
+      "question_context": "Object-oriented code is used to create a drawing app for children. The application uses a class hierarchy to manage different shapes such as triangles, rectangles, and circles.",
+      "subquestion_count": 8,
+      "subquestion_ids": [
+        "5(a)",
+        "5(b)(i)",
+        "5(b)(ii)",
+        "5(c)(i)",
+        "5(c)(ii)",
+        "5(d)(i)",
+        "5(d)(ii)",
+        "5(d)(iii)"
+      ],
+      "qp_top": {
+        "page": 6,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "5(a)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 5,
+              "bottom": 95
+            },
+            {
+              "page": 7,
+              "top": 7,
+              "bottom": 95
+            },
+            {
+              "page": 8,
+              "top": 7,
+              "bottom": 16
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 9,
+              "bottom": 26
+            }
+          ],
+          "expected_response": "Overriding is used to define the calcArea() method for each of the 3 subclasses of the Shape superclass (Triangle, Rectangle and Circle) and replace the code within the method inherited from the superclass. In this way, each of the subclasses can respond to the calcArea() method in a way that is unique to that subclass.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for use of overriding to replace inherited method.\n1 mark for use of overriding to create unique responses for each subclass.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the application and purpose of method overriding within an object-oriented class hierarchy.",
+          "context": "\"\"\"plantuml\n@startuml\nclass Shape {\n  - fillColour: string\n  - lineColour: string\n  - area: integer\n  + draw()\n  + setFillColour()\n  + setLineColour()\n  + calcArea()\n  + getArea()\n}\n\nclass Triangle {\n  - height: integer\n  - base: integer\n  + Triangle()\n  + calcArea()\n  + getPerimeter()\n}\n\nclass Rectangle {\n  - length: integer\n  - breadth: integer\n  + Rectangle()\n  + calcArea()\n  + getPerimeter()\n}\n\nclass Circle {\n  - radius: integer\n  + Circle()\n  + calcArea()\n  + getCircumference()\n}\n\nShape <|-- Triangle\nShape <|-- Rectangle\nShape <|-- Circle\n@enduml\n\"\"\"\n\n\"\"\"text\nCLASS Shape { STRING fillColour, STRING lineColour, INTEGER area}\n\nMETHODS\n\nCONSTRUCTOR ( STRING fill, STRING line )\n  DECLARE THIS.fillColour TO fill\n  DECLARE THIS.lineColour TO line\n  DECLARE THIS.area TO 0\nEND CONSTRUCTOR\n\n...\n\nPROCEDURE setFillColour ( STRING colour )\n  SET THIS.fillColour TO colour\nEND PROCEDURE\n\nPROCEDURE calcArea()\n  SEND \"The area is the space enclosed within the boundary of the shape\" TO DISPLAY\nEND PROCEDURE\n\nFUNCTION getArea() RETURNS INTEGER\n  RETURN THIS.area\nEND FUNCTION\n\nEND CLASS\n\nCLASS Triangle INHERITS Shape WITH { INTEGER height, INTEGER base }\nMETHODS\n...\nOVERRIDE PROCEDURE calcArea()\n  SET THIS.area TO THIS.height * THIS.base / 2\nEND PROCEDURE\n...\nEND CLASS\n\nCLASS Rectangle INHERITS Shape WITH { INTEGER length, INTEGER breadth }\nMETHODS\nCONSTRUCTOR Rectangle ( STRING fill, STRING line, INTEGER length, INTEGER breadth )\n  DECLARE THIS.fillColour TO fill\n  DECLARE THIS.lineColour TO line\n  DECLARE THIS.length TO length\n  DECLARE THIS.breadth TO breadth\n  DECLARE THIS.area TO 0\nEND CONSTRUCTOR\n\nOVERRIDE PROCEDURE calcArea()\n  SET THIS.area TO THIS.length * THIS.breadth\nEND PROCEDURE\n...\nEND CLASS\n\nCLASS Circle INHERITS Shape WITH { INTEGER radius }\nMETHODS\nCONSTRUCTOR Circle ( STRING fill, STRING line, INTEGER radius )\n  DECLARE THIS.fillColour TO fill\n  DECLARE THIS.lineColour TO line\n  DECLARE THIS.radius TO radius\n  DECLARE THIS.area TO 0\nEND CONSTRUCTOR\n\nOVERRIDE PROCEDURE calcArea()\n  SET THIS.area TO 3.14 * THIS.radius^2\nEND PROCEDURE\n...\nEND CLASS\n\"\"\"",
+          "question_text": "With reference to the UML class diagram and code, explain the use made of overriding.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 15,
+              "bottom": 27
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 26,
+              "bottom": 47
+            }
+          ],
+          "expected_response": "This statement creates an instance of the Rectangle class called r1.\n\nThe constructor of the Rectangle class then assigns the following values to each of the instance variables of the r1 object:\nfillColour = white\nlineColour = black\nbase = 20\nheight = 16\narea = 0",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for instantiation of the object r1 of the Rectangle class\n1 mark for correct assignment of all instance variables.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the effect of an object instantiation statement using appropriate object-oriented terminology.",
+          "context": "\"\"\"text\nDECLARE r1 AS Rectangle (\"white\", \"black\", 20, 16)\n\"\"\"",
+          "question_text": "Using appropriate object-oriented terminology, explain the effect of this statement.",
+          "answer_template_md": null,
+          "extra_context": ["Q5(a)"]
+        },
+        {
+          "question_id": "5(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 26,
+              "bottom": 37
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 46,
+              "bottom": 51
+            }
+          ],
+          "expected_response": "The area is 0\nThe area is 320",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for area = 0\n1 mark for area = 320",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "State the output produced by tracing code involving object-oriented method calls and attribute updates.",
+          "context": "\"\"\"text\nSEND \"The area is \" & r1.getArea() TO DISPLAY\nr1.calcArea()\nSEND \"The area is \" & r1.getArea() TO DISPLAY\n\"\"\"",
+          "question_text": "State the output that would be produced by the following code:",
+          "answer_template_md": "<input (1)>\n<input (2)>",
+          "extra_context": ["Q5(a)", "Q5(b)(i)"]
+        },
+        {
+          "question_id": "5(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 5,
+              "bottom": 68
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 50,
+              "bottom": 57
+            }
+          ],
+          "expected_response": "The fill colour of the roof is set to red.",
+          "max_mark": 1,
+          "additional_guidance": "Accepts also:\nThe fill colour of object t1 is set to red.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the functional effect of calling a setter method on a specific object indexed within an array of objects.",
+          "context": "A young child uses the app to create a simple image consisting of a house, a tree and a wagon. Within the app, an array of Shape objects called list is used to keep track of the individual shapes used in the image:\n\n| Index | Object referenced | Where used in the image |\n|---|---|---|\n| 0 | r1 | House building |\n| 1 | r2 | Window left |\n| 2 | r3 | Window right |\n| 3 | r4 | Door |\n| 4 | t1 | Roof |\n| 5 | r5 | Tree trunk |\n| 6 | c1 | Tree top |\n| 7 | r6 | Wagon |\n| 8 | c2 | Wheel left |\n| 9 | c3 | Wheel right |",
+          "question_text": "Describe the effect of the following statement:\n\nlist[4].setFillColour(\"red\")",
+          "answer_template_md": null,
+          "extra_context": ["Q5(a)"]
+        },
+        {
+          "question_id": "5(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 66,
+              "bottom": 75
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 56,
+              "bottom": 92
+            }
+          ],
+          "expected_response": "The object list is an array of objects of type Shape. Due to polymorphism, list can contain objects of type Shape or of any of its subclass types.\n\nAlthough the list[8] references the variable c2 which is an instance of the Circle class, the variable list has been defined as a Shape object and acts as Shape type container for each object it references. As a result, the only methods that can be accessed by elements of the array are those that are known to the Shape superclass.\n\nSince the getCircumference() method is only associated with the Circle subclass, an error will be generated when any of the array elements attempt to invoke it.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark each for a maximum of 2 marks:\n- list is a polymorphic array of objects of type Shape\n- list[8] references an object belonging to the Circle class\n- the variable list acts as a Shape type container for the objects it references\n- the getCircumference() method is not accessible to Shape class objects",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the cause of a code error related to calling methods not present in a superclass or specific subclass.",
+          "context": null,
+          "question_text": "Explain why the following statement generates an error:\n\nlist[8].getCircumference()",
+          "answer_template_md": null,
+          "extra_context": ["Q5(a)", "Q5(c)(i)"]
+        },
+        {
+          "question_id": "5(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 5,
+              "bottom": 60
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 9,
+              "bottom": 15
+            }
+          ],
+          "expected_response": "WHILE swapped AND n>=0 DO",
+          "max_mark": 1,
+          "additional_guidance": "Also accept:\nWHILE swapped = TRUE AND n>=0 DO",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement the while-loop structure for a bubble sort algorithm in a chosen programming language.",
+          "context": "The statement sort(list) in the main program invokes the procedure sort() and passes the actual parameter list. This procedure makes use of the bubble sort algorithm to arrange the contents of the variable list into descending order of area.\n\nThe design and data flow for this procedure is shown below.\n\n1. procedure sort(array) IN: array\n2. set n = number of shapes in the array\n3. set swapped = true\n4. start while loop\n5. set swapped = false\n6. start fixed loop for i from 0 to n-2\n7. if area of array(i) and array(i+1) are in the wrong order\n8. swap contents of array(i) and array(i+1)\n9. set swapped = true\n10. end if\n11. end fixed loop\n12. set n = n-1\n13. end conditional loop\n14. end procedure",
+          "question_text": "Using a programming language of your choice, write code to implement the following steps of the design: Step 4",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 60,
+              "bottom": 63
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 14,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "IF array[i].getArea() < array[i+1].getArea() THEN",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of getArea() method\n1 mark for correct comparison. Also accept the following:\n- IF array[i+1] > array[i] THEN",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement the conditional comparison logic for adjacent array elements in a bubble sort algorithm.",
+          "context": null,
+          "question_text": "Using a programming language of your choice, write code to implement the following steps of the design: Step 7",
+          "answer_template_md": null,
+          "extra_context": ["Q5(d)(i)"]
+        },
+        {
+          "question_id": "5(d)(iii)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 62,
+              "bottom": 66
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 26,
+              "bottom": 34
+            }
+          ],
+          "expected_response": "SET temp TO array[i]\nSET array[i] TO array[i+1]\nSET array [i+1] TO temp",
+          "max_mark": 1,
+          "additional_guidance": "Also accept:\nSET temp TO array[i+1]\nSET array[i+1] TO array[i]\nSET array [i] TO temp",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Write code to perform a swap operation between two elements in an array within a sort routine.",
+          "context": null,
+          "question_text": "Using a programming language of your choice, write code to implement the following steps of the design: Step 8",
+          "answer_template_md": null,
+          "extra_context": ["Q5(d)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "6",
+      "question_number": 6,
+      "question_context": "A wildlife society stores data on mammals in a database. Data is updated periodically from text files and analyzed to identify mammals at risk of extinction.",
+      "subquestion_count": 4,
+      "subquestion_ids": ["6(a)", "6(b)(i)", "6(b)(ii)", "6(b)(iii)"],
+      "qp_top": {
+        "page": 12,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "6(a)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 5,
+              "bottom": 87
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 34,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "2.1 open connection to database server\n2.2 execute SQL query to retrieve all records from database table MammalData\n2.3 loop for number of rows of data\n2.4 assign individual data item to an individual field\n2.5 end loop\n2.6 close connection to database server",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for open/close connection to database server.\n1 mark to import the records using SQL query.\n1 mark for writing data to the array of records within a loop.\nNotes:\n- do not accept file instead of database or database server\n- do not penalise for loop of 1000",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Refine a top-level design using pseudocode to show the steps for reading database records into an array of records.",
+          "context": "A sample of the data in the database is shown below.\n\nTable name: MammalData\n\n| mammal | numberRemaining | readingNumber | readingDate |\n|---|---|---|---|\n| Tiger | 3890 | 2 | 12/05/2024 |\n| Blue Whale | 5000 | 2 | 12/05/2024 |\n| Polar Bear | 31000 | 1 | 12/05/2024 |\n| Rhinoceros | 5600 | 1 | 12/05/2024 |\n| Orangutan | 105000 | 1 | 12/05/2024 |\n| Blue Whale | 7632 | 1 | 05/05/2024 |\n| Tiger | 4432 | 1 | 05/05/2024 |\n| African Wild Dog | 3000 | 1 | 05/05/2024 |\n\nPart of the top-level design of the program is shown.\n\n1. declare data structures used in the program\n2. read mammal data from database and store in array of records\n3. update array of records using data from the readings file\n4. add new readings to database\n5. analyse the data\n6. ...\n\nSome of the code used to implement step 1 of the design is shown below.\n\n\"\"\"text\nRECORD Animal IS { STRING mammal, INTEGER numberRemaining, \nINTEGER readingNumber, STRING readingDate }\n\nDECLARE animalList AS ARRAY OF Animal INITIALLY [NULL] * 1000\n\"\"\"",
+          "question_text": "Using pseudocode, refine step 2 of the design to show the steps needed to read the data from the database server and store it in the array of records called animalList.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "6(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 4,
+              "bottom": 94
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 54,
+              "bottom": 95
+            }
+          ],
+          "expected_response": "See sample solution below.\nAlternative solutions possible.\n\n3.3.4 loop from n = 1 to length(list) - 1\n3.3.5 set value to array(n)\n3.3.6 set index to n\n3.3.7 loop while index > 0 and value.readingNumber > list(index - 1).readingNumber\n3.3.8 set list(index) = list(index - 1)\n3.3.9 set index to index - 1\n3.3.10 end loop\n3.3.11 set list(index) = value\n3.3.12 end loop",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for correct complex condition for inner loop at Line 3.3.7 of the sample solution. Also accept: list(index - 1).recordNumber <= value.recordNumber and index > 0\n1 mark for using inner loop to work backwards through the array (Line 3.3.9 of the sample solution).\n1 mark for updating contents of array at Line 3.3.11 of the sample solution.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Write the pseudocode logic to complete an insertion sort algorithm to arrange data in descending order.",
+          "context": "The number of each mammal is recorded regularly. Whenever new data about a mammal becomes available, the name of the mammal, number remaining and reading number are stored in a text file readings.txt. \n\nThe contents of the latest readings.txt are shown below:\n\n\"\"\"text\n24/05/2024\nPolar Bear,29140,2\nGiant Panda,1864,1\nTiger,3745,3\nAfrican Wild Dog,3012,2\n\"\"\"\n\nStep 3 of the top-level design processes the readings file. The refinement for this step is shown below.\n\n3.1 declare temporary array temp as array of Animal\n3.2 read data from readings.txt file into temp\n3.3 sort temp into descending order of readingNumber\n3.4 move existing records in animalList array to create empty rows required\n3.5 copy contents of temp into empty rows of animalList array\n\nOnce step 3.2 has been completed, the contents of the array temp will be:\n\n| mammal | numberRemaining | readingNumber | readingDate |\n|---|---|---|---|\n| Polar Bear | 29140 | 2 | 24/05/2024 |\n| Giant Panda | 1864 | 1 | 24/05/2024 |\n| Tiger | 3745 | 3 | 24/05/2024 |\n| African Wild Dog | 3012 | 2 | 24/05/2024 |\n\nThe incomplete design of the insertion sort used to arrange the contents of the temp array into descending order of readingNumber at step 3.3 is shown below.\n\n\"\"\"text\n3.3.1 procedure insertionSort(list) IN/OUT: list\n3.3.2     set value = 0\n3.3.3     set index = 0\n3.3.4     loop from n = 1 to length(list)-1\n...\n...\n...\n...\n...       end loop\n...   end procedure\n\"\"\"",
+          "question_text": "Write the pseudocode needed to complete the insertion sort algorithm.",
+          "answer_template_md": "3.3.1 procedure insertionSort(list) IN/OUT: list\n3.3.2     set value = 0\n3.3.3     set index = 0\n3.3.4     loop from n = 1 to length(list)-1\n<input>\n          end loop\n      end procedure",
+          "extra_context": ["Q6(a)"]
+        },
+        {
+          "question_id": "6(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 4,
+              "bottom": 96
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 6,
+              "top": 9,
+              "bottom": 71
+            }
+          ],
+          "expected_response": "See sample solution below.\n\n3.4.1 procedure moveData (animalList())\n3.4.2 set numberUpdateRecords = 0\n3.4.3 set newPosition = 0\n3.4.4 loop while field species of temporary array is not empty\n3.4.5 add 1 to numberUpdateRecords\n3.4.6 end loop\n3.4.7 loop while field species of animalList array is not empty\n3.4.8 add 1 to newPosition\n3.4.9 end loop\n3.4.10 loop backwards from (newPosition \u2013 1) to 0\n3.4.11 set animalList(counter + numberUpdateRecords) = animalList(counter)\n3.4.12 end loop\n3.4.13 loop from 0 to numberUpdateRecords \u2013 1\n3.4.14 set animalList(loop) to NULL\n3.4.15 end loop\n3.4.16 end procedure",
+          "max_mark": 4,
+          "additional_guidance": "1 mark each for any four of the following:\n- counting rows of new data in temp array\n- counting number of animals currently in animalList array\n- backwards loop used to move data in animalList array\n- assignment of data to correct position in animalList array\n- creating empty records at the start of the animalList array\nNote: candidates may used fixed loop of 1000 to traverse animalList array.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Develop a pseudocode refinement to move rows of data within an array to accommodate new records.",
+          "context": "At step 3.4, the data stored in the array temp is copied into the animalList array. The table below shows the contents of the animalList array before step 3.4 is executed.\n\n| mammal | numberRemaining | readingNumber | readingDate |\n|---|---|---|---|\n| Tiger | 3890 | 2 | 12/05/2024 |\n| Blue Whale | 5000 | 2 | 12/05/2024 |\n| Polar Bear | 31000 | 1 | 12/05/2024 |\n| Rhinoceros | 5600 | 1 | 12/05/2024 |\n| Orangutan | 105000 | 1 | 12/05/2024 |\n| Blue Whale | 7632 | 1 | 05/05/2024 |\n| Tiger | 4432 | 1 | 05/05/2024 |\n| African Wild Dog | 3000 | 1 | 05/05/2024 |\n\nStep 3.4 requires the contents of the animalList array from index 0 to be moved to accommodate the data currently stored in the temp array. The table below shows the contents of the animalList array after step 3.4 is executed.\n\n| mammal | numberRemaining | readingNumber | readingDate |\n|---|---|---|---|\n| | | | |\n| | | | |\n| | | | |\n| | | | |\n| Tiger | 3890 | 2 | 12/05/2024 |\n| Blue Whale | 5000 | 2 | 12/05/2024 |\n| Polar Bear | 31000 | 1 | 12/05/2024 |\n| Rhinoceros | 5600 | 1 | 12/05/2024 |\n| Orangutan | 105000 | 1 | 12/05/2024 |\n| Blue Whale | 7632 | 1 | 05/05/2024 |\n| Tiger | 4432 | 1 | 05/05/2024 |\n| African Wild Dog | 3000 | 1 | 05/05/2024 |",
+          "question_text": "Using pseudocode, refine step 3.4 of the top-level design to show the steps needed to move the rows of data within the animalList array.",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)", "Q6(b)(i)"]
+        },
+        {
+          "question_id": "6(b)(iii)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 4,
+              "bottom": 67
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 7,
+              "top": 9,
+              "bottom": 53
+            }
+          ],
+          "expected_response": "See sample solution below.\nAlternative solutions possible.\n\n3.5.1 start loop1 from 0 to (numberUpdateRecords - 1)\n3.5.2 start loop2 from numberUpdateRecords to (number of records in animalList array \u2013 1)\n3.5.3 if animalList(loop2).mammal = animalList(loop1).mammal and animalList (loop2).readingNumber = animalList(loop1).readingNumber - 1 then\n3.5.4 set difference = animalList(loop2).numberRemaining \u2013 animalList (loop1). numberRemaining\n3.5.5 set percentage = difference / animalList(loop2).numberRemaining * 100\n3.5.6 if percentage >= 5 then\n3.5.7 display animalList(loop1).mammal and percentage\n3.5.8 end if\n3.5.9 end if\n3.5.10 end loop\n3.5.11 end loop",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for matching individual update record with previous record.\n1 mark for calculating percentage difference and comparing with 5% of previous value.\n1 mark for displaying details required.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a pseudocode algorithm to identify and display records meeting a specific percentage reduction threshold.",
+          "context": "Once the update has taken place, the contents of the animalList array are:\n\n| mammal | numberRemaining | readingNumber | readingDate |\n|---|---|---|---|\n| Tiger | 3745 | 3 | 24/05/2024 |\n| Polar Bear | 29140 | 2 | 24/05/2024 |\n| African Wild Dog | 3012 | 2 | 24/05/2024 |\n| Giant Panda | 1864 | 1 | 24/05/2024 |\n| Tiger | 3890 | 2 | 12/05/2024 |\n| Blue Whale | 5000 | 2 | 12/05/2024 |\n| Polar Bear | 31000 | 1 | 12/05/2024 |\n| Rhinoceros | 5600 | 1 | 12/05/2024 |\n| Orangutan | 105000 | 1 | 12/05/2024 |\n| Blue Whale | 7632 | 1 | 05/05/2024 |\n| Tiger | 4432 | 1 | 05/05/2024 |\n| African Wild Dog | 3000 | 1 | 05/05/2024 |\n\nAt step 5 of the top-level design, the program will analyse the contents of the updated animalList array to identify any mammals at risk of extinction.\n\nA mammal at risk of extinction is one where the number remaining in the most recent update represents a reduction of 5% or more when compared with the previous reading.",
+          "question_text": "Using pseudocode, write an algorithm to display the name and percentage reduction of any mammal at risk of extinction.",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)", "Q6(b)(i)", "Q6(b)(ii)"]
+        }
+      ]
+    },
+    {
+      "question_id": "7",
+      "question_number": 7,
+      "question_context": "Details of actors, roles and movies are stored in database tables. An entity-occurrence diagram is used to illustrate the relationships between specific entity occurrences.",
+      "subquestion_count": 3,
+      "subquestion_ids": ["7(a)", "7(b)", "7(c)"],
+      "qp_top": {
+        "page": 16,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "7(a)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 13,
+              "bottom": 70
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 12,
+              "bottom": 17
+            }
+          ],
+          "expected_response": "Actor is a strong entity.\nRole is a weak entity.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for both correct.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Distinguish between strong and weak entities within a provided database schema.",
+          "context": "Details of actors, roles and movies are stored in three database tables as shown below.\n\n| Actor | Role | Movie |\n|---|---|---|\n| <u>actorID</u> | <u>roleNumber</u> | <u>movieID</u> |\n| surname | actorID* | title |\n| firstName | movieID* | genre |\n| dateOfBirth | | director |\n| nationality | | rating |\n\nThe entity-occurrence diagram below shows the Actor and Role entities.\n\n\"\"\"plantuml\n@startuml\nrectangle Actor {\n  circle SJ2345\n  circle GD5678\n  circle AL8901\n}\nrectangle Role {\n  circle 437263\n  circle 439208\n  circle 441034\n  circle 442239\n  circle 442641\n}\nSJ2345 -- 439208\nSJ2345 -- 442641\nGD5678 -- 437263\nGD5678 -- 441034\nGD5678 -- 442239\n@enduml\n\"\"\"",
+          "question_text": "State whether the Actor and Role entities are strong or weak.",
+          "answer_template_md": "Actor: <input (1)>\nRole: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(b)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 69,
+              "bottom": 74
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 16,
+              "bottom": 31
+            }
+          ],
+          "expected_response": "An actor may or may not have a role in one of the movies. This means that the entity Role has optional participation in the relationship.\n\nA role must be assigned to one specific actor. This means that the Actor entity has mandatory participation in the relationship.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for accurate description of relationship participation.\n1 mark for correct use of optional and mandatory terminology.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Describe the relationship participation between two entities in an entity-occurrence diagram.",
+          "context": "The entity-occurrence diagram below shows the Actor and Role entities.\n\n\"\"\"plantuml\n@startuml\nrectangle Actor {\n  circle SJ2345\n  circle GD5678\n  circle AL8901\n}\nrectangle Role {\n  circle 437263\n  circle 439208\n  circle 441034\n  circle 442239\n  circle 442641\n}\nSJ2345 -- 439208\nSJ2345 -- 442641\nGD5678 -- 437263\nGD5678 -- 441034\nGD5678 -- 442239\n@enduml\n\"\"\"",
+          "question_text": "Describe the relationship participation between the Actor and Role entities.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(a)"]
+        },
+        {
+          "question_id": "7(c)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 72,
+              "bottom": 83
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 31,
+              "bottom": 46
+            }
+          ],
+          "expected_response": "genre varchar(6) CHECK (genre IN ('Horror', 'Comedy', 'Action'))",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use varchar(6) with CHECK.\n1 mark for correct use of IN.\nNotes:\n- field size must be between 6 and 20 characters\n- Do not accept OR instead of IN",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a SQL CHECK constraint clause as part of a CREATE statement to restrict field values to a set list.",
+          "context": "The genre field of the Movie table can have the values Horror, Comedy or Action.",
+          "question_text": "Using these data values, write the SQL clause that would be part of the CREATE statement required to correctly implement the genre field of the Movie table.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "8",
+      "question_number": 8,
+      "question_context": "A new database-driven appointments system is being introduced in a medical centre.",
+      "subquestion_count": 9,
+      "subquestion_ids": [
+        "8(a)",
+        "8(b)",
+        "8(c)",
+        "8(d)",
+        "8(e)(i)",
+        "8(e)(ii)",
+        "8(f)(i)",
+        "8(f)(ii)",
+        "8(g)"
+      ],
+      "qp_top": {
+        "page": 17,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "8(a)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 5,
+              "bottom": 18
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 46,
+              "bottom": 49
+            }
+          ],
+          "expected_response": "Technical",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Analysis",
+          "description": "Identify the type of feasibility study concerned with investigating required hardware and software.",
+          "context": "The developers begin by investigating the hardware and software required for running this system.",
+          "question_text": "State the type of feasibility being investigated.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "8(b)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 17,
+              "bottom": 29
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 49,
+              "bottom": 95
+            }
+          ],
+          "expected_response": "See sample solution below.\n\n@startuml\nleft to right direction\nactor \"Admin\\nstaff\" as Admin\nactor \"Medical\\nstaff\" as Medical\nactor \"Database\" as Database\nrectangle {\n  usecase \"Make appt\" as UC1\n  usecase \"Edit appt\" as UC2\n  usecase \"Cancel appt\" as UC3\n  usecase \"View med rec\" as UC4\n  usecase \"Add notes\" as UC5\n}\nMedical -up-|> Admin\nAdmin -- UC1\nAdmin -- UC2\nAdmin -- UC3\nMedical -- UC4\nUC4 <.. UC5 : <<Extend>>\nUC1 -- Database\nUC2 -- Database\nUC3 -- Database\nUC4 -- Database\n@enduml",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for 3 actors with generalisation (DB, Admin Staff, Medical Staff).\n1 mark for correct use cases (Make appt, Edit appt, Cancel appt and View Patient Medical Record) and appropriate relationships.\n1 mark for extend for Add Notes.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Analysis",
+          "description": "Construct a UML use case diagram showing actors and processes for a database-driven system.",
+          "context": "The appointments system will allow admin staff to make appointments, edit appointments or cancel appointments. In addition, medical staff will also be able to view patient notes and, if required, they can add details to a patient\u2019s notes.",
+          "question_text": "Draw a UML use case diagram for the appointments system.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Admin staff\n' - Medical staff\n' - Make appointments\n' - Edit appointments\n' - Cancel appointments\n' - View patient notes\n' - Add details to patient notes\n' Draw the diagram below:\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(c)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 4,
+              "bottom": 72
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 9,
+              "bottom": 39
+            }
+          ],
+          "expected_response": "Search would be improved, for example, reduces the amount of data entered to retrieve details for a particular appointment.\n\nAutomatically incremented and added at the time the record is created meaning no chance of duplication.\n\nIt is simpler to create join conditions on complex queries.\n\nSurrogate keys are immutable; without a surrogate, changing an appointment would mean changing part of the primary key.\n\nEasier to reference historical data.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for each of two benefits of a surrogate key relating to scenario.\nNote: accept \u2018reduced search time\u2019 but not \u2018faster\u2019.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Describe two specific benefits of implementing a surrogate key in a relational database entity.",
+          "context": "The database will store details of patients, appointments, doctors and notes in the four entities shown below.\n\n| Patient | Appointment | Staff | Notes |\n|---|---|---|---|\n| patientID | patientID* | staffID | notesID |\n| patientFirst | staffID* | staffFirst | comments |\n| patientLast | dateApp | staffLast | |\n| contactNumber | timeApp | staffType | |\n| patientType | appointmentType | | |\n| notesID* | | | |\n\nThe data dictionary for the Appointment entity is shown.\n\n| Attribute name | Key | Type | Size | Required | Validation |\n|---|---|---|---|---|---|\n| patientID | PK/FK | varchar | 6 | Yes | Existing patientID from Patient table |\n| staffID | PK/FK | integer | | Yes | Existing staffID from Staff table |\n| dateApp | PK | varchar | 10 | Yes | |\n| timeApp | PK | varchar | 5 | Yes | |\n| appointmentType | | varchar | 30 | Yes | |\n\nThe developers decide to replace the primary key of the Appointment entity with a surrogate key called appointmentID.",
+          "question_text": "Describe two benefits of using a surrogate key for the Appointment entity of the database.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "8(d)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 70,
+              "bottom": 96
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 39,
+              "bottom": 46
+            }
+          ],
+          "expected_response": "EXISTS (SELECT patientID FROM Patient WHERE patientID = \"GS0901\");",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of EXISTS\n1 mark for correct subquery.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete a SQL UPDATE query by adding logical clauses to validate specific record conditions.",
+          "context": "The patientType field for patient GS0901 contains the value Child. This patient has now reached the age of 18 and the contents of the patientType field must be updated from Child to Adult. The following query is used to update the relevant record by first checking that the specified record is already in the database.\n\n\"\"\"sql\nUPDATE Patient\nSET patientType = \"Adult\"\nWHERE patientID = \"GS0901\"\nAND ___ ;\n\"\"\"",
+          "question_text": "Write the SQL clauses needed to complete this query.",
+          "answer_template_md": "AND <input> ;",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(e)(i)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 5,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 46,
+              "bottom": 59
+            }
+          ],
+          "expected_response": "Use of count in the search criteria is incorrect; count should be in the HAVING section of the design.\n\nThe design cannot use age as part of the search criteria. NOT child or IN(adult, senior) should be used instead.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for explaining incorrect use of count with correct solution.\n1 mark for explaining incorrect use of age with a possible solution.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Evaluate a database query design to identify logical problems and suggest resolutions.",
+          "context": "The updated Appointment table is shown below, together with the other tables of the database.\n\n| Patient | Appointment | Staff | Notes |\n|---|---|---|---|\n| patientID | appointmentID | staffID | notesID |\n| patientFirst | patientID* | staffFirst | comments |\n| patientLast | staffID* | staffLast | |\n| contact | dateApp | staffType | |\n| patientType | timeApp | | |\n| notesID* | appointmentType | | |\n\nThe medical centre runs group physiotherapy classes for adult and senior patient types. \n\nAppointments for these classes are recorded in the Appointment table with the value of the appointmentType field set to 'Physiotherapy class'.\n\nA query is required to display dates when more than 10 patients, who are not children, are attending a group physiotherapy class from 27 May to 31 May 2024. The design of this query is shown below.\n\n| Field(s)/calculations | Date |\n|---|---|\n| Tables(s) query(-ies) | Appointment, Patient |\n| Search criteria | Count(*) greater than 10, appointment type is Physiotherapy class, age >= 18, dates from 27 May to 31 May 2024 |\n| Grouping | Date |\n| Having | |\n| Sort order | |\n\nThis design is not fit for purpose.",
+          "question_text": "Identify problems with the design and describe how those problems could be resolved.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "8(e)(ii)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 83,
+              "bottom": 89
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 59,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "dateApp BETWEEN \"2024/05/27\" AND \"2024/05/31\"",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct use of BETWEEN logical operator.\nNote: do not penalise for date format.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a SQL clause using an appropriate logical operator to specify a date range in a query.",
+          "context": "",
+          "question_text": "Using a suitable Advanced Higher logical operator, write the SQL clause that would be needed to specify the date range in the implemented query.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(e)(i)"]
+        },
+        {
+          "question_id": "8(f)(i)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 5,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 68,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "| dateApp |\n|---|\n| 09/06/2024 |\n| 12/06/2024 |\n| 12/06/2024 |\n| 14/06/2024 |",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for 4 correct results.\nNote: do not penalise for lack of column headings.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Determine the output produced by a SQL subquery based on provided sample data.",
+          "context": "Sample data from the Appointment table is shown below.\n\n| appointmentID | patientID | staffID | dateApp | timeApp | appointmentType |\n|---|---|---|---|---|---|\n| 3461271 | AL0121 | 1 | 09/06/2024 | 09:00 | Physiotherapy class |\n| 3461272 | PC0123 | 2 | 09/06/2024 | 10:30 | Doctor appointment |\n| 3461273 | DS0099 | 3 | 12/06/2024 | 13:30 | Vaccination |\n| 3461274 | BN0021 | 1 | 12/06/2024 | 14:00 | Physiotherapy class |\n| 3461275 | PC0123 | 2 | 12/06/2024 | 09:45 | Nurse appointment |\n| 3461260 | AL0121 | 1 | 12/06/2024 | 10:00 | Doctor appointment |\n| 3461277 | GS0249 | 2 | 13/03/2024 | 14:30 | Nurse appointment |\n| 3461278 | SW0671 | 3 | 14/06/2024 | 11:15 | Physiotherapy class |\n| 3461279 | BN0021 | 1 | 14/06/2024 | 12:00 | Vaccination |\n\nOne of the SQL queries used in the appointments system is shown below.\n\n\"\"\"sql\nSELECT dateApp\nFROM Appointment\nWHERE staffID = 2\nAND dateApp = ANY (\n  SELECT dateApp\n  FROM Appointment\n  WHERE staffID = 1 )\n\"\"\"",
+          "question_text": "state the output returned from the subquery",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "8(f)(ii)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 84,
+              "bottom": 88
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 77,
+              "bottom": 85
+            }
+          ],
+          "expected_response": "| dateApp |\n|---|\n| 09/06/2024 |\n| 12/06/2024 |",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for 2 correct results.\nNote: do not penalise for lack of column headings.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Determine the final output of a SQL query using the ANY operator and a subquery results set.",
+          "context": "",
+          "question_text": "state the output returned from the query.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(f)(i)"]
+        },
+        {
+          "question_id": "8(g)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 5,
+              "bottom": 76
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 84,
+              "bottom": 91
+            }
+          ],
+          "expected_response": "<form action=\"search.php\" method=\"post\">",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct action\n1 mark for correct method",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a HTML form tag including action and method attributes to transmit data securely to a specific PHP page.",
+          "context": "The database system will integrate with a webserver to allow users to access the data through a web interface. A wireframe of the appointments system\u2019s search facility is provided, followed by the form code produced during implementation.\n\n\"\"\"text\nLine 1 < form ___ >\nLine 2 Surname *\nLine 3 < input type=\"text\" value=\"text\" name=\"surname\" required >\nLine 4 < br >\nLine 5 Date of Birth *\nLine 6 < input type=\"date\" value=\"dd/mm/yyyy\" name=\"dob\" required >\nLine 7 < br >\nLine 8 < input type=\"submit\" value=\"Search\" >\nLine 9 < /form >\n\"\"\"",
+          "question_text": "Complete the code needed at line 1 to send data gathered using this form securely to a page called search.php.",
+          "answer_template_md": "<form <input>>",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "9",
+      "question_number": 9,
+      "question_context": "The GrowPlants website provides information for gardeners about plant care and the identification of plants.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["9"],
+      "qp_top": {
+        "page": 22,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "9",
+          "qp_bounds": [
+            {
+              "page": 22,
+              "top": 13,
+              "bottom": 30
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 12,
+              "bottom": 20
+            }
+          ],
+          "expected_response": "This code is triggered when the width of the screen is less than or equal to 600 pixels to apply styles suitable for a smaller screen.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for description of the media query with reference to screen size.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the specific purpose of a CSS media query in creating responsive web layouts.",
+          "context": "The CSS used to display the site content includes the following media query.\n\n\"\"\"css\n@media only screen and (max-width: 600px) {}\n\"\"\"",
+          "question_text": "Explain the purpose of this media query.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "10",
+      "question_number": 10,
+      "question_context": "Pricing details for the WeHost website are presented using an HTML table structure within a PHP script.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["10(a)", "10(b)"],
+      "qp_top": {
+        "page": 22,
+        "top": 28
+      },
+      "subquestions": [
+        {
+          "question_id": "10(a)",
+          "qp_bounds": [
+            {
+              "page": 22,
+              "top": 28,
+              "bottom": 86
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 19,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "<tr><th>Price per month</th><th>Basic</th><th>Standard</th><th>Premium</th></tr>",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct use of <th>, <tr> </th> and </tr> tags.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write HTML table tags to correctly display the header row of a data table.",
+          "context": "The pricing details shown below are displayed on the WeHost website.\n\n| | Price per month | Basic | Standard | Premium |\n|---|---|---|---|---|\n| row 1 | Price per month | Basic | Standard | Premium |\n| row 2 | Gb storage | 10 | 20 | 30 |\n| row 3 | SQL databases | 5 | 10 | 20 |\n| row 4 | Websites | 50 | 100 | Unlimited |\n| row 5 | Email addresses | 2 | 4 | 8 |\n| row 6 | Online support | No | No | Yes |\n| row 7 | Backup | Monthly | Weekly | Daily |\n\nThese details are displayed on the page hostingPlans.php using the HTML table element. \n\n\"\"\"text\n<?php\n...\necho \"<table>\";\n...\n...\n...\necho \"</table>\";\n...\n?>\n\"\"\"\n\nUsing appropriate HTML table tags, write the HTML statement used to display:",
+          "question_text": "row 1 of this table",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(b)",
+          "qp_bounds": [
+            {
+              "page": 22,
+              "top": 84,
+              "bottom": 89
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 27,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "<tr><td>Gb Storage</td><td>10</td><td>20</td><td>30</td></tr>",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct use of <tr>, <td>, </tr> and </td> tags.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write HTML table tags to correctly display a data row within a table structure.",
+          "context": "Using appropriate HTML table tags, write the HTML statement used to display:",
+          "question_text": "row 2 of this table.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "11",
+      "question_number": 11,
+      "question_context": "A database-driven website is being created to share information about Munro mountains in Scotland and to allow climbers to record which Munros they have climbed. The details of each Munro will be stored, along with a difficulty level from 1 (easy) to 5 (difficult).",
+      "subquestion_count": 11,
+      "subquestion_ids": [
+        "11(a)",
+        "11(b)",
+        "11(c)(i)",
+        "11(c)(ii)",
+        "11(c)(iii)",
+        "11(d)(i)",
+        "11(d)(ii)",
+        "11(e)(i)",
+        "11(e)(ii)",
+        "11(f)(i)",
+        "11(f)(ii)"
+      ],
+      "qp_top": {
+        "page": 23,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "11(a)",
+          "qp_bounds": [
+            {
+              "page": 23,
+              "top": 5,
+              "bottom": 25
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 32,
+              "bottom": 35
+            }
+          ],
+          "expected_response": "Technical",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Analysis",
+          "description": "Identify the type of feasibility study being conducted for a proposed mountains website.",
+          "context": "The developers begin by investigating the hardware and software required for running this system.",
+          "question_text": "State the type of feasibility being investigated.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(b)",
+          "qp_bounds": [
+            {
+              "page": 23,
+              "top": 24,
+              "bottom": 36
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 35,
+              "bottom": 83
+            }
+          ],
+          "expected_response": "See sample solution below.\n\n@startuml\nleft to right direction\nactor \"Unregistered\\nuser\" as Unreg\nactor \"Registered\\nuser\" as Reg\nactor \"Database\" as Database\nrectangle {\n  usecase \"Search for Munro\" as UC1\n  usecase \"Register\" as UC2\n  usecase \"Log in\" as UC3\n  usecase \"View climbs\" as UC4\n  usecase \"Add climb\" as UC5\n  usecase \"Add comment\" as UC6\n}\nReg -up-|> Unreg\nUnreg -- UC1\nUnreg -- UC2\nReg -- UC3\nReg -- UC4\nReg -- UC5\nUC5 <.. UC6 : <<Extend>>\nUC1 -- Database\nUC2 -- Database\nUC3 -- Database\nUC4 -- Database\nUC5 -- Database\n@enduml",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for 3 actors with generalisation (DB, unregistered user and registered user).\n1 mark for correct use cases (Search for Munro, Register, Login, View climbs, Add climb) together with appropriate relationships.\n1 mark for extend for Add comment.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Analysis",
+          "description": "Draw a UML use case diagram representing actors and functional requirements for a mountain-climbing website.",
+          "context": "The website will allow all users to search for details of a Munro and register for an account. In addition, registered users can add details of any climb they have completed, and if required, they can add a comment about the climb. Registered users can then view details of all climbs that have completed.",
+          "question_text": "Draw a UML use case diagram for this website.",
+          "answer_template_md": "@startuml\n' Assets:\n' Actors: User, Registered User\n' Use Cases: Search for details of a Munro, Register for an account, \n' Add details of climb, Add a comment, View details of completed climbs\n\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "11(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 24,
+              "top": 5,
+              "bottom": 95
+            },
+            {
+              "page": 25,
+              "top": 7,
+              "bottom": 41
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 9,
+              "bottom": 22
+            }
+          ],
+          "expected_response": "Line 24\nnumber of results returned by the query.\n\nLine 26\nDisplay error message saying that email address already registered.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark each.\nNote: accept mysqli_num_rows() for line 24.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Design",
+          "description": "Complete a design refinement using pseudocode to check if submitted form data matches existing records.",
+          "context": "Information processed by the website is stored in a database in three related tables:\n\n| Munro | Climber | Climb |\n|---|---|---|\n| munroID | climberID | climbID |\n| munroName | forename | climberID* |\n| height | surname | munroID* |\n| latitude | email | date |\n| longitude | password | timeTaken |\n| difficulty level | climbingAbility | notes |\n\nWhen this form data is submitted, the following design is used to check whether the submitted email address has already been registered.\n\n...\n22. create query to select climbers with email address = submitted email\n23. execute SQL query\n24. set $matches to __________________________________\n25. if $matches > 0 then\n26. __________________________________\n27. else\n28. add new user details to Climber table\n29. end if",
+          "question_text": "Write the pseudocode needed to complete line 24 and line 26 of the design.",
+          "answer_template_md": "Line 24: <input (1)>\nLine 26: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "11(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 25,
+              "top": 41,
+              "bottom": 61
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 21,
+              "bottom": 46
+            }
+          ],
+          "expected_response": "See sample solution below.\n\n$forename = $_POST['first'];\n$surname = $_POST['last'];\n$email = $_POST['email'];\n$password = $_POST['pass'];\n$ability = $_POST['level'];",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of $_POST function\n1 mark for correct use of all name attributes used with HTML form elements.\nNote: do not penalise for use of alternative PHP variable names.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write server-side PHP code to assign submitted form data to individual variables.",
+          "context": "The HTML form elements used on the registration form are shown below.\n\n\"\"\"html\n< input type = \"text\" name = \"first\" required >\n< input type = \"text\" name = \"last\" required >\n< input type = \"text\" name = \"email\" required >\n< input type = \"text\" name = \"pass\" required >\n< input type = \"text\" name = \"level\" >\n\"\"\"",
+          "question_text": "Write the PHP code that will be used on the checkUser.php page to assign the data submitted from the registration form to PHP variables.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(c)(iii)",
+          "qp_bounds": [
+            {
+              "page": 25,
+              "top": 60,
+              "bottom": 67
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 46,
+              "bottom": 76
+            }
+          ],
+          "expected_response": "See sample solution below.\n\nINSERT INTO Climber (forename, surname, email, password, climbingAbility) VALUES ('$forename, '$surname, '$email', '$password', '$ability')\n\nAlso accept:\nINSERT INTO Climber (forename, surname, email, password, climbingAbility) VALUES (\"emma\", \"hinze\", \"ehinze@freemail.de\", \"gewinner6@$gold\", \"intermediate\")",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for INSERT INTO Climber\n1 mark for correct list of fields and values..\nNote: field list must be correct \u2013 climberID should not be present; also, values must be in same sequence as field list.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a SQL query to insert new user details into a database table using provided data.",
+          "context": "A wireframe for the registration form is shown below. When submitted, this data is sent to a page called checkUser.php.\n\n| Field | Value |\n|---|---|\n| Forename: | Emma |\n| Surname: | Hinze |\n| Email: | ehinze@freemail.de |\n| Password: | gewinner6@$gold |\n| Climbing Ability: | intermediate |",
+          "question_text": "Write the SQL query to add details of the new user shown on the wireframe to the database.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(c)(i)"]
+        },
+        {
+          "question_id": "11(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 26,
+              "top": 5,
+              "bottom": 70
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 9,
+              "bottom": 23
+            }
+          ],
+          "expected_response": "Any username entered on the Log in or Register page would be POSTed to the Welcome page but would not be available to any other pages of the website. A session variable is needed to store the POSTed value so that it can persist across all pages of the website.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for use of session variable to allow entered email to persist on additional pages of the website.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the technical necessity of using session variables within a multi-page web application.",
+          "context": "The navigational structure of the website is shown below:\n\n\"\"\"plantuml\n@startuml\nnode \"Home Page\"\nnode \"Search for Munro\"\nnode \"Log In\"\nnode \"Register\"\nnode \"Welcome\"\nnode \"View Climbs\"\nnode \"Add Climbs\"\n\n\"Home Page\" <--> \"Search for Munro\"\n\"Home Page\" <--> \"Log In\"\n\"Home Page\" --> \"Register\"\n\"Log In\" --> \"Welcome\" : email\n\"Register\" --> \"Welcome\" : email\n\"Welcome\" --> \"View Climbs\" : email (session)\n\"Welcome\" --> \"Add Climbs\" : email (session)\n@enduml\n\"\"\"\n\nWhen a registered user logs in using their email address and password, the 'Welcome' page is displayed. This page contains the following code:\n\n\"\"\"php\nsession_start();\n$email = $_SESSION['email'];\n\"\"\"\n\nThe same code is also used on the 'View Climbs' and the 'Add Climb' pages.",
+          "question_text": "Explain why a session variable is necessary on these pages.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 26,
+              "top": 69,
+              "bottom": 74
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 23,
+              "bottom": 34
+            }
+          ],
+          "expected_response": "Since the email of the logged in user would be stored in the session variable, the session variable would be used as the search criteria for the SQL query needed to retrieve details of all climbs completed by the user.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for use of username as search criteria in the SQL query.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe how a session variable is used to filter and display database results unique to a logged-in user.",
+          "context": "The same code is also used on the 'View Climbs' and the 'Add Climb' pages:\n\n\"\"\"php\nsession_start();\n$email = $_SESSION['email'];\n\"\"\"",
+          "question_text": "Describe the use made of this session variable on the \u2018View Climbs\u2019 page used to display details of all climbs completed by a logged in user.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(d)(i)"]
+        },
+        {
+          "question_id": "11(e)(i)",
+          "qp_bounds": [
+            {
+              "page": 28,
+              "top": 5,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 34,
+              "bottom": 37
+            }
+          ],
+          "expected_response": "Username = nevis",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Identify the database connection username from provided PHP mysqli_connect code.",
+          "context": "The first attempt to create the drop-down list for selection of the mountain resulted in the PHP and HTML code shown below.\n\n\"\"\"text\nLine 59 < select name=\"mountain\" >\nLine 60 < ?php \nLine 61 $connection = mysqli_connect(\"scottishClimbs\", \"nevis\", \"lomond\", \"climbing\");\nLine 62 $sql = \"SELECT munroName, munroID FROM Munro ORDER BY munroName ASC\";\nLine 63 $result = mysqli_query($sql);\nLine 64 while($row = mysqli_fetch_array()) {\nLine 65 echo \"< option value = \" .$row['munroID'].\" > \".$row['munroName'].\"< /option >\";\nLine 66 }\nLine 67 mysqli_close($connection);\nLine 69 ? >\nLine 70 < /select >\n\"\"\"",
+          "question_text": "Identify the username for this database connection.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(e)(ii)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 5,
+              "bottom": 39
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 37,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "Line 63\nThe $connection parameter has been omitted; the correct code should be: \nmysqli_query($connection, $sql)\n\nLine 64\nThe parameter $result has been omitted; the correct code should be \nmysqli_fetch_array($result)",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for missing $connection parameter at Line 63\n1 mark for missing $result parameter at Line 64",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain common PHP database errors and describe how to resolve them to ensure correct query execution.",
+          "context": "When this code is executed, the following error messages are produced:\n\n\"\"\"text\nPHP Error Message\nWarning: mysqli_query() error in addClimb.php on line 63\nWarning: mysqli_fetch_array() error in addClimb.php on line 64\n\"\"\"",
+          "question_text": "Explain these errors and describe how they could be resolved.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(e)(i)"]
+        },
+        {
+          "question_id": "11(f)(i)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 38,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 54,
+              "bottom": 64
+            }
+          ],
+          "expected_response": "The script will perform a find maximum algorithm to display the forename and surname of the climber with the highest number of climbs in the database.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for find maximum algorithm.\n1 mark for displaying details of climber with the highest number of climbs.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Design",
+          "description": "Describe the intended functional purpose of a server-side process design involving loops and queries.",
+          "context": "The \u2018View Climbs\u2019 page is used to display details of climbs completed by registered users of the website. The design of one process performed by the code is shown below.\n\n1. set $numClimbers to number of climbers in Climber table\n2. set $most = 0\n3. start loop from 1 to $numClimbers\n4. set $climberID = loop\n5. set $howMany = number of climbs completed by $climberID\n6. if $howMany > $most then\n7. set $most = $howMany\n8. end if\n9. end loop\n10. create query to select full name of climber(s) with number of climbs completed = $most\n11. execute query and assign results to $result\n12. assign $result to array $target\n13. display forename(s) and surname(s) stored in $target",
+          "question_text": "Describe the intended purpose of this design.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(f)(ii)",
+          "qp_bounds": [
+            {
+              "page": 29,
+              "top": 83,
+              "bottom": 88
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 64,
+              "bottom": 80
+            }
+          ],
+          "expected_response": "At Line 4, the climberID is set to the index of the loop and at Line 5, howMany is set to the number of climbs completed by this climber. However, if the record with this climberID does not exist in the database (for example, the record may have been deleted at some point), then an error may be generated at Line 5.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for explanation.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Identify and explain a potential logic or performance problem within a provided server-side design.",
+          "context": "5. set $howMany = number of climbs completed by $climberID",
+          "question_text": "Identify a potential problem at line 5 of the design.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(f)(i)"]
+        }
+      ]
+    }
+  ]
+}

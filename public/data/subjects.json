@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "learningMaterialsUrl": "https://github.com/callum-glasgow/Scot_Computer_Science",
+  "subjects": [
+    {
+      "id": "CS",
+      "name": "Computer Science",
+      "shortName": "Comp Sci",
+      "description": "Past papers with focused practice by section.",
+      "icon": "cpu",
+      "levels": [
+        {
+          "id": "N5",
+          "label": "National 5",
+          "badge": "N5",
+          "paperIds": ["2022", "2023", "2024", "2025", "specimen"]
+        },
+        {
+          "id": "H",
+          "label": "Higher",
+          "badge": "H",
+          "paperIds": ["2022", "2023", "2024", "2025", "specimen"]
+        },
+        {
+          "id": "AH",
+          "label": "Advanced Higher",
+          "badge": "AH",
+          "paperIds": ["2022", "2023", "2024", "2025", "specimen"]
+        }
+      ],
+      "modes": [
+        {
+          "id": "fullpaper",
+          "label": "Full paper",
+          "description": "All sections, full coverage.",
+          "tone": {
+            "background": "#f4f4f5",
+            "border": "#d4d4d8",
+            "text": "#111827",
+            "darkBackground": "#e5e7eb",
+            "darkBorder": "#cbd5e1",
+            "darkText": "#e2e8f0"
+          }
+        },
+        {
+          "id": "computersystems",
+          "label": "Computer systems",
+          "description": "Architecture, data, and systems logic.",
+          "tone": {
+            "background": "#ede9fe",
+            "border": "#c4b5fd",
+            "text": "#2e1065",
+            "darkBackground": "#2b1f4b",
+            "darkBorder": "#a78bfa",
+            "darkText": "#c4b5fd"
+          },
+          "courseSections": ["Computer systems"],
+          "levelIds": ["N5", "H"]
+        },
+        {
+          "id": "softwaredesign",
+          "label": "Software design",
+          "description": "Algorithms, pseudocode, and data structures.",
+          "tone": {
+            "background": "#ffedd5",
+            "border": "#fdba74",
+            "text": "#7c2d12",
+            "darkBackground": "#3b1f14",
+            "darkBorder": "#fb923c",
+            "darkText": "#fdba74"
+          },
+          "courseSections": ["Software design and development"]
+        },
+        {
+          "id": "webdesign",
+          "label": "Web design",
+          "description": "HTML, CSS, and UI layouts.",
+          "tone": {
+            "background": "#dbeafe",
+            "border": "#93c5fd",
+            "text": "#1e3a8a",
+            "darkBackground": "#1e2a4a",
+            "darkBorder": "#60a5fa",
+            "darkText": "#93c5fd"
+          },
+          "courseSections": ["Web design and development"]
+        },
+        {
+          "id": "databasedesign",
+          "label": "Database design",
+          "description": "Schema, queries, and normalization.",
+          "tone": {
+            "background": "#fee2e2",
+            "border": "#fca5a5",
+            "text": "#7f1d1d",
+            "darkBackground": "#3b1c1f",
+            "darkBorder": "#f87171",
+            "darkText": "#fca5a5"
+          },
+          "courseSections": ["Database design and development"]
+        }
+      ],
+      "papers": [
+        {
+          "id": "2022",
+          "label": "2022"
+        },
+        {
+          "id": "2023",
+          "label": "2023"
+        },
+        {
+          "id": "2024",
+          "label": "2024"
+        },
+        {
+          "id": "2025",
+          "label": "2025"
+        },
+        {
+          "id": "specimen",
+          "label": "Specimen"
+        }
+      ]
+    }
+  ]
+}

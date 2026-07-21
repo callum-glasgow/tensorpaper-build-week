@@ -1,0 +1,1416 @@
+{
+  "level": "AH",
+  "paper": "2023",
+  "question_count": 10,
+  "subquestion_count": 39,
+  "index": {
+    "questions": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9
+    },
+    "subquestions": {
+      "1": {
+        "question_index": 0,
+        "subquestion_index": 0
+      },
+      "2(a)": {
+        "question_index": 1,
+        "subquestion_index": 0
+      },
+      "2(b)(i)": {
+        "question_index": 1,
+        "subquestion_index": 1
+      },
+      "2(b)(ii)": {
+        "question_index": 1,
+        "subquestion_index": 2
+      },
+      "2(b)(iii)": {
+        "question_index": 1,
+        "subquestion_index": 3
+      },
+      "3(a)": {
+        "question_index": 2,
+        "subquestion_index": 0
+      },
+      "3(b)": {
+        "question_index": 2,
+        "subquestion_index": 1
+      },
+      "4(a)": {
+        "question_index": 3,
+        "subquestion_index": 0
+      },
+      "4(b)": {
+        "question_index": 3,
+        "subquestion_index": 1
+      },
+      "4(c)(i)": {
+        "question_index": 3,
+        "subquestion_index": 2
+      },
+      "4(c)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 3
+      },
+      "4(d)(i)": {
+        "question_index": 3,
+        "subquestion_index": 4
+      },
+      "4(d)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 5
+      },
+      "5(a)(i)": {
+        "question_index": 4,
+        "subquestion_index": 0
+      },
+      "5(a)(ii)": {
+        "question_index": 4,
+        "subquestion_index": 1
+      },
+      "5(a)(iii)": {
+        "question_index": 4,
+        "subquestion_index": 2
+      },
+      "5(b)": {
+        "question_index": 4,
+        "subquestion_index": 3
+      },
+      "6(a)": {
+        "question_index": 5,
+        "subquestion_index": 0
+      },
+      "6(b)": {
+        "question_index": 5,
+        "subquestion_index": 1
+      },
+      "7(a)": {
+        "question_index": 6,
+        "subquestion_index": 0
+      },
+      "7(b)": {
+        "question_index": 6,
+        "subquestion_index": 1
+      },
+      "7(c)": {
+        "question_index": 6,
+        "subquestion_index": 2
+      },
+      "7(d)": {
+        "question_index": 6,
+        "subquestion_index": 3
+      },
+      "7(e)": {
+        "question_index": 6,
+        "subquestion_index": 4
+      },
+      "7(f)": {
+        "question_index": 6,
+        "subquestion_index": 5
+      },
+      "7(g)(i)": {
+        "question_index": 6,
+        "subquestion_index": 6
+      },
+      "7(g)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 7
+      },
+      "8": {
+        "question_index": 7,
+        "subquestion_index": 0
+      },
+      "9(a)": {
+        "question_index": 8,
+        "subquestion_index": 0
+      },
+      "9(b)(i)": {
+        "question_index": 8,
+        "subquestion_index": 1
+      },
+      "9(b)(ii)": {
+        "question_index": 8,
+        "subquestion_index": 2
+      },
+      "10(a)": {
+        "question_index": 9,
+        "subquestion_index": 0
+      },
+      "10(b)": {
+        "question_index": 9,
+        "subquestion_index": 1
+      },
+      "10(c)(i)": {
+        "question_index": 9,
+        "subquestion_index": 2
+      },
+      "10(c)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 3
+      },
+      "10(c)(iii)": {
+        "question_index": 9,
+        "subquestion_index": 4
+      },
+      "10(c)(iv)": {
+        "question_index": 9,
+        "subquestion_index": 5
+      },
+      "10(d)(i)": {
+        "question_index": 9,
+        "subquestion_index": 6
+      },
+      "10(d)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 7
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "1",
+      "question_number": 1,
+      "question_context": "A new game is being developed. When the game is being played, details of black and white tiles are stored in a 2-D array of character values.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["1"],
+      "qp_top": {
+        "page": 2,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "1",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 13,
+              "bottom": 53
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 11,
+              "bottom": 30
+            }
+          ],
+          "expected_response": "DECLARE gameBoard AS ARRAY OF \nARRAY OF CHARACTER INITIALLY < 12 \nx 8 >",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for 2D character array with correct dimensions. \nAccept string array. \nAccept dimensions 11 x 7. \nAccept 8x12 and 7x11 if correct data type indicated.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Declare a 2-D array of character values to store a game board grid using a chosen programming language.",
+          "context": "Details of the black and white tiles will be stored in a 2-D array of character values as shown below.\n\nmatching contents of the 2-D array\n\n| | | | | | | | |\n|---|---|---|---|---|---|---|---|\n| B | B | B | B | B | B | B | B |\n| B | B | B | B | B | B | B | B |\n| B | B | B | B | B | B | B | B |\n| B | B | W | B | B | W | W | B |\n| W | W | W | W | W | B | B | B |\n| B | W | W | W | B | W | W | B |\n| B | W | W | W | W | B | W | W |\n| B | W | W | W | B | W | W | W |\n| B | W | W | W | B | W | W | W |\n| B | B | W | B | B | W | W | W |\n| W | W | W | W | W | W | B | W |\n| W | B | W | W | W | W | B | W |",
+          "question_text": "Using a programming language of your choice, declare a 2-D array called gameBoard capable of storing this grid.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "2",
+      "question_number": 2,
+      "question_context": "A ticketing website manages demand for newly released tickets by using a queue to store details of customers. The ticket queue will be implemented as a single linked list. When tickets for events are released, details of customers are added to the end of the linked list, removed from the front upon completion or cancellation of purchases, or removed from their current position if they close their browser.",
+      "subquestion_count": 4,
+      "subquestion_ids": ["2(a)", "2(b)(i)", "2(b)(ii)", "2(b)(iii)"],
+      "qp_top": {
+        "page": 3,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "2(a)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 5,
+              "bottom": 28
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 30,
+              "bottom": 45
+            }
+          ],
+          "expected_response": "The list simply needs to move in one direction, starting from the first node on the list and working backwards though each item in the list. Once the first item has been processed, it is removed from the list and the next item is processed. There is never any need to move forwards.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for explanation that indicates that traversing in one direction is all that is needed.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the advantages of implementing a queue as a single linked list rather than a double linked list.",
+          "context": "",
+          "question_text": "Explain why this ticket order queue will be implemented as a single linked list rather than a double linked list.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 26,
+              "bottom": 51
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 44,
+              "bottom": 52
+            }
+          ],
+          "expected_response": "The Head of the list will now point to memory location 241, and the node with AmyR is removed from the list.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for updating head.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the changes to node pointers when removing the first element of a single linked list.",
+          "context": "The diagram below shows the contents of the linked list with details of several customers who are in the queue waiting to buy tickets.\n\nAmyR is stored in memory location 187 and will be the next customer able to purchase tickets.\n\n\"\"\"plantuml\n@startuml\nnode \"187\\nAmyR\\n241\" as n1\nnode \"241\\nJulieD\\n193\" as n2\nnode \"193\\nClaraL\\n325\" as n3\nnode \"325\\nAliM\\n115\" as n4\nnode \"115\\nPaulH\\nNull\" as n5\nHead -> n1\nn1 -> n2\nn2 -> n3\nn3 -> n4\nn4 -> n5\n@enduml\n\"\"\"",
+          "question_text": "Describe the changes that will take place within the linked list when user AmyR completes her purchase.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 50,
+              "bottom": 55
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 52,
+              "bottom": 59
+            }
+          ],
+          "expected_response": "The pointer from the node at memory location 241 is changed to point at memory location 325 and the node with ClaraL is removed.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for updating pointer for node 241.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe how pointers are adjusted to remove a specific middle node from a single linked list.",
+          "context": "",
+          "question_text": "Describe the changes that will take place within the linked list when user ClaraL closes her browser.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(b)(i)"]
+        },
+        {
+          "question_id": "2(b)(iii)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 54,
+              "bottom": 62
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 59,
+              "bottom": 69
+            }
+          ],
+          "expected_response": "A node at memory location 227 is created. The pointer from the node at memory location 115 is changed to point to the new node at memory location 227. The pointer from this new node is set to point to Null.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for updating pointer for node 115 and setting pointer of new node to Null.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the steps required to add a new node to the end of an existing single linked list.",
+          "context": "",
+          "question_text": "Describe the changes that will take place within the linked list when a new user, SamK, joins the queue. Assume that his username is stored in memory location 227.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(b)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "3",
+      "question_number": 3,
+      "question_context": "A simplified UML use case diagram for an appointments app is provided. The system allows users to manage appointment details, locations, and reminders.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["3(a)", "3(b)"],
+      "qp_top": {
+        "page": 4,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "3(a)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 5,
+              "bottom": 52
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 9,
+              "bottom": 14
+            }
+          ],
+          "expected_response": "Database to store event details is needed.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for database actor",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Analysis",
+          "description": "Identify an additional actor required for a given system based on a UML use case diagram.",
+          "context": "A simplified UML use case diagram for an appointments app is shown below.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nactor \"user\" as u\nrectangle \" \" {\n  usecase \"add new\\nappointment\" as UC1\n  usecase \"edit appointment\\ndetails\" as UC2\n  usecase \"delete appointment\\ndetails\" as UC3\n  usecase \"enter appointment\\ntitle\" as UC4\n  usecase \"enter appointment\\nlocation\" as UC5\n  usecase \"set appointment\\nreminder\" as UC6\n  \n  u -- UC1\n  u -- UC2\n  u -- UC3\n  \n  UC1 ..> UC4 : <<include>>\n  UC5 ..> UC1 : <<extend>>\n  UC6 ..> UC1 : <<extend>>\n}\n@enduml\n\"\"\"\n\nWhen creating a new appointment, users of the app must enter a title for the appointment. If they wish, users can also add a location for the appointment and set a reminder.",
+          "question_text": "State an additional actor that is required for this system.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "3(b)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 50,
+              "bottom": 57
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 13,
+              "bottom": 32
+            }
+          ],
+          "expected_response": "The include relationship shows a use case that must be carried out in order to complete the base case (in this situation, a title must be provided for any new event) whereas the extend relationship shows an optional use case that adds more functionality to the base case (in this situation, users can enter a location or set a reminder, but they don\u2019t have to).",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correctly describing the difference between the mandatory and optional nature of the include and extend relationships.\nAccept alternative wording for mandatory and optional but explanations must be round the correct way.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Analysis",
+          "description": "Explain the difference between include and extend relationships within a UML use case diagram.",
+          "context": "With reference to the use case diagram above,",
+          "question_text": "explain the difference between include and extend relationships.",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "4",
+      "question_number": 4,
+      "question_context": "A game is being developed where the player controls a footballer, playing against an online opponent. When the game is played for the first time, a player must provide a nationality and a username.",
+      "subquestion_count": 6,
+      "subquestion_ids": ["4(a)", "4(b)", "4(c)(i)", "4(c)(ii)", "4(d)(i)", "4(d)(ii)"],
+      "qp_top": {
+        "page": 6,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "4(a)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 5,
+              "bottom": 83
+            },
+            {
+              "page": 7,
+              "top": 7,
+              "bottom": 68
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 31,
+              "bottom": 51
+            }
+          ],
+          "expected_response": "- This code is instantiating a new object of the Player class\n- It will assign the nationality and username using the parameters provided\n- The constructor code will assign the value 1 to all other properties",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for creation of new object or instance (of the Player class)\nAward 1 mark for instantiating the object by assigning values\nAward 1 mark for assignment details\nNote: list of assigned values on its own \u2013 Award 1 mark only",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the effect of code that instantiates an object and initialises its properties using object-oriented terminology.",
+          "context": "A new player starts with 1 point for their speed, jump, shoot, size and power characteristics. By winning games, players can gain extra points in each of these characteristics. A simplified UML class diagram for a Player object is shown below.\n\n| Player |\n|---|\n| - speed: Integer |\n| - jump: Integer |\n| - shoot: Integer |\n| - size: Integer |\n| - power: Real |\n| - nationality: String |\n| - username: String |\n| + updateSpeed() |\n| + updateJump() |\n| + updateShoot() |\n| + updateSize() |\n| + calcPower() |\n| + getUsername() |\n| + getPower() |\n\nSome of the class declaration code is shown below.\n\n\"\"\"text\nCLASS Player IS { INTEGER speed, INTEGER jump, INTEGER shoot, \nINTEGER size, INTEGER real, STRING nationality , STRING \nusername }\n\nMETHODS\n\nCONSTRUCTOR(STRING nationality , STRING username)\nDECLARE THIS.speed INITIALLY 1\nDECLARE THIS.jump INITIALLY 1\nDECLARE THIS.shoot INITIALLY 1\nDECLARE THIS.size INITIALLY 1\nDECLARE THIS.power INITIALLY 1\nDECLARE THIS.nationality INITIALLY nationality\nDECLARE THIS.username INITIALLY username\nEND CONSTRUCTOR\n\nPROCEDURE updateSpeed()\nSET THIS.speed TO THIS.speed + 1\nEND PROCEDURE\n\nFUNCTION getUsername() RETURNS STRING\nRETURN THIS.username\nEND FUNCTION\n\nFUNCTION getPower() RETURNS REAL\nRETURN THIS.power\nEND FUNCTION\n...\nEND CLASS\n\"\"\"",
+          "question_text": "Making use of appropriate object\u2011oriented programming terminology, describe the effect of the following line of code.\n\nDECLARE newPlayer INITIALLY Player(\"French\", \"Player1626\")",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(b)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 5,
+              "bottom": 43
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 51,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "PROCEDURE calcPower()\nSET THIS.power TO \n(THIS.speed + THIS.jump + \nTHIS.shoot + THIS.size) / 4\nEND PROCEDURE",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for use of correct properties in calculation and assignment\nAward 1 mark for method coded as a procedure.\nAccept answers that don\u2019t make use of THIS.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement a class method to calculate a value based on the average of several object properties.",
+          "context": "A player\u2019s power rating is calculated by working out the average of the speed, jump, shoot and size points.",
+          "question_text": "Using a programming language with which you are familiar, write code to implement the calcPower() method.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(a)"]
+        },
+        {
+          "question_id": "4(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 5,
+              "bottom": 52
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 67,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "This code creates an array of objects belonging to the Player class and sets the first element of the array to the newPlayer object.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for creation of array of Player objects\nAward 1 mark for assignment of first element in the array",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the purpose of code used to declare and initialise an array of objects.",
+          "context": "Players can join a league with nine other players. The league table is sorted in descending order of power.\n\n| Player ID | Power |\n|---|---|\n| Player1626 | 18.5 |\n| Player1762 | 17.25 |\n| Player2262 | 16.0 |\n| Player3562 | 14.75 |\n| Player1092 | 14.5 |\n| Player1827 | 12.75 |\n| Player1468 | 12.25 |\n| Player8372 | 11.5 |\n| Player6391 | 9.5 |\n| Player2864 | 9.0 |",
+          "question_text": "Using appropriate object\u2011oriented terminology, explain the purpose of the code below.\n\nDECLARE league AS ARRAY OF Player INITIALLY [Null] * 10\nSET league[0] TO newPlayer",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 51,
+              "bottom": 88
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 9,
+              "bottom": 31
+            }
+          ],
+          "expected_response": "Line 2003\nWHILE swapped (AND numPlayers >= \n\nLine 2006\nIF league[loop].getPower() < league[loop+1].getPower() \nTHEN\n\nLine 2010\nSET swapped TO True",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for Line 2003 and Line 2010 both correct\nAward 1 mark for correct comparison in Line 2006. Accept IF league[loop+1].getPower() >= league[loop].getPower() THEN as an alternative comparison. This mark can be awarded if even method has not been used.\nAward 1 mark for correct use of getPower() method in Line 2006",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete the logic for a bubble sort algorithm to arrange data in descending order.",
+          "context": "The incomplete code below is used to arrange the league table details in descending order of power by applying a bubble sort algorithm to the league variable defined in part (i) above.\n\n\"\"\"text\nLine 2001 DECLARE numPlayers INITIALLY 9\nLine 2002 DECLARE swapped INITIALLY TRUE\nLine 2003 WHILE ___\nLine 2004 SET swapped TO FALSE\nLine 2005 FOR loop FROM 0 TO numPlayers-1 DO\nLine 2006 IF ___\nLine 2007 SET temp TO league[loop]\nLine 2008 SET league[loop] TO league[loop +1]\nLine 2009 SET league[loop+1] TO temp\nLine 2010 ___\nLine 2011 END IF\nLine 2012 END FOR\nLine 2013 SET numPlayers TO numPlayers - 1\nLine 2014 END WHILE\n\"\"\"",
+          "question_text": "Using a programming language of your choice, write the code needed to complete Lines 2003, 2006 and 2010.",
+          "answer_template_md": "Line 2003 WHILE <input (1)>\nLine 2006 IF <input (2)>\nLine 2010 <input (3)>",
+          "extra_context": ["Q4(c)(i)"]
+        },
+        {
+          "question_id": "4(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 5,
+              "bottom": 56
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 31,
+              "bottom": 51
+            }
+          ],
+          "expected_response": "Inheritance is when a hierarchy of classes that share core properties and methods can be defined. The parent or superclass becomes the blueprint for all related subclasses. In this situation, the Fireball and Multiball subclasses automatically inherit all properties and methods defined for the Ball superclass with the Multiball class having 2 additional properties.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for accurately referring the classes in the UML class diagram with superclass Ball with subclasses Fireball and Multiball both inheriting all the properties and methods of the Ball superclass.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the concept of inheritance by referring to relationships between classes in a UML diagram.",
+          "context": "During the game, players can collect power\u2011ups that allow them to change the type of ball being used. For example, the ball can become bigger or smaller, faster or slower, it can become an unstoppable fire ball or split into multiple balls.\n\nThe UML class diagram below shows the classes used to represent each ball type that is possible.\n\n\"\"\"plantuml\n@startuml\nclass Ball {\n- diameter: Integer\n- speed: Integer\n- appearance: String\n- bounce: Boolean\n+ Ball()\n+ makeBig()\n+ makeSmall()\n+ makeFast()\n+ makeSlow()\n+ rebound()\n}\n\nclass Fireball {\n+ fire()\n+ rebound()\n}\n\nclass Multiball {\n- numberBalls: Integer\n+ Multiball()\n+ cloneBall()\n}\n\nBall <|-- Fireball\nBall <|-- Multiball\n@enduml\n\"\"\"",
+          "question_text": "By referring to details in the UML class diagram above, explain what is meant by inheritance.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 55,
+              "bottom": 83
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 51,
+              "bottom": 57
+            }
+          ],
+          "expected_response": "Polymorphism",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for polymorphism\nAccept also overriding",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Identify the object-oriented feature where a subclass overrides a method from its superclass.",
+          "context": "The code used to define the rebound() method in the Ball and Fireball classes is shown below.\n\nBall Method\n\"\"\"text\nPROCEDURE rebound()\nSET THIS.bounce TO TRUE\nEND PROCEDURE\n\"\"\"\n\nFireball Method\n\"\"\"text\nOVERRIDE PROCEDURE rebound()\nSET THIS.bounce TO FALSE\nEND PROCEDURE\n\"\"\"",
+          "question_text": "Name the feature of object\u2011oriented programming illustrated by this example.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(d)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "5",
+      "question_number": 5,
+      "question_context": "EnviroScot has set up 500 weather stations across Scotland to track rainfall data. A program is being developed to analyse the collected data, which is stored in records and arrays.",
+      "subquestion_count": 4,
+      "subquestion_ids": ["5(a)(i)", "5(a)(ii)", "5(a)(iii)", "5(b)"],
+      "qp_top": {
+        "page": 12,
+        "top": 4
+      },
+      "subquestions": [
+        {
+          "question_id": "5(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 4,
+              "bottom": 96
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 6,
+              "top": 9,
+              "bottom": 39
+            }
+          ],
+          "expected_response": "1. set readings position = 0\n2. set numLAFound = 0\n3. while numLAFound < 32\n4. if LA for current reading is not already stored in the rainfall array then\n5. store LA in rainfall array at numLAFound position\n6. add 1 to numLAFound\n7. end if\n8. add 1 to readings position\n9. end while",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for traversing readings array\nAward 1 mark for identifying unique value in readings array\nAward 1 mark for storing each unique LA found in an appropriate position of the rainfall array",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design an algorithm using pseudocode to extract a unique list of values from an array of records.",
+          "context": "The structure diagram below shows the design of the program.\n\n\"\"\"plantuml\n@startuml\nnode \"Climate\\nTracker\" as CT\nnode \"Read weather\\ndata from file\" as N1\nnode \"Extract unique\\nlocal authority\\nnames\" as N2\nnode \"Insertion sort\\nlocal authority\\nnames\" as N3\nnode \"Calculate\\naverage rainfall\\nfor each local\\nauthority\" as N4\nnode \"Compare local\\nauthority data\" as N5\nCT -- N1\nCT -- N2\nCT -- N3\nCT -- N4\nCT -- N5\n@enduml\n\"\"\"\n\nAt the start of the program, the data is read from the CSV file into the program and stored in an array of 500 records called readingsArray with the following record structure:\n\n\"\"\"text\nRECORD reading IS { STRING place, STRING authority, INTEGER rainfall }\n\"\"\"\n\nA sample of the data held in readingsArray is shown below.\n\n| place | authority | rainfall |\n|---|---|---|\n| Inverurie | Aberdeenshire | 5 |\n| Plockton | Highland | 16 |\n| Inverary | Argyll and Bute | 14 |\n| Braemar | Aberdeenshire | 6 |\n| Cumbernauld | North Lanarkshire | 11 |\n| Dunstaffnage | Argyll and Bute | 15 |\n| Nairn | Highland | 6 |\n| Paisley | Renfrewshire | 11 |\n| Wick | Highland | 7 |\n| ... | ... | ... |\n\nUsing the data in the readingsArray, the program must calculate the average rainfall for each local authority and store the results in an array of 32 records called rainfallArray. The structure of each record in the rainfallArray array is shown below.\n\n\"\"\"text\nRECORD rainfall IS { STRING local, INTEGER averageRainfall }\n\"\"\"",
+          "question_text": "Using pseudocode, design an algorithm that will extract a unique list of local authority names from the readingsArray and store them in the rainfallArray.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 4,
+              "bottom": 43
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 6,
+              "top": 38,
+              "bottom": 60
+            }
+          ],
+          "expected_response": "Line 6\n(position > 0) and (temp < \nrainfallArray[position-1].local) do\n\nLine 7\nset rainfallArray[position].local = \nrainfallArray[position-1].local\n\nLine 10\nset rainfallArray[position].local = \ntemp",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for complex condition at Line 6.\nNote: Accept while(position > 0) and rainfallArray[position-1].local > temp as an alternative answer.\nAward 1 mark for moving larger values to the next position in the array at Line 7\nAward 1 mark for inserting current value in gap created by move at Line 10",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete the logic for an insertion sort algorithm to arrange local authority names in alphabetical order.",
+          "context": "The local authority names stored in the rainfallArray array must be arranged in alphabetical order using the insertion sort algorithm. An incomplete algorithm for an insertion sort is shown below.\n\n\"\"\"text\n1. set temp = \"\"\n2. set position = 0\n3. for loop = 1 to 31 do\n4.   set temp to rainfallArray[loop].local\n5.   set position = loop\n6.   while ___________________________________\n7.   ___________________________________________\n8.   set position = position - 1\n9.   end while\n10. _________________________________________\n11. end loop\n\"\"\"",
+          "question_text": "Using pseudocode, write the instructions needed to complete the insertion sort design at lines 6, 7 and 10.",
+          "answer_template_md": "6. while <input (1)>\n7. <input (2)>\n10. <input (3)>",
+          "extra_context": ["Q5(a)(i)"]
+        },
+        {
+          "question_id": "5(a)(iii)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 41,
+              "bottom": 53
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 7,
+              "top": 9,
+              "bottom": 70
+            }
+          ],
+          "expected_response": "1. for loop1 = 0 to 31 do\n2. set total = 0\n3. set average = 0\n4. set count = 0\n5. for loop2 = 0 to 499 do\n6. if rainfallArray[loop1].local= readingsArray[loop2].authority then\n7. set total = total + readingsArray[loop2].rainfall\n8. set count = count + 1\n9. end if\n10. end loop 2\n11. set average = round( total / count)\n12. set rainfallArray[loop1].averageRainfall = average\n13. end loop 1",
+          "max_mark": 4,
+          "additional_guidance": "Award 1 mark for loop needed to process each LA average (loop of 32)\nAward 1 mark for traversing readingsArray to find each occurrence of unique local authority names\nAward 1 mark for updating of counter to record number of readings for each local authority.\nAward 1 mark for calculation of average with rounding to the nearest integer. Note: no mark should be awarded for the use of the INT function.\n\nNote:\nCandidates need to:\nInitial total and number of readings\nTraverse the readingsArray to find unique LA names\nAdd the matching rainfall figure to the running total\nUpdate number of readings found\nCalculate and round the average\nStore in the rainfallArray array",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design an algorithm using pseudocode to calculate and store average values rounded to the nearest integer.",
+          "context": "In the calculation of the average rainfall for each local authority, any calculated averages with a decimal value must be rounded to the nearest integer.",
+          "question_text": "Using pseudocode, design an algorithm to calculate the average rainfall for each local authority and store the results in the rainfallArray.",
+          "answer_template_md": null,
+          "extra_context": ["Q5(a)(i)"]
+        },
+        {
+          "question_id": "5(b)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 51,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 9,
+              "bottom": 85
+            }
+          ],
+          "expected_response": "1. display bar chart heading\n2. for user = 1 to 4 do\n3. ask user for the name of a local authority\n4. store value entered in location\n5. set low = 0\n6. set high = 31\n7. found = false\n8. while not(found) and low <= high\n9. set mid = (low + high)/2\n10. if rainfallArray[mid].local = location then\n11. set found = true\n12. end if\n13. if rainfallArray[mid].local < location then\n14. set low = mid + 1\n15. end if\n16. if rainfallArray[mid].local > location then\n17. set high = mid - 1 \n18. end if\n19. end while loop\n20. display location\n21. for stars = 0 to (rainfallArray[mid].averageRainfall - 1) do\n22. display \"*\" on same line as location\n23. end stars loop\n24. display new line\n25. end user loop",
+          "max_mark": 6,
+          "additional_guidance": "Award 1 mark for asking user to enter 4 local authorities AND displaying bar chart heading\nAward 1 mark for correctly initialising and updating found and mid needed for the binary search\nAward 1 mark for conditional loop needed for the binary search\nAward 1 mark for correctly initialising and updating low and high needed for the binary search\nAward 1 mark for using result of binary search in the display (equivalent of Line 21)\nAward 1 mark for displaying location name together with stars used to represent the average rainfall for each selected LA.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Design a complex algorithm that uses binary search to find data and displays the results in a diagram.",
+          "context": "The program is required to compare the average rainfall for four local authorities. Users should be able to enter the names of four local authorities. The program will then use the binary search algorithm to find each local authority and its associated average rainfall. The output from the program will be a diagram showing the average rainfall for each of the four local authorities entered by the user. Sample output from the program is shown below.\n\n\"\"\"text\nAverage rainfall (cm) for the requested local authorities\nBorders **************\nInverclyde ***********\nStirling *****\nHighlands ****************\n\"\"\"",
+          "question_text": "Using pseudocode, design an algorithm to:\n- enter the names of the local authorities requested by the user\n- apply the binary search algorithm to find the rainfall data for each local authority requested by the user\n- display the diagram as shown in the sample output with one asterisk (*) representing 1 cm of average rainfall.",
+          "answer_template_md": null,
+          "extra_context": ["Q5(a)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "6",
+      "question_number": 6,
+      "question_context": "A relational database system is being designed for a university to manage rentals for on-campus accommodation in three accommodation blocks: Clyde House, Hebridean Place, Lothian Way. The system will store rental details in three separate tables: Student, Accommodation and Rental.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["6(a)", "6(b)"],
+      "qp_top": {
+        "page": 14,
+        "top": 11
+      },
+      "subquestions": [
+        {
+          "question_id": "6(a)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 11,
+              "bottom": 87
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 15,
+              "bottom": 44
+            }
+          ],
+          "expected_response": "@startuml\nentity Student\nentity Rental <<weak>>\nentity Accommodation\nStudent ||--|{ Rental : makes\nRental }|--|| Accommodation : is for\n@enduml",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for weak/strong entities correct\nAward 1 mark for correct relationship participation between Student and Rental\nAward 1 mark for correct relationship participation between Rental and Accommodation\nNote: do not penalise cardinality\nNote: accept double-edged box as indication of weak entity.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Draw an entity-relationship diagram indicating cardinality, participation, and whether entities are strong or weak.",
+          "context": "Sample data to be stored in these tables is shown below.\n\nStudent\n| studentID | firstName | surnameName | email | courseID |\n|---|---|---|---|---|\n| SJME3456 | Stephanie | Jones | stephanie@zmail.com | ME3456 |\n| JRCS4455 | James | Ritchie | jgritchie@coldmail.com | CS4455 |\n| ... | ... | ... | ... | ... |\n\nAccommodation\n| accomID | accomBlock | costPerMonth |\n|---|---|---|\n| HEB24 | Hebridean Place | 450 |\n| CLY56 | Clyde House | 425 |\n| LOT24 | Lothian Way | 475 |\n| ... | ... | ... |\n\nRental\n| startDate | endDate | studentID | accomID |\n|---|---|---|---|\n| 03/09/2022 | 17/12/2022 | SJME3456 | CLY56 |\n| 17/09/2022 | 28/05/2023 | JRCS4455 | HEB24 |\n| ... | ... | ... | ... |\n\n\"\"\"text\nThe following constraints apply to the university accommodation rental system:\n\u2022 the system being developed will only store details of students who rent on-campus accommodation\n\u2022 all accommodation is identified by a unique accommodation ID\n\u2022 all students are identified by a unique student ID formed by concatenating the student\u2019s initials with their courseID\n\u2022 accommodation that is being refurbished is not available for rental.\n\"\"\"",
+          "question_text": "Draw the entity-relationship diagram for the university accommodation rental system. Your diagram should clearly indicate:\n\u2022 the cardinality of each relationship\n\u2022 the relationship participation for each entity\n\u2022 whether each entity is strong or weak.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Entities: Student, Accommodation, Rental\n' - Constraints: indicate cardinality, participation, and entity strength (strong/weak)\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "6(b)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 86,
+              "bottom": 93
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 43,
+              "bottom": 74
+            }
+          ],
+          "expected_response": "The key values are formed by combining a student\u2019s initials and their courseID. \nIf a student changes their name (or course) at some point in the future, the primary key values would need to be updated accordingly.\nAlso, if two students on the same course have the same initials, this will be problematic.\nThis can be resolved by adding a surrogate key that stores an auto generated integer value as details of a student are added the Student table.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for description of problem resulting from the need to update the primary key values at some point in the future.\nAward 1 mark for identifying that a surrogate key could be used to resolve the problem.\nAccept adding a new field that makes use of auto increment and making that the primary key field, while still retaining the data listed in the studentID field.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Identify a potential problem with a primary key and suggest a resolution to ensure uniqueness.",
+          "context": "\"\"\"text\nOne of the constraints for the university accommodation rental system is:\n\u2022 all students are identified by a unique student ID formed by concatenating the student\u2019s initials with their courseID\n\"\"\"",
+          "question_text": "Describe a potential problem with the primary key of the Student entity and suggest how this problem could be resolved.",
+          "answer_template_md": null,
+          "extra_context": ["Q6(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "7",
+      "question_number": 7,
+      "question_context": "A company sells computers using a database-driven website. Maintenance is required to ensure the website is compatible with current web technologies and manages product and order data effectively.",
+      "subquestion_count": 8,
+      "subquestion_ids": ["7(a)", "7(b)", "7(c)", "7(d)", "7(e)", "7(f)", "7(g)(i)", "7(g)(ii)"],
+      "qp_top": {
+        "page": 15,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "7(a)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 5,
+              "bottom": 21
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 9,
+              "bottom": 13
+            }
+          ],
+          "expected_response": "Adaptive",
+          "max_mark": 1,
+          "additional_guidance": "Max mark column is empty for this part in the source PDF.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Evaluation",
+          "description": "Identify the type of maintenance required to ensure software compatibility with updated web technologies.",
+          "context": "Maintenance is needed to ensure that the website is compatible with the latest 2023 versions of web technologies, including the server-side database used to store product and order details and the programming languages used in the development of the website.",
+          "question_text": "Name the type of maintenance required.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(b)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 20,
+              "bottom": 56
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 12,
+              "bottom": 73
+            }
+          ],
+          "expected_response": "Efficiency:\nThe Gantt chart provided gives no indication of the duration of any of the tasks. This would make it difficult for the project manager to monitor progress and ensure that the work was carried out on schedule. \nEfficiency:\nThe Gantt chart indicates that two of the tasks can be carried out at the same time. This is helpful when assigning personnel to the tasks to ensure that staff are available when they are needed and once finished, are then free to work on other developments.\nResources:\nThe Gantt chart provided indicates 4 different tasks requiring different skills. This would be helpful for the project manager when assigning people to the individual tasks to ensure that the correct skills sets are available.\nResources:\nThere will be no impact of the management of resources since there is no indication of any specific hardware or software that will be needed to complete the design tasks listed.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark each for a discussion of efficiency and management of resources. Discussion must make reference to the section of Gantt chart provided.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Analysis",
+          "description": "Evaluate the effectiveness of using a Gantt chart for task scheduling and resource management.",
+          "context": "The project manager creates a Gantt chart to plan the development work that will be needed. The design section of the Gantt chart is shown below.\n\n|Design Tasks| | | | | | | | |\n|---|---|---|---|---|---|---|---|---|\n|Data dictionary|\u2588|\u2588| | | | | | |\n|Entity-occurrence diagram| | |\u2588| | | | | |\n|Entity-relationship diagram| | |\u2588|\u2588|\u2588| | | |\n|Query design| | | | | |\u2588|\u2588|\u2588|\n\nThe project manager claims that use of this Gantt chart for planning will help to:\n- improve efficiency and ensure work is completed on time\n- manage resources.",
+          "question_text": "By making reference to the section of the Gantt chart shown, explain why you agree or disagree with these claims.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(c)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 5,
+              "bottom": 96
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 9,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "PRIMARY KEY orderID,\nFOREIGN KEY (custID) REFERENCES Customer(custID),\nCHECK (orderSent IN (\"y\", \"Y\", \"n\", \"N\"))",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for primary key\nAward 1 mark for foreign key\nAward 1 mark for check\nAccept use of OR rather than IN for CHECK clause.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete an SQL CREATE TABLE statement including data types, foreign keys, and validation constraints.",
+          "context": "The following data dictionary has been produced when redesigning the relational database.\n\n### Entity: Customer\n|Attribute name|Key|Type|Size|Required|Validation|\n|---|---|---|---|---|---|\n|custID|PK|varchar|5|yes| |\n|firstName| |varchar|15|yes| |\n|lastName| |varchar|20|yes| |\n|address| |varchar|50|yes| |\n|email| |varchar|30|yes| |\n\n### Entity: Order\n|Attribute name|Key|Type|Size|Required|Validation|\n|---|---|---|---|---|---|\n|orderID|PK|integer| |yes|Auto increment|\n|orderDate| |date| |yes| |\n|custID|FK|varchar|5|yes|Existing custID from Customer table|\n|orderSent| |varchar|1|yes|Restricted choice: y, Y, n, N|\n\n### Entity: Product\n|Attribute name|Key|Type|Size|Required|Validation|\n|---|---|---|---|---|---|\n|prodID|PK|integer| |yes|Auto increment|\n|type| |varchar|7|yes|Restricted choice: Desktop, Laptop, Tablet|\n|make| |varchar|10|yes|Restricted choice: Cell, Orange, Race, Sung|\n|model| |varchar|20|yes| |\n|rating| |integer| |no|Range: 1 to 5|\n|price| |float| |yes|>= 50.00|\n\n### Entity: OrderProduct\n|Attribute name|Key|Type|Size|Required|Validation|\n|---|---|---|---|---|---|\n|orderID|PK/FK|integer| |yes|Existing orderID from Order table|\n|prodID|PK/FK|integer| |yes|Existing prodID from Product table|\n|orderQuantity| |integer| |yes|>=1|\n\nComplete the following SQL statement used to create the Order table.\n\n\"\"\"sql\nCREATE TABLE Order(\n  orderID int NOT NULL auto_increment,\n  orderDate date NOT NULL,\n  custID varchar(5) NOT NULL,\n  orderSent varchar(1) NOT NULL\n  _______________________________\n  _______________________________\n  _______________________________\n);\n\"\"\"",
+          "question_text": "Complete the following SQL statement used to create the Order table.",
+          "answer_template_md": "CREATE TABLE Order(\n  orderID int NOT NULL auto_increment,\n  orderDate date NOT NULL,\n  custID varchar(5) NOT NULL,\n  orderSent varchar(1) NOT NULL,\n  <input (1)>,\n  <input (2)>,\n  <input (3)>\n);",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(d)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 5,
+              "bottom": 24
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 26,
+              "bottom": 31
+            }
+          ],
+          "expected_response": "WHERE price NOT BETWEEN 200 AND 400",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of NOT\n1 mark for correct use of BETWEEN",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Rewrite an SQL WHERE clause using Advanced Higher logical operators like BETWEEN.",
+          "context": "The SQL statement below is executed successfully.\n\n\"\"\"sql\nSELECT type, make, model, price\nFROM Product\nWHERE price < 200 OR price > 400;\n\"\"\"",
+          "question_text": "Re-write the WHERE clause using Advanced Higher logical operators.",
+          "answer_template_md": "WHERE <input>",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(e)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 23,
+              "bottom": 56
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 30,
+              "bottom": 61
+            }
+          ],
+          "expected_response": "For every product in the Product table, the subquery checks whether the prodID appears in the OrderProduct table. When the prodID is found, the subquery then checks whether the relevant order was placed in April 2023. When this is the case, 1 is added to the total number of orders found.\nHAVING is used to check that only products that have been ordered fewer than 12 times will be returned by the subquery.\nSince the subquery does generate matching rows, EXISTS returns the value TRUE and the outer query displays the required results.",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for description of how subquery is used to check for prodID in orders placed in April 2023.\nAward 1 mark for description of use made of HAVING. \nAward 1 mark for description of use made of EXISTS.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain how query results are generated by referencing subqueries, the EXISTS operator, and the HAVING clause.",
+          "context": "The following query is used to display details of products that were ordered fewer than 12 times in April 2023.\n\n\"\"\"sql\nSELECT *\nFROM Product\nWHERE EXISTS\n  (SELECT prodID\n  FROM OrderProduct, Order\n  WHERE OrderProduct.prodID = Product.prodID\n  AND orderDate LIKE \"*/04/2023\"\n  GROUP BY prodID\n  HAVING COUNT(*) < 12);\n\"\"\"",
+          "question_text": "Explain how these results are generated by making reference to the use made of:\n- the subquery\n- the EXISTS operator\n- the HAVING clause",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(f)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 55,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 61,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "AND make IN (\"Cell\", \"Race\", \"Sung\")\nGROUP BY type\nHAVING COUNT(*) < 5;",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of IN\n1 mark for correct use of HAVING",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete an SQL query using aggregate functions, grouping, and search criteria to produce a specified output.",
+          "context": "A query is used to display the number of each type of product that costs less than \u00a3300.\n\nThe sample output from the query shown below is based on products made by Cell, Race and Sung and shows only those with fewer than five available.\n\n|type|Number of products available|\n|---|---|\n|Tablet|3|\n|Desktop|2|\n\nComplete the following SQL query used to produce the sample output shown.\n\n\"\"\"sql\nSELECT type, COUNT(*) AS 'Number of products available'\nFROM Product\nWHERE price < 300\n____________________________\n____________________________\n____________________________\n\"\"\"",
+          "question_text": "Complete the following SQL query used to produce the sample output shown.",
+          "answer_template_md": "SELECT type, COUNT(*) AS 'Number of products available'\nFROM Product\nWHERE price < 300\n<input (1)>\n<input (2)>\n<input (3)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(g)(i)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 5,
+              "bottom": 53
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 68,
+              "bottom": 79
+            }
+          ],
+          "expected_response": "Final testing\nAs a member of the development team, Jill must check that all aspects of the updated system is working correctly before it is released for end-user testing.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct type of testing together with suitable supporting statement",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Testing",
+          "description": "Identify the role of a development team member in conducting component testing.",
+          "context": "The changes made to the updated website must be tested. The test plan includes the following test cases:\n\n|Test|Expected Result|Actual Result|Test Successful?|\n|---|---|---|---|\n|Select the following computer: Type = Desktop, Make = Race, Model = CL2|Specified computer selected using drop-down lists for type, make and model| | |\n|Add selected computer to the cart|Selected computer appears in cart| | |\n|Choose delivery date of Friday 17 June 2023 and make payment|Delivery date selected from calendar and payment made| | |\n\nTwo testers are chosen to complete these tests:\n- Jill \u2014 a member of the development team\n- Ben \u2014 an existing customer asked to test the updated website.",
+          "question_text": "Name the type of testing Jill is undertaking. Give one reason for your choice.",
+          "answer_template_md": "Type of testing: <input (1)>\nReason: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(g)(ii)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 52,
+              "bottom": 58
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 78,
+              "bottom": 87
+            }
+          ],
+          "expected_response": "End-user testing\nAs an existing customer, Ben is an end-user of the updated system and tests the system to check its usability.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct type of testing together with suitable supporting statement",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Testing",
+          "description": "Identify the role of an existing customer in conducting end-user or usability testing.",
+          "context": "Two testers are chosen to complete these tests:\n- Jill \u2014 a member of the development team\n- Ben \u2014 an existing customer asked to test the updated website.",
+          "question_text": "Name the type of testing Ben is undertaking. Give one reason for your choice.",
+          "answer_template_md": "Type of testing: <input (1)>\nReason: <input (2)>",
+          "extra_context": ["Q7(g)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "8",
+      "question_number": 8,
+      "question_context": "A website uses specific Cascading Style Sheets (CSS) rules to determine how image elements are displayed across different device screen widths.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["8"],
+      "qp_top": {
+        "page": 19,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "8",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 13,
+              "bottom": 38
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 15,
+              "bottom": 25
+            }
+          ],
+          "expected_response": "On screens with a display of 767 pixels or less, images will be displayed with a width of 100%; on all other screen widths, images will be displayed with a width of 50%.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for explanation of the max-width\nAward 1 mark for explanation of how images will be displayed",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the effect of CSS code that uses media queries to change image width based on viewport size.",
+          "context": "The CSS code used to display images on a website is shown below.\n\n\"\"\"css\nimg\n{ width: 50%;\n}\n\n@media only screen and (max-width:767px)\n{ img\n{ width: 100%;\n}\n}\n\"\"\"",
+          "question_text": "Explain the effect of this CSS code when displaying website content.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "9",
+      "question_number": 9,
+      "question_context": "A query is executed and the results are returned and stored in a PHP variable. A section of PHP code is then used to display these query results in an HTML table.",
+      "subquestion_count": 3,
+      "subquestion_ids": ["9(a)", "9(b)(i)", "9(b)(ii)"],
+      "qp_top": {
+        "page": 20,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "9(a)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 5,
+              "bottom": 55
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 25,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "The mysqli_num_rows() function at Line 42 is used to check that $result contains at least 1 row",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the use of the mysqli_num_rows() function in a server-side script to check query results.",
+          "context": "A query is executed and the pupilID, firstName and lastName are returned from the query. The returned values are stored in a PHP variable called $result. The contents of $result are shown below.\n\n| 1 | Agatha | Bertrand |\n|---|---|---|\n| 2 | Polly | N'mial |\n\nThe following section of PHP code is used to display the query results in an HTML table.\n\n\"\"\"text\n...\nLine 40 if ( mysqli_num_rows($result) > 0 )\nLine 41 {\nLine 42 echo \"<table>\";\n...\n\"\"\"",
+          "question_text": "Explain the use made of the mysqli_num_rows() function at line 40.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "9(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 54,
+              "bottom": 62
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 33,
+              "bottom": 40
+            }
+          ],
+          "expected_response": "Line 44:\n$row= mysqli_fetch_array($result)",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct use of mysqli_fetch_array() in line 44\nNote: parameter must be correct",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Rewrite the logic for a PHP while loop to iterate through database query results.",
+          "context": "A query is executed and the pupilID, firstName and lastName are returned from the query. The returned values are stored in a PHP variable called $result. The contents of $result are shown below.\n\n| 1 | Agatha | Bertrand |\n|---|---|---|\n| 2 | Polly | N'mial |\n\nThe following section of PHP code is used to display the query results in an HTML table.\n\n\"\"\"text\n...\nLine 40 if ( mysqli_num_rows($result) > 0 )\nLine 41 {\nLine 42 echo \"<table>\";\n\nLine 43 // output each row of the table\nLine 44 while ($row = ___)\nLine 45 {\nLine 46 echo \"___ \".$row[\"pupilID\"].\"___ \".\n        $row[\"firstName\"]. \"___ \".\n        $row[\"lastName\"].\"___ \";\nLine 47 }\nLine 48 echo \"</table>\";\nLine 49 }\n...\n\"\"\"",
+          "question_text": "Re\u2011write Line 44 to show the code needed to produce the HTML table.",
+          "answer_template_md": "while ($row = <input>)",
+          "extra_context": null
+        },
+        {
+          "question_id": "9(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 62,
+              "bottom": 65
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 40,
+              "bottom": 50
+            }
+          ],
+          "expected_response": "Line 46:\necho\"<tr><td>\".$row[\"pupilID\"].\"</td><td>\". \n$row[\"firstName\"]. \n\"</td><td>\".$row[\"lastName\"\n].\"</td></tr>\";",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct use of <tr>, <td>, </td> and </tr> in line 46",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a PHP echo statement to display database results within HTML table elements.",
+          "context": "A query is executed and the pupilID, firstName and lastName are returned from the query. The returned values are stored in a PHP variable called $result. The contents of $result are shown below.\n\n| 1 | Agatha | Bertrand |\n|---|---|---|\n| 2 | Polly | N'mial |\n\nThe following section of PHP code is used to display the query results in an HTML table.\n\n\"\"\"text\n...\nLine 40 if ( mysqli_num_rows($result) > 0 )\nLine 41 {\nLine 42 echo \"<table>\";\n\nLine 43 // output each row of the table\nLine 44 while ($row = ___)\nLine 45 {\nLine 46 echo \"___ \".$row[\"pupilID\"].\"___ \".\n        $row[\"firstName\"]. \"___ \".\n        $row[\"lastName\"].\"___ \";\nLine 47 }\nLine 48 echo \"</table>\";\nLine 49 }\n...\n\"\"\"",
+          "question_text": "Re\u2011write Line 46 to show the code needed to produce the HTML table.",
+          "answer_template_md": "echo \"<input (1)>\".$row[\"pupilID\"].\"<input (2)>\".\n$row[\"firstName\"]. \"<input (3)>\".\n$row[\"lastName\"].\"<input (4)>\";",
+          "extra_context": ["Q9(b)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "10",
+      "question_number": 10,
+      "question_context": "A company sells computers using a database-driven website. Maintenance is required to ensure the website is compatible with the latest web technologies, including the server-side database and programming languages.",
+      "subquestion_count": 8,
+      "subquestion_ids": [
+        "10(a)",
+        "10(b)",
+        "10(c)(i)",
+        "10(c)(ii)",
+        "10(c)(iii)",
+        "10(c)(iv)",
+        "10(d)(i)",
+        "10(d)(ii)"
+      ],
+      "qp_top": {
+        "page": 21,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "10(a)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 5,
+              "bottom": 21
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 13,
+              "top": 9,
+              "bottom": 12
+            }
+          ],
+          "expected_response": "Adaptive",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Evaluation",
+          "description": "Identify the specific type of maintenance required to ensure software compatibility with updated web technologies.",
+          "context": "Maintenance is needed to ensure that the website is compatible with the latest 2023 versions of web technologies, including the server-side database used to store product and order details and the programming languages used in the development of the website.",
+          "question_text": "Name the type of maintenance required.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(b)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 20,
+              "bottom": 52
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 13,
+              "top": 12,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "Efficiency:\nThe Gantt chart provided gives no indication of the duration of any of the tasks. This would make it difficult for the project manager to monitor progress and ensure that the work was carried out on schedule. \nEfficiency:\nThe Gantt chart indicates that two of the tasks can be carried out at the same time. This is helpful when assigning personnel to the tasks to ensure that staff are available when they are needed and once finished, are then free to work on other developments.\nResources:\nThe section of Gantt chart provided indicates 3 different tasks requiring different skills. This would be helpful for the project manager when assigning people to the individual tasks to ensure that the correct skills sets are available.\nResources:\nThere will be no impact of the management of resources since there is no indication of any specific hardware or software that will be needed to complete the design tasks listed.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark each for a discussion of efficiency and management of resources. Discussion must make reference to the section of Gantt chart provided.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Analysis",
+          "description": "Evaluate the use of a Gantt chart for scheduling development tasks and managing project resources.",
+          "context": "The project manager creates a Gantt chart to plan the development work that will be needed. The design section of the Gantt chart is shown below.\n\n|Design Tasks|||||||||\n|---|---|---|---|---|---|---|---|---|\n|User interface design|X|X|||||||\n|Design of server-side processes|||X|X|X||||\n|Develop low-fidelity prototype||||||X|X|X|\n\n(Note: X represents the scheduled duration in the chart grid)\n\nThe project manager claims that use of this Gantt chart for planning will help to:\n* improve efficiency and ensure work is completed on time\n* manage resources.",
+          "question_text": "By making reference to the section of the Gantt chart shown, explain why you agree or disagree with these claims.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 51,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 14,
+              "top": 9,
+              "bottom": 21
+            }
+          ],
+          "expected_response": "<select name=\"ComputerType\">\n<option value =\"desktop\">Desktop</option>\n<option value =\"laptop\">Laptop</option>\n<option value =\"tablet\">Tablet</option>\n</select>",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for correct use of select with name attribute (variable name used is irrelevant)\nAward 1 mark for correct use of value attributes",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write HTML statements using name and value attributes to implement a form drop-down list.",
+          "context": "A prototype of an updated web page is shown below. This page should allow the user to select the type of computer they wish to buy.\n\n\"\"\"text\n+---------------------------------------+\n|            COMPUTER SALES             |\n|            SCOTLAND WIDE!             |\n|                                       |\n| Select computer type  [ Desktop    V ] |\n|                       | Desktop     | |\n|                       | Laptop      | |\n|                       | Tablet      | |\n|                       +-------------+ |\n|                                       |\n|          [ Submit selection ]         |\n+---------------------------------------+\n\"\"\"\n\nScreen 1 User selects 'Desktop', 'Laptop' or 'Tablet'",
+          "question_text": "Making appropriate use of the name and value attributes, write the HTML statements that would be used to implement the 'Select computer type' drop-down list shown in the prototype above.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 22,
+              "top": 5,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 14,
+              "top": 21,
+              "bottom": 69
+            }
+          ],
+          "expected_response": "<?php\nsession_start();\n$make = $_post['ComputerMake'];\n?>\n\n<p> Computer type selected: \n<?php\necho $_session[\"compType\"];\n?>\n</p>\n<p> Computer make selected:\n<?php\necho $make;\n?>\n</p>",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for correct use of session_start()\nAward 1 mark for assignment and display of input value for make to PHP variable using name attribute (NB do not penalise for use of $_get). Note that both the $_post and echo statements must be stated in the solution. Also, accept:\n- echo $_post['ComputerMake']; as alternative to echo $make;\n- $make assigned to a session variable which is later used to display the make\nAward 1 mark for displaying content of PHP session variable $_session['compType']\nNote: do not penalise for use of alternatives to p tag\nAccept any suitable session variable name for computer type and also for posted variable used for computer make.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write server-side PHP and HTML code to display output based on values previously selected by a user.",
+          "context": "When computer type 'Desktop' is selected at Screen 1, Screen 2 shows the web page that is rendered.\n\n\"\"\"text\n+---------------------------------------+\n|            COMPUTER SALES             |\n|            SCOTLAND WIDE!             |\n|                                       |\n| Computer type selected: Desktop       |\n|                                       |\n| Select computer make  [ Cell       V ] |\n|                       | Cell        | |\n|                       | Race        | |\n|                       | Sung        | |\n|                       +-------------+ |\n|                                       |\n|          [ Submit selection ]         |\n+---------------------------------------+\n\"\"\"\nScreen 2 User selects 'Make'\n\nWhen the make 'Race' is selected at Screen 2, Screen 3 shows the web page that is rendered.\n\n\"\"\"text\n+---------------------------------------+\n|            COMPUTER SALES             |\n|            SCOTLAND WIDE!             |\n|                                       |\n| Computer type selected: Desktop       |\n| Computer make selected: Race          |\n|                                       |\n| Select computer model [ CL2        V ] |\n|                       | CL2         | |\n|                       | R456        | |\n|                       +-------------+ |\n|                                       |\n|          [ Submit selection ]         |\n+---------------------------------------+\n\"\"\"\nScreen 3 User selects 'Model'",
+          "question_text": "Write the lines of PHP and HTML code required to create the following part of the output on Screen 3. This code should make use of the input selected by the user at Screens 1 and 2.\n\nComputer type selected: Desktop\nComputer make selected: Race",
+          "answer_template_md": null,
+          "extra_context": ["Q10(c)(i)"]
+        },
+        {
+          "question_id": "10(c)(iii)",
+          "qp_bounds": [
+            {
+              "page": 23,
+              "top": 5,
+              "bottom": 51
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 15,
+              "top": 9,
+              "bottom": 36
+            }
+          ],
+          "expected_response": "$server=\"ComputerSales_Host\";\n$username=\"visitor\";\n$password=\"Comp5A135\";\n$database=\"ComputerSales\";\n\n$conn = mysqli_connect($server, $username, $password, $database);\n\n$result = mysqli_query($conn,$query);",
+          "max_mark": 3,
+          "additional_guidance": "Award 1 mark for correct assignment use of details provided in question (password, server, database and user). This may be indicated as separate assignment statements (as in the sample solution) or as parameter values of the mysqli_connect() function.\nAward 1 mark for correct use of mysqli_connect()function in connection code (with correct 4 parameters.\nAward 1 mark for correct use of mysqli_query() function (using the PHP variable $query)",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write PHP code to connect to a database and extract specific values based on a query.",
+          "context": "The data required to generate the new drop-down list required for Screen 3 is extracted from the Product table of a database called ComputerSales.\n\nSample data stored in the Product table is shown below.\n\n| prodID | type | make | model | price |\n|---|---|---|---|---|\n| 1 | Desktop | Cell | C34 | 399 |\n| 2 | Desktop | Race | CL2 | 299 |\n| 3 | Desktop | Race | R456 | 499 |\n| 4 | Laptop | Sung | S34 | 359 |\n\nThe query used to extract this data from the database is stored in a PHP variable called $query.\n\nYour code should make appropriate use of the following connection details:\n* password = Comp5A135\n* server = ComputerSales_Host\n* user = visitor",
+          "question_text": "Using PHP, write the code needed to successfully connect to the database and extract the values required for the 'Select computer model' drop-down list from the database.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(c)(ii)"]
+        },
+        {
+          "question_id": "10(c)(iv)",
+          "qp_bounds": [
+            {
+              "page": 23,
+              "top": 50,
+              "bottom": 61
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 15,
+              "top": 36,
+              "bottom": 61
+            }
+          ],
+          "expected_response": "HTML:\nThe data would be displayed using the HTML SELECT element. The individual models within the statement would be the values of the HTML option element.\n\nPHP:\nA while loop would be used with the PHP mysqli_fetch_array() function to process each individual row of the array containing the query results and the PHP echo statement would be used to display the individual models.",
+          "max_mark": 2,
+          "additional_guidance": "Award 1 mark for explanation of how relevant HTML elements would be used.\nAward 1 mark for explanation how relevant PHP constructs and functions would be used.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain how the results of a database query are used to dynamically populate an HTML drop-down list.",
+          "context": "The data required to generate the new drop-down list required for Screen 3 is extracted from the Product table of a database called ComputerSales. The query used to extract this data from the database is stored in a PHP variable called $query.",
+          "question_text": "Explain how the results returned from the query in (c) part (iii) above would be used to display the data shown in the drop-down list for Screen 3.\n\nYour explanation should refer to relevant HTML and PHP statements and constructs.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(c)(iii)"]
+        },
+        {
+          "question_id": "10(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 24,
+              "top": 5,
+              "bottom": 53
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 15,
+              "top": 61,
+              "bottom": 71
+            }
+          ],
+          "expected_response": "Final testing\nAs a member of the development team, Jill must check that all aspects of the updated system is working correctly before it is released for end-user testing.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct type of testing together with suitable supporting statement",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Testing",
+          "description": "Identify the specific type of testing undertaken by a member of the development team.",
+          "context": "The changes made to the updated website must be tested. The test plan includes the following test cases:\n\n| Test | Expected Result | Actual Result | Test Successful? |\n|---|---|---|---|\n| Select the following computer: Type = Desktop, Make = Race, Model = CL2 | Specified computer selected using drop-down lists for type, make and model | | |\n| Add selected computer to the cart | Selected computer appears in cart | | |\n| Choose delivery date of Friday 17 June 2023 and make payment | Delivery date selected from calendar and payment made | | |\n\nTwo testers are chosen to complete these tests:\n* Jill \u2014 a member of the development team\n* Ben \u2014 an existing customer asked to test the updated website.",
+          "question_text": "Name the type of testing Jill is undertaking. Give one reason for your choice.",
+          "answer_template_md": "Testing type: <input>\nReason: <input>",
+          "extra_context": null
+        },
+        {
+          "question_id": "10(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 24,
+              "top": 52,
+              "bottom": 58
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 15,
+              "top": 71,
+              "bottom": 80
+            }
+          ],
+          "expected_response": "End-user testing\nAs an existing customer, Ben is an end-user of the updated system and tests the system to check its usability.",
+          "max_mark": 1,
+          "additional_guidance": "Award 1 mark for correct type of testing together with suitable supporting statement",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Testing",
+          "description": "Identify the type of testing performed by an existing customer to validate a web application.",
+          "context": "Two testers are chosen to complete these tests:\n* Jill \u2014 a member of the development team\n* Ben \u2014 an existing customer asked to test the updated website.",
+          "question_text": "Name the type of testing Ben is undertaking. Give one reason for your choice.",
+          "answer_template_md": "Testing type: <input>\nReason: <input>",
+          "extra_context": ["Q10(d)(i)"]
+        }
+      ]
+    }
+  ]
+}

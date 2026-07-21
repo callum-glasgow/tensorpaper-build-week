@@ -1,0 +1,1532 @@
+{
+  "level": "AH",
+  "paper": "specimen",
+  "question_count": 10,
+  "subquestion_count": 42,
+  "index": {
+    "questions": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9
+    },
+    "subquestions": {
+      "1": {
+        "question_index": 0,
+        "subquestion_index": 0
+      },
+      "2(a)": {
+        "question_index": 1,
+        "subquestion_index": 0
+      },
+      "2(b)": {
+        "question_index": 1,
+        "subquestion_index": 1
+      },
+      "2(c)": {
+        "question_index": 1,
+        "subquestion_index": 2
+      },
+      "3(a)": {
+        "question_index": 2,
+        "subquestion_index": 0
+      },
+      "3(b)": {
+        "question_index": 2,
+        "subquestion_index": 1
+      },
+      "3(c)(i)": {
+        "question_index": 2,
+        "subquestion_index": 2
+      },
+      "3(c)(ii)": {
+        "question_index": 2,
+        "subquestion_index": 3
+      },
+      "3(c)(iii)": {
+        "question_index": 2,
+        "subquestion_index": 4
+      },
+      "3(d)": {
+        "question_index": 2,
+        "subquestion_index": 5
+      },
+      "4(a)(i)": {
+        "question_index": 3,
+        "subquestion_index": 0
+      },
+      "4(a)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 1
+      },
+      "4(b)(i)": {
+        "question_index": 3,
+        "subquestion_index": 2
+      },
+      "4(b)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 3
+      },
+      "4(b)(iii)": {
+        "question_index": 3,
+        "subquestion_index": 4
+      },
+      "4(b)(iv)": {
+        "question_index": 3,
+        "subquestion_index": 5
+      },
+      "4(c)": {
+        "question_index": 3,
+        "subquestion_index": 6
+      },
+      "5": {
+        "question_index": 4,
+        "subquestion_index": 0
+      },
+      "6": {
+        "question_index": 5,
+        "subquestion_index": 0
+      },
+      "7(a)(i)": {
+        "question_index": 6,
+        "subquestion_index": 0
+      },
+      "7(a)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 1
+      },
+      "7(b)(i)": {
+        "question_index": 6,
+        "subquestion_index": 2
+      },
+      "7(b)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 3
+      },
+      "7(c)": {
+        "question_index": 6,
+        "subquestion_index": 4
+      },
+      "7(d)(i)": {
+        "question_index": 6,
+        "subquestion_index": 5
+      },
+      "7(d)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 6
+      },
+      "7(e)": {
+        "question_index": 6,
+        "subquestion_index": 7
+      },
+      "7(f)(i)": {
+        "question_index": 6,
+        "subquestion_index": 8
+      },
+      "7(f)(ii)": {
+        "question_index": 6,
+        "subquestion_index": 9
+      },
+      "8": {
+        "question_index": 7,
+        "subquestion_index": 0
+      },
+      "9(a)": {
+        "question_index": 8,
+        "subquestion_index": 0
+      },
+      "9(b)": {
+        "question_index": 8,
+        "subquestion_index": 1
+      },
+      "9(c)": {
+        "question_index": 8,
+        "subquestion_index": 2
+      },
+      "10(a)(i)": {
+        "question_index": 9,
+        "subquestion_index": 0
+      },
+      "10(a)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 1
+      },
+      "10(b)(i)": {
+        "question_index": 9,
+        "subquestion_index": 2
+      },
+      "10(b)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 3
+      },
+      "10(c)(i)": {
+        "question_index": 9,
+        "subquestion_index": 4
+      },
+      "10(c)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 5
+      },
+      "10(d)(i)": {
+        "question_index": 9,
+        "subquestion_index": 6
+      },
+      "10(d)(ii)": {
+        "question_index": 9,
+        "subquestion_index": 7
+      },
+      "10(e)": {
+        "question_index": 9,
+        "subquestion_index": 8
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "1",
+      "question_number": 1,
+      "question_context": "A DJ app allows users to create a playlist. The playlist is implemented using a double linked list.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["1"],
+      "qp_top": {
+        "page": 2,
+        "top": 11
+      },
+      "subquestions": [
+        {
+          "question_id": "1",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 11,
+              "bottom": 46
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 24,
+              "top": 15,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "ADD SONG adds a new node at the end of the linked list. The next pointer of the last item in the playlist, the node at memory location 367, will be changed from NULL to point at the new node. The next pointer of the new node will be set to NULL and its previous pointer will be set to 367.",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for correct updating of the next pointer of the node at memory location 367\n1 mark for correct use of NULL as the next pointer of the new node\n1 mark for correct use of memory location 367 as the previous pointer of the new node",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the sequence of pointer operations required to add a new node to the end of a double linked list.",
+          "context": "The app provides an ADD SONG option. When users select the ADD SONG option, a new node is added to the end of the playlist. \n\nAn example playlist is shown below. The head of this double linked list points to the node stored at memory location 218.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nhide empty members\n\nnode Head\nnode Null1 as \"Null\"\nnode Null2 as \"Null\"\n\nobject \"218\" as n1 {\n    Song1\n    next: 289\n}\nobject \"289\" as n2 {\n    Song2\n    prev: 218 | next: 179\n}\nobject \"179\" as n3 {\n    Song3\n    prev: 289 | next: 431\n}\nobject \"431\" as n4 {\n    Song4\n    prev: 179 | next: 367\n}\nobject \"367\" as n5 {\n    Song5\n    prev: 431\n}\n\nHead --> n1\nn1 <-> n2\nn2 <-> n3\nn3 <-> n4\nn4 <-> n5\nn1 --> Null1 : prev\nn5 --> Null2 : next\n@enduml\n\"\"\"",
+          "question_text": "Describe the operations carried out on the double linked list when selecting the ADD SONG option.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "2",
+      "question_number": 2,
+      "question_context": "A program is used to process the details of 5000 marathon runners using an array of records.",
+      "subquestion_count": 3,
+      "subquestion_ids": ["2(a)", "2(b)", "2(c)"],
+      "qp_top": {
+        "page": 3,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "2(a)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 5,
+              "bottom": 75
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 24,
+              "top": 33,
+              "bottom": 45
+            }
+          ],
+          "expected_response": "IF athletes[i].timeMins > athletes[i+1].timeMins THEN",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for comparing i with i+1\n1 mark for correct use of data structure\nAccept alternative comparison:\nIF runners[i+1] < runners[i] THEN",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Identify the correct comparison condition required to implement a bubble sort algorithm on an array of records.",
+          "context": "Sample runner details are shown below.\n\n| runnerName | runnerNumber | timeMins |\n|---|---|---|\n| Ryan Smith | 2461 | 242 |\n| Graham Philips | 1892 | 233 |\n| Ruth Sturrock | 3781 | 207 |\n| Elizabeth Ferry | 196 | 275 |\n\nThis program processes the details using an array of records based on the following record structure and array declaration.\n\n\"\"\"text\nRECORD Runner IS {STRING runnerName, INTEGER runnerNumber, INTEGER timeMins}\n\nDECLARE athletes AS ARRAY OF Runner INITIALLY [{runnerName = \"name\", runnerNumber = 0, timeMins = 0}] * 5000\n\"\"\"\n\nThe incomplete pseudocode below uses the bubble sort algorithm to sort the athletes array into ascending order of time.\n\n\"\"\"text\n1. set n = 4999\n2. start conditional loop\n3. set swapped = false\n4. start fixed loop i = 0 to n - 1\n5. if ___ > ___ then\n6.   swap athlete details\n7.   set swapped = true\n8. end if\n9. end fixed loop\n10. set n = n - 1\n11. end conditional loop when swapped = false\n\"\"\"",
+          "question_text": "Write the condition needed at line 5 of the algorithm.",
+          "answer_template_md": "if <input (1)> > <input (2)> then",
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 73,
+              "bottom": 78
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 24,
+              "top": 44,
+              "bottom": 61
+            }
+          ],
+          "expected_response": "n is used to control the size of the inner loop which depends on the number of items that are still to be processed\nOR\nn is decreased after a value has been placed in the correct position at the end of the array",
+          "max_mark": 1,
+          "additional_guidance": "1 mark each for either:\n\u2022 controls of inner loop which is used to process unsorted items\n\u2022 counts down from sorted end of the array",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain how a variable is used to control the loop boundaries and improve the efficiency of a bubble sort.",
+          "context": "",
+          "question_text": "Explain why the variable n has been used in this sort.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(a)"]
+        },
+        {
+          "question_id": "2(c)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 77,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 24,
+              "top": 61,
+              "bottom": 81
+            }
+          ],
+          "expected_response": "The algorithm makes use of the Boolean swapped which will terminate the outer loop as soon as a fully sorted list is detected.\nUse of n to control the inner loop reduces the number of comparisons needed during each pass.\nOn average, the bubble sort will make n2 comparisons \u2013 in this case, since n = 5000, 25,000,000 comparisons would be needed.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark each for a maximum of 2 marks:\n\u2022 use of Boolean swapped\n\u2022 use of n to control inner loop\n\u2022 reference to average number of comparisons needed",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Evaluation",
+          "description": "Evaluate the efficiency of the bubble sort algorithm in terms of the number of comparisons required for a large dataset.",
+          "context": "An evaluation of the program would consider the efficiency of the code.",
+          "question_text": "Comment on the efficiency of the bubble sort algorithm used to sort the athletes array into ascending order of time.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "3",
+      "question_number": 3,
+      "question_context": "GlasgowGreen uses an object-oriented program to track the use of hire vehicles across the city.",
+      "subquestion_count": 6,
+      "subquestion_ids": ["3(a)", "3(b)", "3(c)(i)", "3(c)(ii)", "3(c)(iii)", "3(d)"],
+      "qp_top": {
+        "page": 4,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "3(a)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 5,
+              "bottom": 82
+            },
+            {
+              "page": 5,
+              "top": 7,
+              "bottom": 42
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 25,
+              "top": 9,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "registration = \"ABC123\"\nrate = 7.25\nrental = empty array of Hire\ncolour = \"red\"\nnumberHires = 0",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for all 5 correct\nAccept rental array is empty",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "State the initial values stored in the instance variables of a subclass object upon instantiation.",
+          "context": "A simplified UML class diagram for the program is shown below.\n\n| Hire | Vehicle | Car |\n|---|---|---|\n| -date: string<br>-mileage: integer<br>-duration: integer<br>-hireCost: real | -rental: array of Hire []<br>-colour: string<br>-numberHires: integer<br>-rate: real | -registration: string |\n| +Hire() | +addNewHire()<br>+completeHire()<br>+getNumberHires() | +Car()<br>+getRegistration() |\n\nSome of the object-oriented code used in the program is shown below.\n\n\"\"\"text\nLine 1  CLASS Vehicle IS { ARRAY OF Hire rental,  STRING colour, INTEGER numberHires, REAL rate }\nLine 2  METHODS\nLine 3    PROCEDURE addNewHire(STRING date)\nLine 4      SET THIS.rental[THIS.numberHires].date TO date\nLine 5      SET THIS.rental[THIS.numberHires].mileage TO 0\nLine 6      SET THIS.rental[THIS.numberHires].duration TO 0\nLine 7      SET THIS.rental[THIS.numberHires].hireCost TO 0.0\nLine 8    END PROCEDURE\nLine 9    PROCEDURE completeHire (INTEGER mileage, INTEGER duration)\nLine 10     SET THIS.rental[THIS.numberHires].duration TO duration\nLine 11     SET THIS.rental[THIS.numberHires].mileage TO mileage\nLine 12     SET THIS.rental[THIS.numberHires].hireCost TO THIS.rate * THIS.rental[THIS.numberHires].mileage\nLine 13     SET THIS.numberHires TO THIS.numberHires + 1\nLine 14   END PROCEDURE\n...\nLine 23 END CLASS\nLine 24 CLASS Car INHERITS Vehicle WITH { STRING registration }\nLine 25   METHODS\nLine 26     CONSTRUCTOR ( STRING registration, STRING colour )\nLine 27       DECLARE THIS.registration INITIALLY registration\nLine 28       DECLARE THIS.rate INITIALLY 7.25\nLine 29       DECLARE THIS.rental AS ARRAY OF Hire INITIALLY[]\nLine 30       DECLARE THIS.colour INITIALLY colour\nLine 31       DECLARE THIS.numberHires INITIALLY 0\nLine 32     END CONSTRUCTOR\n\"\"\"\n\nA Car object is instantiated using the following statement.\n\n\"\"\"text\nDECLARE car1 AS Car INITIALLY Car (\"ABC123\", \"Red\")\n\"\"\"",
+          "question_text": "State what is stored in all of the instance variables of the car1 object upon instantiation.",
+          "answer_template_md": "registration: <input (1)>\nrate: <input (2)>\nrental: <input (3)>\ncolour: <input (4)>\nnumberHires: <input (5)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "3(b)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 40,
+              "bottom": 49
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 25,
+              "top": 18,
+              "bottom": 25
+            }
+          ],
+          "expected_response": "Encapsulation means that a property cannot be edited directly.\nA method must exist in order to update the registration property.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for use of encapsulation or use of a private property\n1 mark for need for method",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain why direct manipulation of a private property is invalid according to the principle of encapsulation.",
+          "context": "Using appropriate object-oriented terminology, explain why the following statement would be invalid.\n\n\"\"\"text\nSET car1.registration TO \"DEF456\"\n\"\"\"",
+          "question_text": "Using appropriate object-oriented terminology, explain why the following statement would be invalid.",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)"]
+        },
+        {
+          "question_id": "3(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 48,
+              "bottom": 62
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 25,
+              "top": 25,
+              "bottom": 31
+            }
+          ],
+          "expected_response": "Methods from the superclass can be used which avoids the need to code them from scratch",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for reuse of methods already defined in the superclass",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain how the use of inheritance and subclasses reduces development time during program expansion.",
+          "context": "Vehicle hire across the city has proved to be very popular and GlasgowGreen has decided to expand the business by introducing pedal bikes for hire.\nA second subclass of the Vehicle class called Bike must be added to the program.",
+          "question_text": "Explain why the use of subclasses with inheritance will reduce the time needed to add the Bike class to the program.",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)"]
+        },
+        {
+          "question_id": "3(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 61,
+              "bottom": 74
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 25,
+              "top": 30,
+              "bottom": 58
+            }
+          ],
+          "expected_response": "See below.\n@startuml\nHire - Vehicle\nVehicle <|-- Car\nVehicle <|-- Bike\nclass Bike {\n-bikeID\n+Bike()\n+completeHire()\n+getBikeID()\n}\n@enduml",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for Bike class with correct properties and methods\n1 mark for inheritance indicated correctly",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Design",
+          "description": "Design a UML class diagram for a subclass that includes private properties, public methods, and inheritance.",
+          "context": "The Bike class will have one additional private property, bikeID, which is a string value, and three additional public methods called Bike(), completeHire() and getBikeID().",
+          "question_text": "Complete the UML class diagram to include the Bike class, showing all properties and methods. You need only display the name of each class in the existing UML class diagram.",
+          "answer_template_md": "@startuml\n' Assets:\n' - Hire (name only)\n' - Vehicle (name only)\n' - Car (name only)\n' - Bike (show all properties and methods)\n' - bikeID (string, private)\n' - Bike() (public method)\n' - completeHire() (public method)\n' - getBikeID() (public method)\n\n<input>\n@enduml",
+          "extra_context": ["Q3(a)"]
+        },
+        {
+          "question_id": "3(c)(iii)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 5,
+              "bottom": 25
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 25,
+              "top": 58,
+              "bottom": 89
+            }
+          ],
+          "expected_response": "This is an example of polymorphism since the variable vehicleArray belongs to the superclass Vehicle and can be associated with any objects that belong to its subclasses.\nSince the variable vehicleArray belongs to the Vehicle class, it can only access methods that are associated with the superclass and all elements contained within the array must follow that principle.\nAlthough the getRegistration() method is associated with the Car class, it is not associated with the superclass and this attempt to access the method will fail.",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for explanation of the use made of polymorphism\n1 mark for stating that the vehicleArray belongs to the superclass\n1 mark for stating that the getRegistration() method is only associated with the Car class and is not accessible to superclass variables",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the limitations of accessing subclass methods when objects are stored within a superclass array using polymorphism.",
+          "context": "The variable vehicleArray is an array of Vehicle objects. This array stores the details of all the vehicles owned by GlasgowGreen.\nAn object of the Car class is stored in the vehicleArray in position 20.\n\n\"\"\"text\nSET carReg TO vehicleArray[20].getRegistration()\n\"\"\"",
+          "question_text": "Using appropriate object-oriented terminology, explain why the following codes returns an error.",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)"]
+        },
+        {
+          "question_id": "3(d)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 24,
+              "bottom": 37
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 26,
+              "top": 9,
+              "bottom": 43
+            }
+          ],
+          "expected_response": "DECLARE maxPosition INITIALLY 0\nFOR loop FROM 0 TO 124 DO\nIF bikeArray[loop].getNumberHires() > bikeArray[maxPosition].getNumberHires() THEN\n SET maxPosition TO loop\n END IF\nEND FOR\nSEND bikeArray[maxPosition].getBikeID() TO DISPLAY",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for correct use of bikeArray\n1 mark for use of getNumberHires() method\n1 mark for use of getRegistration() method\nAlternative solutions are possible",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement code to find and display the unique identifier of an object containing a maximum attribute value within an array.",
+          "context": "The variable bikeArray is an array of Bike objects. This array stores the details of the 125 bikes owned by GlasgowGreen.\nGlasgowGreen wants to know the ID of the bike that has been hired most often.",
+          "question_text": "Using a programming language of your choice, write the code to find and display the ID of the bike that has been hired most often.",
+          "answer_template_md": null,
+          "extra_context": ["Q3(a)", "Q3(c)(ii)"]
+        }
+      ]
+    },
+    {
+      "question_id": "4",
+      "question_number": 4,
+      "question_context": "A block of flats has several software-controlled lifts to access all eight floors of the building. Developers have been asked to update the existing control software to reduce waiting times for lift users.",
+      "subquestion_count": 7,
+      "subquestion_ids": [
+        "4(a)(i)",
+        "4(a)(ii)",
+        "4(b)(i)",
+        "4(b)(ii)",
+        "4(b)(iii)",
+        "4(b)(iv)",
+        "4(c)"
+      ],
+      "qp_top": {
+        "page": 7,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "4(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 7,
+              "top": 5,
+              "bottom": 36
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 27,
+              "top": 9,
+              "bottom": 38
+            }
+          ],
+          "expected_response": "See Gantt chart below.\n| Activity | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|---|---|---|---|\n| Feasibility Study | X | X | | | | | | | |\n| Requirements Specification | | | X | X | X | | | | |\n| Data Structure Design | | | | | | X | X | | |\n| Software Logic Design | | | | | | X | X | X | X |",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for Feasibility Study, Requirements Specification and Data Structure Design happening sequentially.\n1 mark for overlapping Data Structure Design and Software Logic Design.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Analysis",
+          "description": "Construct a Gantt chart to plan the scheduling of sequential and overlapping project stages.",
+          "context": "Time estimates for the analysis and design stages of this project are listed below:\n\n* carry out feasibility study \u2014 2 days\n* produce requirements specification \u2014 3 days\n* design of data structures \u2014 2 days\n* design of software logic \u2014 4 days.\n\nBoth stages of design should take place at the same time.",
+          "question_text": "Draw a Gantt chart for the analysis and design stages of the project.",
+          "answer_template_md": "@startuml\n' Assets:\n' - carry out feasibility study (2 days)\n' - produce requirements specification (3 days)\n' - design of data structures (2 days)\n' - design of software logic (4 days)\n' - Both stages of design should take place at the same time.\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "4(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 7,
+              "top": 35,
+              "bottom": 40
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 27,
+              "top": 38,
+              "bottom": 50
+            }
+          ],
+          "expected_response": "If the cost of creating the software upgrade is prohibitively high and if the technical abilities of the developers/hardware requirements for the solution are not suitable, it will not be feasible to continue with the development work.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for economic feasibility\n1 mark for technical feasibility",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Analysis",
+          "description": "Explain why economic and technical feasibility studies are necessary before a project proceeds.",
+          "context": "",
+          "question_text": "Explain why economic and technical feasibility must be considered before proceeding with any project.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 7,
+              "top": 39,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 27,
+              "top": 50,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "SET lifts TO [ [ ] ] * 8\nFOR count FROM 0 TO 7 DO\nSET lifts[ count ] TO [\"\"] * 4\nEND FOR\nOR\nDECLARE lifts AS ARRAY OF ARRAY OF CHARACTER INITIALLY < 4 x 8 array, all set to blank >",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for dimensions\n1 mark for data type\nDimensions of 2-D array must be indicated.\nData type must be indicated explicitly as CHARACTER or implied using \"\" for null string.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Write code to declare a 2-D array using a specific data type and appropriate dimensions.",
+          "context": "Lifts in the building may be descending, ascending or stationary. In the example below, Lift 1 is ascending, Lift 3 and Lift 4 are descending and Lift 2 is stationary.\n\n| | Lift 1 | Lift 2 | Lift 3 | Lift 4 |\n|---|---|---|---|---|\n| 7th Floor | | | | |\n| 6th Floor | | | | |\n| 5th Floor | A | | D | |\n| 4th Floor | | | | |\n| 3rd Floor | | | | |\n| 2nd Floor | | | | D |\n| 1st Floor | | | | |\n| Ground | | S | | |\n\nA = Ascending\nD = Descending\nS = Stationary\n\nOne possible implementation of the updated control software would make use of a 2-D array.",
+          "question_text": "Using a programming language of your choice, declare a 2-D array called lifts to store the lift details.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 7,
+              "top": 80,
+              "bottom": 86
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 27,
+              "top": 68,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "SET lifts [2] [0] TO \"A\"\nSET lifts [7] [1] TO \"S\"\nSET lifts [2] [2] TO \"D\"\nSET lifts [5] [3] TO \"D\"",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct assignment of all values\nAccept answers where the bottom row is numbered from 0",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement code to assign specific character values to multiple coordinates within a 2-D array.",
+          "context": "",
+          "question_text": "Write code to assign the lifts to the four locations indicated above.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(b)(i)"]
+        },
+        {
+          "question_id": "4(b)(iii)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 5,
+              "bottom": 78
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 28,
+              "top": 9,
+              "bottom": 51
+            }
+          ],
+          "expected_response": "1. FOR row FROM 0 TO 7 DO\n2. FOR column FROM 0 TO 3 DO\n3. IF lifts [row] [column] <> \"\" THEN\n4. IF lifts [row] [column] = \"S\" THEN\n5. SET distance[column] TO floor - row\n6. ELSE IF direction = \"A\" AND row > floor THEN\n7. SET distance[column] TO floor - row\n8. ELSE IF direction = \"D\" AND row < floor THEN\n9. SET distance[column] TO floor - row\n10. ELSE\n11. SET distance[column] TO 99\n12. END IF\n13. END IF\n14. END FOR\n15. END FOR",
+          "max_mark": 4,
+          "additional_guidance": "1 mark for nested loop to process 2-D array.\n1 mark for finding element with lift in each column.\n1 mark for deciding if lift will not be called (assign 99 to distance).\n1 mark for calculating and storing difference if lift can be called.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Design a pseudocode algorithm that uses nested loops to process data in a 2-D array based on conditional inputs.",
+          "context": "Code will be used to find the nearest lift for any floor whenever the up or down button is pressed by the user.\n\nThe user inputs will be stored in two variables, floor and direction. Details of these variables are provided in the table below.\n\n| Variable Name | Possible Values | Purpose |\n|---|---|---|\n| floor | 0 to 7 | indicates floor user is on when the button is pressed |\n| direction | UP or DOWN | indicates whether the user wants to go up or down |\n\nThe software will calculate how far away all suitable lifts are from the user's floor and store these results in a 1-D array called distance. Unsuitable lifts will be assigned the value 99.\n\nUsing the lift details in part (b), when a user on the third floor presses the DOWN button the following logic is applied.\n\n| Lift | Suitability | Reason | Assigned value |\n|---|---|---|---|\n| 1 | Unsuitable | above the user and travelling upwards | 99 |\n| 2 | Suitable | three floors below the user and stationary | -3 |\n| 3 | Suitable | two floors above the user and descending | 2 |\n| 4 | Unsuitable | below the user and travelling downwards | 99 |\n\nThese results would be stored in a 1-D array called distance, as shown below.\n\n| distance | 99 | -3 | 2 | 99 |\n|---|---|---|---|---|",
+          "question_text": "Using pseudocode, design an algorithm to calculate and store the correct results in the distance array for a single user, on any floor, travelling in either direction.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(b)(i)"]
+        },
+        {
+          "question_id": "4(b)(iv)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 78,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 28,
+              "top": 50,
+              "bottom": 85
+            }
+          ],
+          "expected_response": "1. loop for each value in distance array\n2. if value <0 then\n3. convert to a positive value\n4. end if\n5. end loop\n6. set position of minimum = 0\n7. loop for each lift\n8. if distance < minimum then\n9. update position of minimum\n10. end if\n11. end loop\n12. display lift number",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for dealing with negative values\n1 mark for finding correct lift\nNote: a pre-defined function may be used to find magnitude and ignore sign of each value. Or negative values can be made positive inside finding minimum algorithm.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Implementation",
+          "description": "Design a pseudocode algorithm to find the minimum magnitude value within a 1-D array.",
+          "context": "Using the values in the distance array:",
+          "question_text": "Using pseudocode, design an algorithm that will find and display the number of the nearest lift using the values in the distance array.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(b)(iii)"]
+        },
+        {
+          "question_id": "4(c)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 83,
+              "bottom": 89
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 29,
+              "top": 9,
+              "bottom": 35
+            }
+          ],
+          "expected_response": "Usability testing with prototypes would be conducted at an early stage in development, possibly with the end-user, using manual demonstrations to show how software will work, (with the development team making notes on end-user feedback.)\nEnd-user testing would be conducted at the end of the development, with the end users of the software using a live version of the solution, (with the development team making notes on end-user feedback.)",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for usability testing with prototypes\n1 mark for end-user testing",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Testing",
+          "description": "Describe the differences between usability testing conducted with prototypes and testing conducted with end-users on live solutions.",
+          "context": "",
+          "question_text": "Describe the difference between usability testing with prototypes and end-user testing.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "5",
+      "question_number": 5,
+      "question_context": "A relational database contains tables for items, orders, and customers. Specific restrictions and structures are defined for the database tables.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["5"],
+      "qp_top": {
+        "page": 9,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "5",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 13,
+              "bottom": 62
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 30,
+              "top": 12,
+              "bottom": 34
+            }
+          ],
+          "expected_response": "CREATE TABLE Order(\norderID int AUTO-INCREMENT PRIMARY KEY,\norderDate date NOT NULL,\ncustomerID varchar(5) NOT NULL,\nFOREIGN KEY (customerID) REFERENCES Customer(customerID)\n);",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for CREATE TABLE with 3 fields and correct data types\n1 mark for primary key correct\n1 mark for foreign key correct",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write an SQL statement to create a table structure that includes primary keys, foreign keys, and specific constraints.",
+          "context": "The structure of a relational database is shown below.\n\n| Item | Order | OrderItem | Customer |\n|---|---|---|---|\n| <u>itemID</u> | <u>orderID</u> | <u>orderID</u> * | <u>customerNo</u> |\n| itemName | orderDate | <u>itemID</u> * | customerName |\n| price | customerNo * | date | email |\n| stock | | quantity | password |\n\nA sample record from the Order table is shown below.\n\n| orderID | orderDate | customerNo |\n|---|---|---|\n| 245427 | 2021-05-04 | SHG46 |\n\nThe following restrictions apply to the Order table:\n\n- A unique orderID is automatically generated by the system whenever a new order is received.\n- When customers open an account with the company, they are allocated a unique customerNo that consists of 5 characters.\n- All orders must have an orderDate.",
+          "question_text": "Write the SQL statement used to create the structure of the Order table.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "6",
+      "question_number": 6,
+      "question_context": "EcoVenture is a walking club with a website for registered walkers to record details about walking routes they complete. Data about the walkers and their completed walking routes is stored in a database with four related tables.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["6"],
+      "qp_top": {
+        "page": 9,
+        "top": 61
+      },
+      "subquestions": [
+        {
+          "question_id": "6",
+          "qp_bounds": [
+            {
+              "page": 9,
+              "top": 61,
+              "bottom": 95
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 30,
+              "top": 34,
+              "bottom": 58
+            }
+          ],
+          "expected_response": "A surrogate key could be used to replace the current primary key which is a compound key.\nUse of a surrogate key would make it easier to reference historical data.\nIt would also improve the performance of queries that involve a join with the Walk table.\nIn this situation, it would allow a walker to record completion of a route more then once on the same day.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for purpose of the surrogate key\n1 mark for one appropriate benefit",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Explain how a surrogate key benefits a database design originally utilizing a compound primary key.",
+          "context": "The attributes in each table are listed below.\n\n| Route | Walker | Hill | Walk |\n|---|---|---|---|\n| <u>routeID</u> | <u>walkerID</u> | <u>hillID</u> | <u>walkerID*</u> |\n| routeName | walkerName | hillName | <u>routeID*</u> |\n| routeLength | walkerExperience | hillType | walkDate |\n| routeDifficulty | walkerDOB | hillHeight | walkStartTime |\n| hillID* | | | walkDistance |\n| | | | walkEndTime |\n| | | | walkDifficulty |",
+          "question_text": "Explain why the Walk table would benefit from the introduction of a surrogate key.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "7",
+      "question_number": 7,
+      "question_context": "ParkNess manages six car parks in Inverness city centre using a database-driven website and app. Drivers use the system to pay for parking, with data managed via Automatic Number Plate Recognition and a relational database.",
+      "subquestion_count": 10,
+      "subquestion_ids": [
+        "7(a)(i)",
+        "7(a)(ii)",
+        "7(b)(i)",
+        "7(b)(ii)",
+        "7(c)",
+        "7(d)(i)",
+        "7(d)(ii)",
+        "7(e)",
+        "7(f)(i)",
+        "7(f)(ii)"
+      ],
+      "qp_top": {
+        "page": 10,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "7(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 5,
+              "bottom": 55
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 9,
+              "bottom": 15
+            }
+          ],
+          "expected_response": "The \u2018registered driver\u2019 actor inherits all the characteristics of the \u2018driver\u2019 actor.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for inheritance relationship",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Analysis",
+          "description": "Describe the generalisation relationship between different actors in a UML use case diagram.",
+          "context": "Drivers can use the ParkNess app to pay for their parking by providing the licence plate of their car and details of their bank payment card. The UML use case diagram below illustrates the functionality of the ParkNess app.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nskinparam packageStyle rectangle\nactor \"driver\" as D\nactor \"registered\\ndriver\" as RD\nactor \"bank\" as B\nactor \"ParkNess\\ndatabase\" as DB\n\nRD --|> D\n\nrectangle \"ParkNess app\" {\n  (pay car\\nparking\\ncharge) as pay\n  (payment\\nprocess) as proc\n  (register\\nfor\\npayment) as reg\n  (verify\\nbank\\ndetails) as verify\n  (enter\\ndetails) as enter\n  (invalid\\ndetails) as invalid\n  \n  pay ..> proc : <<include>>\n  pay ..> verify : <<include>>\n  reg ..> proc : <<include>>\n  reg ..> enter : <<include>>\n  proc ..> enter : <<include>>\n  invalid ..> enter : <<extend>>\n}\n\nRD -- pay\nD -- reg\nverify -- B\nenter -- DB\n@enduml\n\"\"\"",
+          "question_text": "Describe the relationship between the actors \u2018driver\u2019 and \u2018registered driver\u2019.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 10,
+              "top": 54,
+              "bottom": 60
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 14,
+              "bottom": 24
+            }
+          ],
+          "expected_response": "Extends indicates a conditional use case. In this situation, the \u2018enter details\u2019 use case may lead to the \u2018invalid details\u2019 use case \u2013 but it may not.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for description that refers to the conditional nature of the relationship",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Analysis",
+          "description": "Describe the purpose of the 'extend' relationship between use cases in a UML diagram.",
+          "context": "The UML use case diagram illustrates the functionality of the ParkNess app.",
+          "question_text": "Describe the use of the \u2018extend\u2019 relationship between the \u2018enter details\u2019 and \u2018invalid details\u2019 use cases.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(a)(i)"]
+        },
+        {
+          "question_id": "7(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 5,
+              "bottom": 74
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 23,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "CarPark and Driver are strong entities\nParkingSpace and ParkingRecord are weak entities",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for both strong entities\n1 mark for both weak entities",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Identify strong and weak entities within a provided entity-relationship diagram.",
+          "context": "ParkNess makes use of Automatic Number Plate Recognition to record the licence plates of parked cars. Each parking space has a sensor that records whether it is occupied. The records for every parking space in the car parks are stored in a relational database. The structure of the database is shown below.\n\n| CarPark | ParkingSpace | ParkingRecord | Driver |\n|---|---|---|---|\n| <u>carParkID</u> | <u>spaceID</u> | <u>licencePlate</u> | <u>driverID</u> |\n| carParkName | carParkID * | <u>entryDate</u> | email |\n| capacity | occupied | <u>entryTime</u> | paymentCardNumber |\n| | | departureTime | expiry |\n| | | spaceID * | |\n| | | cost | |\n| | | driverID * | |\n\nThe entity-relationship diagram for this database is shown below.\n\n\"\"\"plantuml\n@startuml\nentity CarPark {\n}\nentity ParkingSpace {\n}\nentity Driver {\n}\nentity ParkingRecord {\n}\n\nCarPark \"1\" -- \"0..*\" ParkingSpace : has\nDriver \"1\" -- \"0..*\" ParkingRecord : generates\nParkingSpace \"1\" -- \"0..*\" ParkingRecord : belong to\n@enduml\n\"\"\"",
+          "question_text": "State whether each entity in this entity-relationship diagram is strong or weak.",
+          "answer_template_md": "| Entity | Strong or Weak |\n|---|---|\n| CarPark | <input (1)> |\n| ParkingSpace | <input (2)> |\n| Driver | <input (3)> |\n| ParkingRecord | <input (4)> |",
+          "extra_context": null
+        },
+        {
+          "question_id": "7(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 74,
+              "bottom": 80
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 32,
+              "bottom": 49
+            }
+          ],
+          "expected_response": "Each parked car in the ParkingRecord entity must have a corresponding parking space in the ParkingSpace entity so the ParkingRecord participation is mandatory.\nA ParkingSpace may not be used so the ParkingSpace participation is optional.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for mandatory participation of ParkingRecord entity\n1 mark for optional participation of ParkingSpace entity",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Describe the relationship participation, including mandatory or optional status, between database entities.",
+          "context": "The entity-relationship diagram for this database is shown below.",
+          "question_text": "Describe the relationship participation between the ParkingSpace and ParkingRecord entities.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(b)(i)"]
+        },
+        {
+          "question_id": "7(c)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 5,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 49,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "This would produce a list of parking spaces available in car parks 1, 2 and 3.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the specific output generated by an SQL SELECT query containing NOT and AND operators.",
+          "context": "Sample data to be stored in each table of the database is shown below.\n\n| CarPark | | |\n|---|---|---|\n| carParkID | carParkName | capacity |\n| cp1 | Rose Street | 95 |\n| cp2 | Telford Street | 100 |\n| cp3 | Bank Street | 150 |\n| cp4 | Clachnaharry Road | 80 |\n| cp5 | Ness Walk | 64 |\n| cp6 | Stadium Road | 144 |\n\n| ParkingSpace | | |\n|---|---|---|\n| spaceID | carParkID | occupied |\n| 33687 | cp4 | 0 |\n| 41722 | cp2 | 1 |\n| ... | ... | ... |\n\nNote that a value of 0 in the occupied field indicates that the space is unoccupied.\n\n| Driver | | | |\n|---|---|---|---|\n| driverID | email | paymentCardNumber | expiry |\n| 145 | stevenm@inverness.co.uk | 1111222233334444 | 08/21 |\n| 158 | daveb@ness.com | 2222111133334444 | 09/21 |\n| 193 | melanieph@north.com | 3333444411112222 | 10/21 |\n| ... | ... | ... | ... |\n\n| ParkingRecord | | | | | | |\n|---|---|---|---|---|---|---|\n| licencePlate | entryDate | entryTime | departureTime | spaceID | cost | driverID |\n| SM68 JIX | 2021-04-08 | 08:55 | 15:18 | 33687 | 10.50 | 145 |\n| SS16 PVM | 2021-04-09 | 11:12 | 19:50 | 54256 | 13.50 | 158 |\n| DB19 SJS | 2021-04-07 | 18:08 | 20:19 | 12346 | 4.50 | 193 |\n| SM68 JIX | 2021-04-09 | 09:12 | 16:22 | 36027 | 12.00 | 145 |\n| SJ19 DBM | 2021-04-07 | 09:43 | 17:02 | 12346 | 12.00 | 127 |\n| MI17 BSS | 2021-04-09 | 07:22 | 18:17 | 65431 | 13.50 | 149 |\n| GC15 SNE | 2021-04-08 | 11:10 | 13:18 | 12346 | 4.50 | 137 |\n| ... | ... | ... | ... | ... | ... | ... |\n\n\"\"\"sql\nSELECT spaceID\nFROM ParkingSpace\nWHERE NOT carParkID = \"cp4\"\nAND occupied = 0;\n\"\"\"",
+          "question_text": "Describe the output produced from the following query.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 5,
+              "bottom": 34
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 55,
+              "bottom": 62
+            }
+          ],
+          "expected_response": "entryDate BETWEEN \"2021-04-01\" AND \"2021-04-30\"\nHAVING COUNT(*) >= 10",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of BETWEEN (ignore incorrect date format)\n1 mark for correct us of HAVING",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Write missing SQL conditions involving date ranges and the HAVING clause to filter aggregated results.",
+          "context": "The SQL query below is used to display details of those drivers who parked in a ParkNess car park at least 10 times during April 2021.\n\n\"\"\"sql\nSELECT email, licencePlate, COUNT(*) AS [Number of Occasions]\nFROM Driver, ParkingRecord\nWHERE Driver.driverID = ParkingRecord.driverID\nAND ___\nGROUP BY email, licencePlate\n___;\n\"\"\"",
+          "question_text": "Using appropriate Advanced Higher operators, write the missing conditions needed to complete this query.",
+          "answer_template_md": "AND <input (1)>\nGROUP BY email, licencePlate\n<input (2)>;",
+          "extra_context": ["Q7(b)(i)"]
+        },
+        {
+          "question_id": "7(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 33,
+              "bottom": 59
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 62,
+              "bottom": 66
+            }
+          ],
+          "expected_response": "AND carParkName IN ('Rose Street', 'Bank Street')",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Complete an SQL query by using the IN operator to filter records based on a list of string values.",
+          "context": "Andrew works near the Rose Street and Bank Street car parks. The SQL query below is used to show the name of these two car parks along with the number of available spaces in each car park.\n\n\"\"\"sql\nSELECT carParkName, capacity - COUNT(*) AS [Spaces Available]\nFROM CarPark, ParkingSpace\nWHERE CarPark.carParkID = ParkingSpace.carParkID\nAND ___\nGROUP BY carParkName;\n\"\"\"",
+          "question_text": "Using the IN operator, write a condition needed to complete the AND clause of this query.",
+          "answer_template_md": "AND <input>",
+          "extra_context": ["Q7(b)(i)", "Q7(c)"]
+        },
+        {
+          "question_id": "7(e)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 4,
+              "bottom": 59
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 66,
+              "bottom": 75
+            }
+          ],
+          "expected_response": "A: NOT carParkName = \u201cNess Walk\u201d\nB: sum(cost) >\nC: sum(cost) x 2",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for each correct",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Design",
+          "description": "Complete a design for a complex SQL query that involves an inner query, groupings, and search criteria.",
+          "context": "ParkNess uses a SQL query to display details of individual parking spaces from all car parks other than the Ness Walk car park. Each parking space displayed by the query has a total income which is more than twice the income generated from all the parking spaces in the Ness Walk car park that were used between 14 and 26 April 2021 inclusive.\n\n| Field(s) / Calculation(s) | spaceID, carParkName, totalIncome = sum(cost) |\n|---|---|\n| Table(s) | CarPark, ParkingSpace, ParkingRecord |\n| Search Criteria | A |\n| Grouping | spaceID, carParkName |\n| Having | B |\n| Inner Query: Field(s) / Calculation(s) | C |\n| Inner Query: Table(s) | ParkingSpace, ParkingRecord, CarPark |\n| Inner Query: Search criteria | entryDate between 2021-04-14 and 2021-04-26 |\n| Inner Query: AND | carParkName = \"Ness Walk\" |\n| Sort Order | spaceID ASC |",
+          "question_text": "Complete the design of this query by writing the missing parts labelled A, B and C of the query design below.",
+          "answer_template_md": "A: <input (1)>\nB: <input (2)>\nC: <input (3)>",
+          "extra_context": ["Q7(b)(i)", "Q7(c)"]
+        },
+        {
+          "question_id": "7(f)(i)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 58,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 75,
+              "bottom": 84
+            }
+          ],
+          "expected_response": "required conducts a presence check on the field as input validation to ensure that data has been entered.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain how the 'required' attribute functions as a form of presence check validation in HTML.",
+          "context": "Before using the car park for the first time, drivers have to register using an online form. An extract of the HTML form code is shown below.\n\n\"\"\"html\n<input type=\"text\" id=\"driverID\" name=\"driverID\" required>\n<input type=\"email\" id=\"email\" name=\"email\" required>\n<input type=\"text\" id=\"paymentCardNumber\" name=\"paymentCardNumber\" required>\n<input type=\"text\" id=\"expiry\" name=\"expiry\" required>\n<input type=\"submit\" value=\"Submit\"> </form>\n\"\"\"",
+          "question_text": "Explain the use of required in the code above.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "7(f)(ii)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 80,
+              "bottom": 86
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 31,
+              "top": 83,
+              "bottom": 91
+            }
+          ],
+          "expected_response": "Add:\nminlenght=16 maxlength = 16\nto the input element for paymentCardnumber",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the code required to enforce an exact character length validation on an HTML form input.",
+          "context": "Before using the car park for the first time, drivers have to register using an online form.",
+          "question_text": "Describe how code would be used to ensure the paymentCardNumber is exactly 16 characters long.",
+          "answer_template_md": null,
+          "extra_context": ["Q7(f)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "8",
+      "question_number": 8,
+      "question_context": "A dynamic website can display statistical information based on historical weather data collected from a weather station.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["8"],
+      "qp_top": {
+        "page": 15,
+        "top": 14
+      },
+      "subquestions": [
+        {
+          "question_id": "8",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 14,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 12,
+              "bottom": 22
+            }
+          ],
+          "expected_response": "| Month | Hours of Sunshine |\n|---|---|\n| 5 | 232.8 |\n| 7 | 218.8 |",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct headings\n1 mark for correct rows selected",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Predict and draw the HTML table output generated by a PHP script executing a SELECT query with a range condition.",
+          "context": "| year | month | maxTemp | minTemp | rainfall | sunHours |\n|---|---|---|---|---|---|\n| 2018 | 1 | 6 | 1.2 | 175.1 | 39.7 |\n| 2018 | 2 | 6.4 | 0.1 | 67.6 | 94.5 |\n| 2018 | 3 | 7.2 | 1.3 | 70.4 | 87.4 |\n| 2018 | 4 | 12 | 5.2 | 70.1 | 116 |\n| 2018 | 5 | 17.7 | 7.8 | 27.6 | 232.8 |\n| 2018 | 6 | 20.9 | 10.5 | 59 | 252.4 |\n| 2018 | 7 | 21.6 | 12.7 | 60 | 218.8 |\n| 2018 | 8 | 18.1 | 11.5 | 81.7 | 110.6 |\n| 2018 | 9 | 15.5 | 8.9 | 100.6 | 114.9 |\n| 2018 | 10 | 13 | 6.2 | 104.9 | 94.1 |\n| 2018 | 11 | 10.1 | 4.7 | 148.1 | 46.6 |\n| 2018 | 12 | 12 | -3.1 | 98.3 | 28 |\n\n\"\"\"text\n$sql = \"SELECT month, sunHours FROM Weather WHERE sunHours \nBETWEEN 200 AND 250\";\n$result = mysqli_query($conn, $sql);\necho \"<table><tr><th> Month </th><th> Hours of Sunshine \n</th></tr>\";\nwhile($row = mysqli_fetch_array($result)) {\necho \"<tr>\n<td>\" .$row['month']. \"</td>\n<td>\" .$row['sunHours']. \"</td>\n</tr>\";\n}\necho \"</table>\";\n\"\"\"",
+          "question_text": "Draw the output generated by the following server-side code.",
+          "answer_template_md": "| Month | Hours of Sunshine |\n|---|---|\n| <input (1)> | <input (2)> |\n| <input (3)> | <input (4)> |",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "9",
+      "question_number": 9,
+      "question_context": "A new website called Stray Tracks allows music fans to store and share details of their music collections with other users. The gallery layout is controlled using a media query to provide different displays for different devices.",
+      "subquestion_count": 3,
+      "subquestion_ids": ["9(a)", "9(b)", "9(c)"],
+      "qp_top": {
+        "page": 16,
+        "top": 4
+      },
+      "subquestions": [
+        {
+          "question_id": "9(a)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 4,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 22,
+              "bottom": 28
+            }
+          ],
+          "expected_response": "When the webpage is viewed on a display/device/browser window narrower than 460 pixels.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Describe the browser viewport conditions required to trigger a specific CSS media query.",
+          "context": "When browsing a user\u2019s music collection, a gallery of album covers is displayed. The gallery layout is controlled using a media query.\n\n\"\"\"plantuml\n@startuml\npackage \"Layout 1\" {\n  label \"Stray Tracks [Record Icon]\"\n  label \"Store  Collections\"\n  label \"Antoine's Collection\"\n  label \"Gallery: [ ] [ ] [ ]\"\n}\npackage \"Layout 2\" {\n  label \"[Record Icon]\"\n  label \"Store\"\n  label \"Collections\"\n  label \"Antoine's\"\n  label \"Collection\"\n  label \"Gallery: [ ]\"\n}\n@enduml\n\"\"\"\n\nSome of the incomplete CSS and HTML code used to produce these layouts is shown below.\n\nCSS\n\"\"\"text\n...\nbody{margin:auto;}\nnav {height:35px;}\nh1 {display:inline; font-size:28px;}\nnav ul li {width:150px; height:20px; font-size:16pt; \nfloat:left;}\n@media screen and (max-width: 460px) {\n nav {height:70px;}\n nav ul li {width:100%; font-size:8pt;}\n ...\n}\n\"\"\"",
+          "question_text": "Describe when the media query would be used to generate Layout 2.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "9(b)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 84,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 28,
+              "bottom": 33
+            }
+          ],
+          "expected_response": "So that the hyperlinks can be displayed vertically rather than horizontally.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain why element height values are adjusted in media queries to support responsive vertical layouts.",
+          "context": "Some of the incomplete CSS and HTML code used to produce these layouts is shown below.\n\nCSS\n\"\"\"text\n...\nbody{margin:auto;}\nnav {height:35px;}\nh1 {display:inline; font-size:28px;}\nnav ul li {width:150px; height:20px; font-size:16pt; \nfloat:left;}\n@media screen and (max-width: 460px) {\n nav {height:70px;}\n nav ul li {width:100%; font-size:8pt;}\n ...\n}\n\"\"\"",
+          "question_text": "Explain why the nav height value is larger in the media query than in the rule nav {height:35px;}.",
+          "answer_template_md": null,
+          "extra_context": ["Q9(a)"]
+        },
+        {
+          "question_id": "9(c)",
+          "qp_bounds": [
+            {
+              "page": 16,
+              "top": 89,
+              "bottom": 96
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 33,
+              "bottom": 45
+            }
+          ],
+          "expected_response": "An additional rule must be added to the media query to tell the browser to hide the main heading.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for explanation of need for an additional rule (CSS rule not required).\nAccept correct CSS rule (without the explanation: #mainHeading{display:none}",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the missing CSS rules required to hide elements in a responsive web design.",
+          "context": "Some of the incomplete CSS and HTML code used to produce these layouts is shown below.\n\nCSS\n\"\"\"text\n...\nbody{margin:auto;}\nnav {height:35px;}\nh1 {display:inline; font-size:28px;}\nnav ul li {width:150px; height:20px; font-size:16pt; \nfloat:left;}\n@media screen and (max-width: 460px) {\n nav {height:70px;}\n nav ul li {width:100%; font-size:8pt;}\n ...\n}\n\"\"\"\n\nHTML\n\"\"\"html\n<header><h1 id=\"mainHeading\"> Stray Tracks </h1><header>\n<nav><ul><li> <a href=\"store.html\"> Store </a></li>\n<li><a href=\"collections.html\"> Collections </a></li></ul>\n</nav>\n\"\"\"",
+          "question_text": "Explain, making reference to the main heading, Stray Tracks, why the CSS is incomplete.",
+          "answer_template_md": null,
+          "extra_context": ["Q9(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "10",
+      "question_number": 10,
+      "question_context": "Green\u2019s Autos offers a wide range of cars for sale and provides car servicing, testing, and repairs. The company manages these operations using a database-driven website.",
+      "subquestion_count": 9,
+      "subquestion_ids": [
+        "10(a)(i)",
+        "10(a)(ii)",
+        "10(b)(i)",
+        "10(b)(ii)",
+        "10(c)(i)",
+        "10(c)(ii)",
+        "10(d)(i)",
+        "10(d)(ii)",
+        "10(e)"
+      ],
+      "qp_top": {
+        "page": 17,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "10(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 5,
+              "bottom": 59
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 45,
+              "bottom": 51
+            }
+          ],
+          "expected_response": "The \u2018registered customer\u2019 actor inherits all the characteristics of the \u2018customer\u2019 actor.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for inheritance relationship",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Analysis",
+          "description": "Describe the generalisation relationship between actors in a functional model for a web application.",
+          "context": "Customers can pay for any servicing carried out using the company\u2019s database-driven website by providing the licence plate of their car and details of their bank payment card. The UML use case diagram below illustrates the functionality of the car service payment facility.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nactor \"registered customer\" as RC\nactor \"customer\" as C\nactor \"bank\" as B\nactor \"Green's Autos\\ndatabase\" as DB\n\nRC --|> C\n\nrectangle \"car service payment facility\" {\n  (service charge) as SC\n  (payment process) as PP\n  (register for payment) as RP\n  (verify bank details) as VBD\n  (enter details) as ED\n  (invalid details) as ID\n\n  RC -- SC\n  C -- RP\n  SC ..> PP : <<include>>\n  PP ..> VBD : <<include>>\n  PP ..> ED : <<include>>\n  RP ..> VBD : <<include>>\n  RP ..> ED : <<include>>\n  ID ..> ED : <<extend>>\n}\n\nVBD -- B\nED -- DB\n@enduml\n\"\"\"",
+          "question_text": "Describe the relationship between the actors \u2018customer\u2019 and \u2018registered customer\u2019.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 58,
+              "bottom": 64
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 50,
+              "bottom": 60
+            }
+          ],
+          "expected_response": "Extends indicates a conditional use case. In this situation, the \u2018enter details\u2019 use case may lead to the \u2018invalid details\u2019 use case \u2013 but it may not.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for description that refers to the conditional nature of the relationship",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Analysis",
+          "description": "Describe the use of the 'extend' relationship to provide additional functionality in a UML use case diagram.",
+          "context": "The UML use case diagram illustrates the functionality of the car service payment facility.",
+          "question_text": "Describe the use of the \u2018extend\u2019 relationship between the \u2018enter details\u2019 and \u2018invalid details\u2019 use cases.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(a)(i)"]
+        },
+        {
+          "question_id": "10(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 5,
+              "bottom": 95
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 59,
+              "bottom": 65
+            }
+          ],
+          "expected_response": "<form method=\"post\" action=\"requestConfirm.php\">",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct action\n1 mark for correct method",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write a valid HTML form statement including the action and method attributes for secure data submission.",
+          "context": "Green\u2019s Autos website also allows customers to search for details of cars for sale. The page below shows the results of one such search.\n\n| Car Sales |\n|---|\n| **Green\u2019s Autos** |\n| **Yotoya Rocrolla** |\n| [Image of car] |\n| **\u00a312,999** |\n| [Request a test drive] |\n\nTo request a test drive for the car being viewed, the customer clicks the \u2018Request a test drive\u2019 button. This loads a new page with the online form shown below. The customer then provides each of the details in the form.\n\n| Car Sales |\n|---|\n| **Green\u2019s Autos** |\n| **Request a test drive** |\n| Name [___] |\n| Email [___] |\n| Date [yyyy-mm-dd] |\n| Make Yotoya |\n| Model Rocrolla |\n| [Submit details] |",
+          "question_text": "Write the HTML <form> statement used to submit the form details securely to the server-side script called requestConfirm.php.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 5,
+              "bottom": 23
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 65,
+              "bottom": 71
+            }
+          ],
+          "expected_response": "Date\n<input type = \"text\" value = \"yyyy-mm-dd\">",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for input element with correct use of the value attribute",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement the HTML code required to generate a text input field with a default value attribute.",
+          "context": "The following part of the form is shown below:\n\nDate yyyy-mm-dd",
+          "question_text": "Write the HTML statement used to generate the part of the form shown below.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(b)(i)"]
+        },
+        {
+          "question_id": "10(c)(i)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 22,
+              "bottom": 65
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 32,
+              "top": 70,
+              "bottom": 87
+            }
+          ],
+          "expected_response": "Session variables allow values stored in variables to persist across several pages of the website. This means that the values can be used on multiple pages of the site.\nSession variables have been used on this page to store details of the car (make and model), customer (name and email).",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for use made of session variables\n1 mark for details of values being stored in session variables",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Explain the role of session variables in persisting user data across multiple pages of a website.",
+          "context": "The PHP script requestConfirm.php generates a separate \u2018Confirm Page\u2019 of the website shown below. This is used to confirm that the customer\u2019s test drive request has been received.\n\n| Car Sales |\n|---|\n| **Green\u2019s Autos** |\n| **Thank you** |\n| Dear Melanie Peters |\n| Thank you for requesting a test drive of a Yotoya Rocrolla. |\n| We will check availability on 22/06/2021 and send an email to mp27@email.com to confirm your booking. |\n| Click below to return to the car page. |\n| [Return to car page] |",
+          "question_text": "Explain the term session variables, making reference to the page above.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(c)(ii)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 64,
+              "bottom": 93
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 33,
+              "top": 9,
+              "bottom": 27
+            }
+          ],
+          "expected_response": "//assign connection details\n$servername = \"serv1a\";\n$username = \"root\";\n$password = \"AQS20\";\n$database=\"TestDrive\";\n// create connection\n$conn = mysqli_connect($servername, $username, $password, $database);",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for assignment of connection details to server-side variables\n1 mark for assignment of $conn that makes use of mysqli_connect function with 4 parameters",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Implement PHP code to assign connection parameters to variables and establish a secure database connection.",
+          "context": "The PHP script requestConfirm.php also forms a connection with the secure database server by performing the following tasks:\n(1) Assign the connection details to server-side variables\n(2) Create a connection called $conn with the secure database\n\nYour code should make use of the connection details below:\n* server name = serv1a\n* username = root\n* password = AQS20\n* database = TestDrive",
+          "question_text": "Write the PHP code required to perform these two tasks.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 5,
+              "bottom": 64
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 33,
+              "top": 26,
+              "bottom": 40
+            }
+          ],
+          "expected_response": "INSERT INTO ClientTD48 (customerName, startDate, email, requestStatus) VALUES ('$customerName','$startDate','$email',\"pending\");",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for INSERT query with correct list of fields\nNote: id field should not be listed since it is an auto increment field\n1 mark for list of values to match field sequence",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Write an SQL INSERT statement to store PHP variables into a database table record.",
+          "context": "Once a connection has been created, details of a customer\u2019s test drive request are assigned to three variables:\n* $customerName\n* $email\n* $startDate\n\nThe values in these variables will then be stored in a database table called ClientTD48. The structure of this table is shown below.\n\n| Attribute | Type | Size | Key | Required | Validation |\n|---|---|---|---|---|---|\n| id | int | 4 | PK | Y | Auto increment |\n| customerName | varchar | 50 | | Y | |\n| email | varchar | 30 | | Y | |\n| startDate | date | | | Y | |\n| requestStatus | varchar | 12 | | Y | Restricted choice: one of pending, successful or unsuccessful |\n\nA single query is used to:\n* store the details of a customer\u2019s test drive request in a new record of the ClientTD48 table\n* assign the initial value \u2018pending\u2019 to the requestStatus field of this new record.",
+          "question_text": "Write the SQL statement for this query.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "10(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 5,
+              "bottom": 48
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 33,
+              "top": 40,
+              "bottom": 63
+            }
+          ],
+          "expected_response": "1. set pending = 0\n2. start conditional loop while there are still query results to process\n3. if pending < 5 then\n4. update requestStatus field of current record to \u2018successful\u2019\n5. else\n6. update requestStatus field of current record to \u2018unsuccessful\u2019\n7. end if\n8. add 1 to pending\n9. end conditional loop",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for ensuring that only 5 records are successful\n1 mark for updating successful records\n1 mark for updating unsuccessful records\nAlternative solutions are possible",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "Design a pseudocode algorithm to process query results and update record status fields based on a maximum limit.",
+          "context": "The variable $result is generated. It contains the following data.\n\n| id | customerName | email | startDate | requestStatus |\n|---|---|---|---|---|\n| 1734 | Sylvan Broad | brs@email.com | 2021-06-22 | pending |\n| 1735 | Mo Ali | ma13@me.com | 2021-06-22 | pending |\n| 1736 | Joanne Leach | lj12@email.com | 2021-06-22 | pending |\n| 1737 | Melanie Peters | mp27@email.com | 2021-06-22 | pending |\n| 1738 | Thomas Murtagh | murt@tmail.com | 2021-06-22 | pending |\n| 1739 | Marge Smith | ma14@imail.com | 2021-06-22 | pending |\n| 1740 | Scott Curran | scus@me.com | 2021-06-22 | pending |\n\nA maximum of five test drives is permitted on any given date. Server-side code is used to set the requestStatus field of the ClientTD48 table to \u2018successful\u2019 for the first five requests for any given date or \u2018unsuccessful\u2019 for all additional requests.",
+          "question_text": "Using pseudocode, design an algorithm to process the $result variable and amend the requestStatus field of each relevant record in the ClientTD48 table appropriately.",
+          "answer_template_md": null,
+          "extra_context": ["Q10(d)(i)"]
+        },
+        {
+          "question_id": "10(e)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 47,
+              "bottom": 55
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 33,
+              "top": 62,
+              "bottom": 67
+            }
+          ],
+          "expected_response": "This could be achieved using the session_destroy() statement.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Implementation",
+          "description": "State the PHP function required to delete all stored session data at the end of a user session.",
+          "context": "All stored session data associated with a test drive request should be deleted as soon as the user has completed the session.",
+          "question_text": "State how this can be achieved.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    }
+  ]
+}

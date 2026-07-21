@@ -1,0 +1,39 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body.pdf-locked {
+  overflow: hidden;
+  margin: 0;
+}
+
+.pdfShell {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.pdfScroller {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.pdfSlice {
+  contain: layout paint;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.pdfSliceInner {
+  transform-origin: top left;
+}
+
+.react-pdf__Page__canvas {
+  display: block;
+}

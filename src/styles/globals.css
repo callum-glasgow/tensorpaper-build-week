@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 222 25% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 25% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 25% 10%;
+    --primary: 224 38% 16%;
+    --primary-foreground: 40 33% 96%;
+    --secondary: 210 25% 94%;
+    --secondary-foreground: 222 25% 12%;
+    --muted: 210 25% 94%;
+    --muted-foreground: 215 15% 45%;
+    --accent: 210 30% 92%;
+    --accent-foreground: 222 25% 12%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 33% 96%;
+    --border: 215 24% 86%;
+    --input: 215 24% 86%;
+    --ring: 222 25% 12%;
+    --overscroll-grid-opacity: 0.14;
+    --chart-luna: 218 69% 55%;
+    --chart-terra: 168 66% 38%;
+    --chart-mini: 331 72% 59%;
+    --chart-nano: 197 83% 45%;
+  }
+
+  .dark {
+    --background: 222 28% 9%;
+    --foreground: 210 40% 96%;
+    --card: 222 22% 12%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 22% 12%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 210 40% 96%;
+    --primary-foreground: 222 28% 9%;
+    --secondary: 222 18% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 222 18% 16%;
+    --muted-foreground: 215 18% 65%;
+    --accent: 222 18% 18%;
+    --accent-foreground: 210 40% 96%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 210 40% 96%;
+    --border: 222 16% 22%;
+    --input: 222 16% 22%;
+    --ring: 212 90% 70%;
+    --overscroll-grid-opacity: 0.12;
+    --chart-luna: 217 94% 72%;
+    --chart-terra: 166 72% 60%;
+    --chart-mini: 333 82% 72%;
+    --chart-nano: 193 91% 65%;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    height: 100%;
+    min-height: 100%;
+    background-color: hsl(var(--background));
+    background-image:
+      linear-gradient(
+        to right,
+        hsl(var(--foreground) / var(--overscroll-grid-opacity)) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        hsl(var(--foreground) / var(--overscroll-grid-opacity)) 1px,
+        transparent 1px
+      );
+    background-size: 40px 40px;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+    color: hsl(var(--foreground));
+    text-rendering: optimizeLegibility;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.ai-surface {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.7) 0%,
+    rgba(255, 255, 255, 0.35) 55%,
+    rgba(255, 255, 255, 0.2) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(16px);
+}
+
+.dark .ai-surface {
+  background: linear-gradient(
+    120deg,
+    rgba(15, 23, 42, 0.85) 0%,
+    rgba(15, 23, 42, 0.55) 55%,
+    rgba(15, 23, 42, 0.4) 100%
+  );
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.6);
+}
+
+.clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

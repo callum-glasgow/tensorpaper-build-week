@@ -1,0 +1,117 @@
+:root {
+  /* =========================================
+     1. SYSTEM ACCENT COLORS (Light Mode Default)
+     ========================================= */
+  --system-blue: #007aff;
+  --system-red: #ff3b30;
+  --system-green: #34c759;
+  --system-orange: #ff9500;
+  --system-yellow: #ffcc00;
+  --system-pink: #ff2d55;
+  --system-purple: #af52de;
+  --system-teal: #5ac8fa;
+  --system-indigo: #5856d6;
+
+  /* =========================================
+     2. SYSTEM GRAYS (Light Mode Default)
+     ========================================= */
+  --system-gray-1: #8e8e93;
+  --system-gray-2: #aeaeb2;
+  --system-gray-3: #c7c7cc; /* Input fields */
+  --system-gray-4: #d1d1d6; /* Borders */
+  --system-gray-5: #e5e5ea; /* Cards */
+  --system-gray-6: #f2f2f7; /* Lightest background */
+
+  /* =========================================
+     3. BACKGROUNDS & TEXT (Light Mode Default)
+     ========================================= */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f2f2f7; /* Grouped lists */
+  --bg-tertiary: #ffffff; /* Cards on gray */
+
+  --text-primary: #000000;
+  --text-secondary: #8a8a8e;
+  --text-tertiary: #c7c7cc;
+  --text-quaternary: #d1d1d6;
+
+  --separator: #c6c6c8;
+  --link-color: var(--system-blue);
+}
+
+/* =========================================
+   4. DARK MODE OVERRIDES
+   Automatically triggers when OS is Dark
+   ========================================= */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Accents (More Vibrant/Lighter) */
+    --system-blue: #0a84ff;
+    --system-red: #ff453a;
+    --system-green: #30d158;
+    --system-orange: #ff9f0a;
+    --system-yellow: #ffd60a;
+    --system-pink: #ff375f;
+    --system-purple: #bf5af2;
+    --system-teal: #64d2ff;
+    --system-indigo: #5e5ce6;
+
+    /* Grays (Darker/Different Tints) */
+    --system-gray-1: #8e8e93;
+    --system-gray-2: #636366;
+    --system-gray-3: #48484a;
+    --system-gray-4: #3a3a3c;
+    --system-gray-5: #2c2c2e;
+    --system-gray-6: #1c1c1e;
+
+    /* Backgrounds & Text */
+    --bg-primary: #1e1e1e; /* Or #000000 for OLED */
+    --bg-secondary: #1c1c1e;
+    --bg-tertiary: #2c2c2e;
+
+    --text-primary: #ffffff;
+    --text-secondary: #98989d;
+    --text-tertiary: #5a5a5f;
+    --text-quaternary: #404040;
+
+    --separator: #38383a;
+  }
+}
+
+/* =========================================
+   5. GLOBAL RESET & BASE STYLES
+   ========================================= */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* =========================================
+   6. BONUS: LIQUID GLASS UTILITY (macOS 26 Style)
+   Use this on navbars or sidebars
+   ========================================= */
+.glass-panel {
+  /* Fallback for old browsers */
+  background: rgba(255, 255, 255, 0.8);
+
+  /* The "Liquid Glass" Magic */
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+
+  border-bottom: 1px solid var(--separator);
+}
+
+@media (prefers-color-scheme: dark) {
+  .glass-panel {
+    background: rgba(30, 30, 30, 0.7);
+  }
+}

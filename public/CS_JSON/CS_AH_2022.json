@@ -1,0 +1,1416 @@
+{
+  "level": "AH",
+  "paper": "2022",
+  "question_count": 11,
+  "subquestion_count": 38,
+  "index": {
+    "questions": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9,
+      "11": 10
+    },
+    "subquestions": {
+      "1": {
+        "question_index": 0,
+        "subquestion_index": 0
+      },
+      "2(a)": {
+        "question_index": 1,
+        "subquestion_index": 0
+      },
+      "2(b)": {
+        "question_index": 1,
+        "subquestion_index": 1
+      },
+      "3(a)": {
+        "question_index": 2,
+        "subquestion_index": 0
+      },
+      "3(b)": {
+        "question_index": 2,
+        "subquestion_index": 1
+      },
+      "4(a)": {
+        "question_index": 3,
+        "subquestion_index": 0
+      },
+      "4(b)(i)": {
+        "question_index": 3,
+        "subquestion_index": 1
+      },
+      "4(b)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 2
+      },
+      "4(c)": {
+        "question_index": 3,
+        "subquestion_index": 3
+      },
+      "4(d)(i)": {
+        "question_index": 3,
+        "subquestion_index": 4
+      },
+      "4(d)(ii)": {
+        "question_index": 3,
+        "subquestion_index": 5
+      },
+      "4(d)(iii)": {
+        "question_index": 3,
+        "subquestion_index": 6
+      },
+      "5(a)(i)": {
+        "question_index": 4,
+        "subquestion_index": 0
+      },
+      "5(a)(ii)": {
+        "question_index": 4,
+        "subquestion_index": 1
+      },
+      "5(a)(iii)": {
+        "question_index": 4,
+        "subquestion_index": 2
+      },
+      "5(b)": {
+        "question_index": 4,
+        "subquestion_index": 3
+      },
+      "5(c)": {
+        "question_index": 4,
+        "subquestion_index": 4
+      },
+      "6": {
+        "question_index": 5,
+        "subquestion_index": 0
+      },
+      "7": {
+        "question_index": 6,
+        "subquestion_index": 0
+      },
+      "8(a)(i)": {
+        "question_index": 7,
+        "subquestion_index": 0
+      },
+      "8(a)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 1
+      },
+      "8(b)": {
+        "question_index": 7,
+        "subquestion_index": 2
+      },
+      "8(c)": {
+        "question_index": 7,
+        "subquestion_index": 3
+      },
+      "8(d)(i)": {
+        "question_index": 7,
+        "subquestion_index": 4
+      },
+      "8(d)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 5
+      },
+      "8(e)": {
+        "question_index": 7,
+        "subquestion_index": 6
+      },
+      "8(f)(i)": {
+        "question_index": 7,
+        "subquestion_index": 7
+      },
+      "8(f)(ii)": {
+        "question_index": 7,
+        "subquestion_index": 8
+      },
+      "9": {
+        "question_index": 8,
+        "subquestion_index": 0
+      },
+      "10": {
+        "question_index": 9,
+        "subquestion_index": 0
+      },
+      "11(a)(i)": {
+        "question_index": 10,
+        "subquestion_index": 0
+      },
+      "11(a)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 1
+      },
+      "11(b)": {
+        "question_index": 10,
+        "subquestion_index": 2
+      },
+      "11(c)": {
+        "question_index": 10,
+        "subquestion_index": 3
+      },
+      "11(d)": {
+        "question_index": 10,
+        "subquestion_index": 4
+      },
+      "11(e)": {
+        "question_index": 10,
+        "subquestion_index": 5
+      },
+      "11(f)(i)": {
+        "question_index": 10,
+        "subquestion_index": 6
+      },
+      "11(f)(ii)": {
+        "question_index": 10,
+        "subquestion_index": 7
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "1",
+      "question_number": 1,
+      "question_context": "A program design includes pseudocode to define the logic for managing a specific data structure.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["1"],
+      "qp_top": {
+        "page": 2,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "1",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 13,
+              "bottom": 46
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 15,
+              "bottom": 26
+            }
+          ],
+          "expected_response": "Data structure: Double linked list\nOperation: Adding a new node",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct data structure\n1 mark for correct operation\n\nNote: answers must mention double linked list to gain mark for correct data structure",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Data types and structures",
+          "description": "Identify the dynamic data structure and specific insertion operation described in pseudocode.",
+          "context": "The following section of pseudocode is included in the design for a program.\n\n\"\"\"text\n1. If head is null\n2. Create first node\n3. Set previous pointer of new node = null\n4. Set next pointer of new node = null\n5. Else\n6. Create new node\n7. Set old tail\u2019s next pointer = new tail\n8. Set new tail\u2019s previous pointer = old tail\n9. Set new tail\u2019s next pointer = null\n10. End if\n\"\"\"",
+          "question_text": "Name the data structure and operation used in this design.",
+          "answer_template_md": "Data structure: <input (1)>\nOperation: <input (2)>",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "2",
+      "question_number": 2,
+      "question_context": "A binary search algorithm and an array of data are provided for analysis.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["2(a)", "2(b)"],
+      "qp_top": {
+        "page": 2,
+        "top": 44
+      },
+      "subquestions": [
+        {
+          "question_id": "2(a)",
+          "qp_bounds": [
+            {
+              "page": 2,
+              "top": 44,
+              "bottom": 87
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 25,
+              "bottom": 36
+            }
+          ],
+          "expected_response": "Line 4: not found and low <= high\nLine 9: target > list[mid]",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for each correct condition\n\nAlso accept:\nLine 4: not found and high >= low\nLine 9: list[mid] < target",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Algorithm specification",
+          "description": "Complete a binary search algorithm by writing conditional statements for loop control and search space reduction.",
+          "context": "A binary search algorithm is shown below. This algorithm is incomplete.\n\n\"\"\"text\n1. Set low = 0\n2. Set high = number of elements in the list - 1\n3. Set found = false\n4. While ___\n5. Set mid = (low + high) / 2\n6. If target = list[mid] then\n7. Set position = mid\n8. Set found = true\n9. Else if ___\n10. Set low = mid + 1\n11. Else\n12. Set high = mid - 1\n13. End if\n14. End while\n\"\"\"",
+          "question_text": "Write the conditions needed to complete line 4 and line 9 of the algorithm.",
+          "answer_template_md": "4. While <input (1)>\n9. Else if <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "2(b)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 5,
+              "bottom": 48
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 35,
+              "bottom": 40
+            }
+          ],
+          "expected_response": "The contents of the array are unsorted.",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Algorithm specification",
+          "description": "Explain why an array must be sorted for a binary search algorithm to return correct results.",
+          "context": "The contents of an array are shown below.\n\n| Array Elements |\n|---|\n| 49366323 |\n| 35888744 |\n| 35332982 |\n| 51087533 |\n| 35471544 |\n| 63728272 |\n| 35395841 |\n| 35646683 |\n| 35853694 |\n| 35676309 |\n| 35666839 |",
+          "question_text": "Explain why the binary search algorithm would not return the expected result when applied to the array.",
+          "answer_template_md": null,
+          "extra_context": ["Q2(a)"]
+        }
+      ]
+    },
+    {
+      "question_id": "3",
+      "question_number": 3,
+      "question_context": "An integer array contains the values [ 12, 7, 4, 5, 13, 6 ]. The contents of the array are to be sorted into ascending order.",
+      "subquestion_count": 2,
+      "subquestion_ids": ["3(a)", "3(b)"],
+      "qp_top": {
+        "page": 3,
+        "top": 46
+      },
+      "subquestions": [
+        {
+          "question_id": "3(a)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 46,
+              "bottom": 70
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 39,
+              "bottom": 43
+            }
+          ],
+          "expected_response": "[ 4, 7, 12, 5, 13, 6 ]",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Algorithm specification",
+          "description": "Trace the intermediate state of an integer array during an insertion sort.",
+          "context": "\"\"\"text\nDuring each iteration of an insertion sort, values in the array are compared and the position of the values may be altered.\n\nValues in array at start of sort [ 12, 7, 4, 5, 13, 6 ]\nResultant array after first iteration [ 7, 12, 4, 5, 13, 6 ]\n\"\"\"",
+          "question_text": "Write down the resultant array after the second iteration of the insertion sort has been completed.",
+          "answer_template_md": "[ <input> ]",
+          "extra_context": null
+        },
+        {
+          "question_id": "3(b)",
+          "qp_bounds": [
+            {
+              "page": 3,
+              "top": 68,
+              "bottom": 87
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 42,
+              "bottom": 46
+            }
+          ],
+          "expected_response": "[ 4, 5, 7, 6, 12, 13 ]",
+          "max_mark": 1,
+          "additional_guidance": "",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Algorithm specification",
+          "description": "Trace the intermediate state of an integer array during a bubble sort.",
+          "context": "\"\"\"text\nDuring each pass of a bubble sort, values in the array are compared and the position of the values may be altered.\n\nValues in array at start of sort [ 12, 7, 4, 5, 13, 6 ]\nResultant array after first pass [ 7, 4, 5, 12, 6, 13 ]\n\"\"\"",
+          "question_text": "Write down the resultant array after the second pass of the bubble sort has been completed.",
+          "answer_template_md": "[ <input> ]",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "4",
+      "question_number": 4,
+      "question_context": "An object-oriented program is written to store and process aircraft details. Different types of aircraft include fixed wing planes, helicopters and gliders. Fixed wing planes and helicopters are serviced every 100 flight hours whereas gliders are serviced every 250 flight hours.",
+      "subquestion_count": 7,
+      "subquestion_ids": [
+        "4(a)",
+        "4(b)(i)",
+        "4(b)(ii)",
+        "4(c)",
+        "4(d)(i)",
+        "4(d)(ii)",
+        "4(d)(iii)"
+      ],
+      "qp_top": {
+        "page": 4,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "4(a)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 5,
+              "bottom": 69
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 45,
+              "bottom": 54
+            }
+          ],
+          "expected_response": "The Plane class will inherit the properties/instance variables and the methods from both the Aircraft class and the FixedWing class.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for properties/instance variables and methods\n1 mark for Aircraft and FixedWing classes",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Computational constructs",
+          "description": "Describe the effect of inheritance on attributes and methods within an object-oriented class hierarchy.",
+          "context": "A simplified version of the UML class diagram for the program is shown below.\n\n\"\"\"plantuml\n@startuml\nclass Aircraft {\n  -aircraftID: String\n  -hoursSinceService: Real\n  -hoursToNextService: Real\n  +Aircraft()\n  +nextService()\n  +updateHours()\n}\n\nclass FixedWing {\n  -wingSpan: Real\n  +FixedWing()\n}\n\nclass Helicopter {\n  -numberRotors: Integer\n  -engineType: String\n  +Helicopter()\n}\n\nclass Plane {\n  -engineType: String\n  +Plane()\n}\n\nclass Glider {\n  -launchType: String\n  +Glider()\n  +nextService()\n}\n\nAircraft <|-- FixedWing\nAircraft <|-- Helicopter\nFixedWing <|-- Plane\nFixedWing <|-- Glider\n@enduml\n\"\"\"",
+          "question_text": "Describe how inheritance affects the Plane class.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(b)(i)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 68,
+              "bottom": 76
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 54,
+              "bottom": 59
+            }
+          ],
+          "expected_response": "Aircraft()\nOr\nFixedWing()",
+          "max_mark": 1,
+          "additional_guidance": "Accept FixedWing() and Aircraft()",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "UML",
+          "description": "Identify a constructor method within a provided UML class diagram.",
+          "context": "Initial values may be set using a constructor method.",
+          "question_text": "Name the constructor method for either of the superclasses shown on the UML class diagram.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(a)"]
+        },
+        {
+          "question_id": "4(b)(ii)",
+          "qp_bounds": [
+            {
+              "page": 4,
+              "top": 75,
+              "bottom": 91
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 59,
+              "bottom": 73
+            }
+          ],
+          "expected_response": "CLASS Helicopter INHERITS Aircraft WITH\n{ INTEGER numberRotors, STRING engineType }",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for indicating inheritance of superclass\n1 mark for additional parameters with correct data types\n\nNote: solutions written in other languages are acceptable",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Computational constructs",
+          "description": "Write a class declaration for a subclass including inherited and specific instance variables.",
+          "context": "The first line of code in the class declaration for the Aircraft class is provided below.\n\n\"\"\"text\nCLASS Aircraft IS { STRING aircraftID, REAL hoursSinceService, REAL hoursToNextService }\n\"\"\"",
+          "question_text": "Using a programming language of your choice, write the equivalent code for the Helicopter class.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(a)"]
+        },
+        {
+          "question_id": "4(c)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 5,
+              "bottom": 41
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 3,
+              "top": 72,
+              "bottom": 91
+            }
+          ],
+          "expected_response": "The OVERRRIDE statement is used to redefine/modify the inherited method.\n\nThis means that the calculation performed by the Glider class would be different from the calculation inherited from the Aircraft superclass.\n\nThis is an example of polymorphism.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark each for any two statements",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Computational constructs",
+          "description": "Explain the purpose of method overriding in the context of object-oriented polymorphism.",
+          "context": "The nextService() methods of the Aircraft and Glider classes are shown below.\n\n\"\"\"text\nAircraft class\nFUNCTION nextService () RETURNS REAL\nSET THIS.hoursToNextService = 100 - THIS.hoursSinceService\nRETURN THIS.hoursToNextService\nEND FUNCTION\n\nGlider class\nOVERRIDE FUNCTION nextService () RETURNS REAL\nSET THIS.hoursToNextService = 250 - THIS.hoursSinceService\nRETURN THIS.hoursToNextService\nEND FUNCTION\n\"\"\"",
+          "question_text": "Using appropriate object-oriented terminology, explain the use made of the OVERRIDE statement in the nextService() method of the Glider class.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "4(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 40,
+              "bottom": 68
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 9,
+              "bottom": 32
+            }
+          ],
+          "expected_response": "A new object of the Plane class has been instantiated and populated with a value for each instance variable.\n\nThe instance variables of the plane1 object include its own property in addition to those inherited from the FixedWing and Aircraft classes.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for instantiation of an object\n1 mark for explaining or exemplifying the inheritance of instance variables from super classes\n\nNote: accept the following as an alternative to an explanation of inherited instance variables:\naircraftID = \"ABC123\"\nhoursSinceService = 0.0\nhoursToNextService = 100.0\nwingSpan = 28.9\nengineType = \"jet\"",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Computational constructs",
+          "description": "Explain the process of object instantiation using appropriate object-oriented terminology.",
+          "context": "A program makes use of the classes in the UML class diagram. Some of the code from this program is shown below.\n\n\"\"\"text\nLine 54 DECLARE plane1 INITIALLY Plane (\"ABC123\", 0.0, 100.0, 28.9, \"jet\")\n...\n...\nLine 81 DECLARE fleet AS ARRAY OF Plane INITIALLY [NULL] * 76\nLine 82 SET fleet[0] TO plane1\n...\n...\nLine 93 DECLARE numberPlanes INITIALLY countServiceDue(fleet)\nLine 94 SEND numberPlanes & \" are due a service\" TO DISPLAY\n\"\"\"",
+          "question_text": "Using appropriate object-oriented terminology, explain the purpose of Line 54 of this program.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(a)"]
+        },
+        {
+          "question_id": "4(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 67,
+              "bottom": 72
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 31,
+              "bottom": 44
+            }
+          ],
+          "expected_response": "Declaration of array of objects called fleet with 76 elements that belongs to the Plane class.\n\nAssignment of values stored in plane1 object to element 0 of the fleet array.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for declaration of an array of objects with 76 elements\n1 mark for assignment of plane1 object to the first element of the fleet array",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Data types and structures",
+          "description": "Explain the declaration and initialization of an array of objects.",
+          "context": "A program makes use of the classes in the UML class diagram. Some of the code from this program is shown below.",
+          "question_text": "Using appropriate object-oriented terminology, explain the purpose of Line 81 and Line 82 of this program.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(d)(i)"]
+        },
+        {
+          "question_id": "4(d)(iii)",
+          "qp_bounds": [
+            {
+              "page": 5,
+              "top": 71,
+              "bottom": 84
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 4,
+              "top": 43,
+              "bottom": 69
+            }
+          ],
+          "expected_response": "FUNCTION countServiceDue (ARRAY OF Plane group) RETURNS INTEGER\n\nDECLARE totalPlanes INITIALLY 0\n\nFOR index FROM 0 TO 75 DO\n  IF group[index].nextService() <= 12 THEN\n    SET totalPlanes TO totalPlanes + 1\n  END IF\nEND FOR\n\nRETURN totalPlanes\n\nEND FUNCTION",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for initialising, incrementing and returning a local variable such as totalPlanes\n1 mark for correct use of fleet array of objects (formal parameter group in this solution) within a fixed loop\n1 mark for correct use of nextService() method",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Computational constructs",
+          "description": "Write code to iterate through an array of objects and perform conditional counting using a method.",
+          "context": "The countServiceDue() function called at Line 93 is used to count the number of planes in the fleet that return a value of no more than 12 when the nextService() function is applied.",
+          "question_text": "Using an object-oriented language of your choice, write the code for the countServiceDue() function.",
+          "answer_template_md": null,
+          "extra_context": ["Q4(d)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "5",
+      "question_number": 5,
+      "question_context": "A new computer game is being developed where a player must avoid being captured by a group of robots on a 10 by 10 grid. The player and robots can move horizontally, vertically, or diagonally to adjacent positions. Robots are destroyed if they collide with each other or rubble, and the game ends if a robot reaches the player's position.",
+      "subquestion_count": 5,
+      "subquestion_ids": ["5(a)(i)", "5(a)(ii)", "5(a)(iii)", "5(b)", "5(c)"],
+      "qp_top": {
+        "page": 6,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "5(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 5,
+              "bottom": 34
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 9,
+              "bottom": 25
+            }
+          ],
+          "expected_response": "Player and robot movements must not go beyond the dimensions of the game board.\n\nThe game much check for robot collisions and for capturing the player.\n\nThe game must check for player win and game over.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark each for any two additional functional requirements.\nOther answers possible.\n\nNote: functional requirements must relate to data structure and/or logic of the solution",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Produce requirement specifications for end users and develop:",
+          "description": "State functional requirements for a software solution based on a specific problem scenario.",
+          "context": "When the game is implemented, a 2-D array of string values is used to store the positions of the player and the robots.",
+          "question_text": "State two additional functional requirements for this game.",
+          "answer_template_md": "<input (1)>\n<input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "5(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 34,
+              "bottom": 38
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 24,
+              "bottom": 35
+            }
+          ],
+          "expected_response": "For example:\nDECLARE board AS ARRAY OF ARRAY OF STRING INITIALLY [[\"\"]] <with 10 rows and 10 columns>",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct dimensions and string type\n\nAccept valid declaration of 2D array with correct dimensions in any programming language",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Data types and structures",
+          "description": "Write code to declare a two-dimensional array representing a game board.",
+          "context": "When the game is implemented, a 2-D array of string values is used to store the positions of the player and the robots.",
+          "question_text": "Using a programming language of your choice, write code to declare a 2-D array to represent the game board.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(a)(iii)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 38,
+              "bottom": 43
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 5,
+              "top": 34,
+              "bottom": 56
+            }
+          ],
+          "expected_response": "REPEAT 6 TIMES\n  DECLARE empty INITIALLY false\n  REPEAT\n    DECLATE randomX INITIALLY RANDOM(10)-1\n    DECLARE randomY INITIALLY RANDOM(10)-1\n    IF board[randomX, randomY] = \"\" THEN\n      SET board[randomX, randomY] TO \"Robot\"\n      SET empty TO true\n    END IF\n  UNTIL empty = true\nEND REPEAT",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for fixed loop to generate 6 robot positions\n1 mark for checking randomly selected position is empty\n1 mark for assignment to random position within the grid\n\nNote: candidates should not be penalised if they don't subtract 1 to generate 0-9 grid if their subsequent answers indicate use of a 1-10 grid.",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Data types and structures",
+          "description": "Write code to assign values to multiple random indices within a two-dimensional array.",
+          "context": "When the game is implemented, a 2-D array of string values is used to store the positions of the player and the robots.",
+          "question_text": "Using a programming language of your choice, write code to assign the value \u2018Robot\u2019 to six random, empty locations on the board.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(b)",
+          "qp_bounds": [
+            {
+              "page": 6,
+              "top": 42,
+              "bottom": 90
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 6,
+              "top": 9,
+              "bottom": 50
+            }
+          ],
+          "expected_response": "PROCEDURE moveUp()\n  FOR row = 0 TO 9 DO\n    FOR column = 0 TO 9 DO\n      If board[row, column] = \"Player\" AND row != 0 THEN\n        SET board[row - 1, column] TO \"Player\"\n        SET board[row, column] TO \"\"\n      END IF\n    END FOR\n  END FOR\nEND PROCEDURE\n\nAlternative Soln (validator)\nPROCEDURE moveUp()\n  FOR row = 1 TO 9 DO\n    FOR column = 0 TO 9 DO\n      If board[row, column] = \"Player\" THEN\n        SET board[row - 1, column] TO \"Player\"\n        SET board[row, column] TO \"\"\n      END IF\n    END FOR\n  END FOR\nEND PROCEDURE",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for getting location of player using nested loop\n1 mark for checking that player is not already on the top row\n1 mark for setting new location by changing row position by -1 and removing from previous position\n\nNote: if candidate is using a different grid layout, set board[row + 1, column] = \"Player\" would be appropriate",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Data types and structures",
+          "description": "Implement logic to search for a value in a 2-D array and update its position based on conditional movement rules.",
+          "context": "Movement of the player is controlled using several procedures. Partially completed code for the moveUp procedure is shown below.\n\n\"\"\"text\nPROCEDURE moveUp()\n    <find player row and column>\n    IF <the player is not already on the top row> THEN\n        <move the player up one row>\n    END IF\nEND PROCEDURE\n\"\"\"",
+          "question_text": "Using a programming language of your choice, write code to implement this procedure.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "5(c)",
+          "qp_bounds": [
+            {
+              "page": 8,
+              "top": 4,
+              "bottom": 89
+            },
+            {
+              "page": 9,
+              "top": 8,
+              "bottom": 37
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 7,
+              "top": 9,
+              "bottom": 61
+            }
+          ],
+          "expected_response": "1. set board(robotX, robotY) to \"\"\n2. if playerX < robotX then subtract 1 from robotRow\n3. if playerX > robotX then add 1 to robotX\n4. if playerY > robotY then add 1 to robotY\n5. if playerY < robotY then subtract 1 from robotY\n6. if board(robotX, robotY) = \"\" then\n7. set board(robotX, robotY) to \"Robot\"\n8. else if board(robotX, robotY) = \"Robot\" then\n9. set board(robotX, robotY) to \"Rubble\"\n10. else if board(robotX, robotY) = \"Rubble\" then\n11. set board(robotX, robotY) to \"Rubble\"\n12. else if board(robotRow, robotY) = \"Player\" then\n13. display game over message\n14. end if",
+          "max_mark": 5,
+          "additional_guidance": "1 mark for clearing current position of the robot\n1 mark for calculating new robot position closer to the player\n1 mark for assignment of robot to the new position\n1 mark for checking for collision with another robot and creation of pile of rubble\n1 mark for checking for player capture\n\nNote: steps 10 & 11 not required in solution",
+          "exam_section": "SECTION 1 \u2014 SOFTWARE DESIGN AND DEVELOPMENT \u2014 35 marks",
+          "course_section": "Software design and development",
+          "course_subsection": "Exemplify and implement efficient design solutions to a problem at this level, using pseudocode, showing:",
+          "description": "Design a complex procedure using pseudocode to handle movement, collision detection, and game state updates.",
+          "context": "The procedure robotMove(robotX, robotY, playerX, playerY) is used to control the movement of a robot. The parameters identify the current position of the robot and the new position of the player.\n\nThis procedure:\n- clears the current position of the robot\n- assigns the robot to a new position which is closer to player\n- checks for a collision between robots which destroys both robots and creates a pile of rubble in their place\n- checks for a collision with an existing pile of rubble which destroys the robot\n- checks for the robot capturing the player.",
+          "question_text": "Using pseudocode, design the procedure robotMove.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "6",
+      "question_number": 6,
+      "question_context": "Developers are creating a database to store details of treatments provided at a hospital.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["6"],
+      "qp_top": {
+        "page": 11,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "6",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 13,
+              "bottom": 47
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 12,
+              "bottom": 34
+            }
+          ],
+          "expected_response": "Corrections required to Lines 3, 4 and 5. For example:\n\nLine 3: firstName VARCHAR (25)\nLine 4: lastName VARCHAR (40)\nLine 5: contractType VARCHAR(10)\n\nMissing Lines:\nPRIMARY KEY (doctorID)\nCHECK contractType IN ('Consultant', 'Junior', 'Locum')",
+          "max_mark": 3,
+          "additional_guidance": "1 mark each of the following:\n- Stating a valid size of VARCHAR in Lines 3, 4 and 5\n- Stating primary key of the table\n- Restricting values stored in contractType\n\nNotes:\nAccept any reasonable size for VARCHAR in Lines 3, 4 and 5\nDon't penalise for use of NULL",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "SQL",
+          "description": "Rewrite an SQL statement to correctly define a table with primary keys, auto-incrementing fields, and specific data types.",
+          "context": "The Doctor table of the database contains four required attributes: doctorID, firstName, lastName and contractType.\n\nAll doctors at the hospital are issued contracts that can be Consultant, Junior or Locum.\n\nThe developers use the SQL CREATE statement below to create the Doctor table.\n\n\"\"\"sql\nLine 1    CREATE TABLE Doctor (\nLine 2        doctorID int NOT NULL AUTO-INCREMENT,\nLine 3        firstName varchar NOT NULL,\nLine 4        lastName varchar,\nLine 5        contractType\nLine 6    );\n\"\"\"\n\nThe SQL statement above is not fit for purpose.",
+          "question_text": "Re-write the SQL statement to implement the Doctor table correctly.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "7",
+      "question_number": 7,
+      "question_context": "EcoVenture is a walking club. The club website allows registered walkers to record details about walking routes they complete. Data about the walkers and their completed walking routes is stored in a database with four related tables.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["7"],
+      "qp_top": {
+        "page": 11,
+        "top": 46
+      },
+      "subquestions": [
+        {
+          "question_id": "7",
+          "qp_bounds": [
+            {
+              "page": 11,
+              "top": 46,
+              "bottom": 80
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 8,
+              "top": 33,
+              "bottom": 59
+            }
+          ],
+          "expected_response": "A surrogate key could be used to replace the current primary key which is a compound key.\n\nUse of a surrogate key would make it easier to reference historical data.\n\nIt would also improve the performance of queries that involve a join with the Walk table.\n\nIn this situation, it would allow a walker to record completion of a route more then once on the same day.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for purpose of the surrogate key\n1 mark for one appropriate benefit",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Describe, exemplify and implement surrogate keys.",
+          "description": "Explain the purpose and benefits of introducing a surrogate key into a database table design.",
+          "context": "The attributes in each table are listed below. Underlined attributes represent the primary key (or composite primary key). Attributes with an asterisk (*) represent foreign keys.\n\n| Route | Walker | Hill | Walk |\n|---|---|---|---|\n| <u>routeID</u> | <u>walkerID</u> | <u>hillID</u> | <u>walkerID*</u> |\n| routeName | walkerName | hillName | <u>routeID*</u> |\n| routeLength | walkerExperience | hillType | <u>walkDate</u> |\n| routeDifficulty | walkerDOB | hillHeight | walkStartTime |\n| hillID* | | | walkDistance |\n| | | | walkEndTime |\n| | | | walkDifficulty |",
+          "question_text": "Explain why the Walk table would benefit from the introduction of a surrogate key.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "8",
+      "question_number": 8,
+      "question_context": "Hair by Harvey is a hair salon developing a database-driven website. The system allows customers to register and book appointments for various treatments with stylists.",
+      "subquestion_count": 9,
+      "subquestion_ids": [
+        "8(a)(i)",
+        "8(a)(ii)",
+        "8(b)",
+        "8(c)",
+        "8(d)(i)",
+        "8(d)(ii)",
+        "8(e)",
+        "8(f)(i)",
+        "8(f)(ii)"
+      ],
+      "qp_top": {
+        "page": 12,
+        "top": 4
+      },
+      "subquestions": [
+        {
+          "question_id": "8(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 4,
+              "bottom": 21
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 9,
+              "bottom": 20
+            }
+          ],
+          "expected_response": "Legal feasibility\n\nThe description makes refers to personal data that would be stored by the system and this has an implication for GDPR.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct type of feasibility with reason\n\nNote: mark should not be awarded if no justification is provided",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Describe, exemplify and implement research for:",
+          "description": "Identify and justify a specific type of feasibility study based on project requirements.",
+          "context": "Part of the booking process requires a new customer to register before making an appointment. When registering, customers must provide their full name and contact telephone number.",
+          "question_text": "Name the type of feasibility study that is highlighted in the requirements for this part of the booking system. Justify your answer.",
+          "answer_template_md": "Type: <input (1)>\nJustification: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 20,
+              "bottom": 59
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 19,
+              "bottom": 25
+            }
+          ],
+          "expected_response": "This shows that the Registered User actor is a form of the User actor and will inherit all of its characteristics.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for the correct description",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Describe, exemplify and implement Unified Modelling Language (UML):",
+          "description": "Interpret the relationship between actors, such as generalization, within a UML use case diagram.",
+          "context": "Part of the use case diagram for the website is shown.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nactor user\nactor \"registered user\" as reguser\nuser <|-- reguser\nrectangle \"Hair Salon Website\" {\n  (browse site)\n  (register)\n  (make appointment)\n  (modify appointment)\n}\nuser -- (browse site)\nuser -- (register)\nreguser -- (make appointment)\nreguser -- (modify appointment)\n@enduml\n\"\"\"",
+          "question_text": "Describe the relationship between the actors in this diagram.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "8(b)",
+          "qp_bounds": [
+            {
+              "page": 12,
+              "top": 58,
+              "bottom": 94
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 25,
+              "bottom": 59
+            }
+          ],
+          "expected_response": "ER Diagram:\n\n@startuml\nentity Customer {\n}\nentity Appointment <<weak>> {\n}\nentity Stylist {\n}\nentity Treatment {\n}\n\nCustomer \"1\" -- \"0..*\" Appointment : makes\nStylist \"0..1\" -- \"0..*\" Appointment : carries out\nTreatment \"1\" -- \"0..*\" Appointment : is provided\n@enduml",
+          "max_mark": 4,
+          "additional_guidance": "1 mark for strong entities correct\n1 mark for weak entities correct\n1 mark for two mandatory relationships correct (Appointment -> Customer and Appointment -> Treatment)\n1 mark for four optional relationships correct (Customer -> Appointment, Appointment -> Stylist, Stylist -> Appointment and Treatment -> Appointment)",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Describe, exemplify and implement entity-relationship diagrams with three or more entities indicating:",
+          "description": "Design an entity-relationship diagram that captures entity types, relationship participation, and cardinality.",
+          "context": "The attributes in each of the four entities required in the booking system are listed below.\n\nCustomer (cLastName, cFirstName, contactNumber, customerID)\nAppointment (appDate, appTime, customerID*, stylistID*, treatmentID*)\nStylist (stylistID, sLastName, sFirstName, ratePerHour)\nTreatment (treatmentID, description, price)\n\nWhen making an appointment, a customer must select the type of treatment required but can choose a particular stylist or leave the attribute stylistID in the entity Appointment blank for the details to be assigned later.",
+          "question_text": "Draw an entity-relationship diagram to represent the tables in the booking system. You should indicate:\n\u2022 the name of each entity and relationship\n\u2022 whether each entity is strong or weak\n\u2022 whether relationship participation is mandatory or optional\n\u2022 the cardinality of each relationship.",
+          "answer_template_md": "@startuml\n' Assets:\n' Entities: Customer, Appointment, Stylist, Treatment\n' Keys: Appointment contains customerID, stylistID, treatmentID as foreign keys.\n' Logic: stylistID in Appointment can be blank (optional); treatment selection is required (mandatory).\n' Draw the ERD below indicating strength, participation, and cardinality:\n<input>\n@enduml",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(c)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 5,
+              "bottom": 45
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 59,
+              "bottom": 65
+            }
+          ],
+          "expected_response": "A: BETWEEN\nB: HAVING COUNT(*)>=3;",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for BETWEEN operator\n1 mark for HAVING with COUNT",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "SQL",
+          "description": "Complete an SQL query by identifying missing operators and clauses for aggregate filtering.",
+          "context": "Once the tables have been created correctly, sample test data is stored in the tables.\n\nThe incomplete SQL query shown below will be used to display the full name of all the stylists who have provided at least three hair colouring treatments in the months of April and May 2022.\n\n\"\"\"sql\nSELECT sLastName, sFirstName\nFROM Appointment, Treatment, Stylist\nWHERE description = \"Hair colouring\"\nAND appDate A '2022-04-01' AND '2022-05-31'\nAND Appointment.stylistID = Stylist.stylistID\nAND Appointment.treatmentID = Treatment.treatmentID\nGROUP BY sLastName, sFirstName\nB ;\n\"\"\"",
+          "question_text": "State the missing operator and clause labelled A and B.",
+          "answer_template_md": "A: <input (1)>\nB: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(d)(i)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 43,
+              "bottom": 78
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 65,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "customerID = ANY",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct condition",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Exemplify a design of a solution query using:",
+          "description": "Complete the design of a database query by defining appropriate search criteria.",
+          "context": "A query to list the customers who are due to be treated by the stylists with stylistID 2, 5 or 7 is being designed.\n\nOne possible design of this query is shown.\n\n| Fields(s)/ calculations | Customer last name, customer first name, contact number |\n|---|---|\n| Table(s) quer(-ies) | Customer |\n| Search criteria | C |\n| **Inner query** | |\n| Fields(s)/ calculations | customerID |\n| Table(s) | Appointment |\n| Search criteria | D |",
+          "question_text": "State the missing search criteria labelled C.",
+          "answer_template_md": "C: <input>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(d)(ii)",
+          "qp_bounds": [
+            {
+              "page": 13,
+              "top": 77,
+              "bottom": 85
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 67,
+              "bottom": 77
+            }
+          ],
+          "expected_response": "IN would be used in the search criteria to specify the ID of the stylists. For example:\n\nstylistID IN (2, 5, 7)",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct description of use of IN\n\nAccept correct code as alternative to description",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "SQL",
+          "description": "Describe the implementation of a subquery using the IN logical operator.",
+          "context": "The missing search criteria labelled D applies to a subquery.",
+          "question_text": "Describe how the logical operator IN could be used in the implementation of the search criteria for the subquery.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(d)(i)"]
+        },
+        {
+          "question_id": "8(e)",
+          "qp_bounds": [
+            {
+              "page": 14,
+              "top": 5,
+              "bottom": 78
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 9,
+              "top": 76,
+              "bottom": 93
+            }
+          ],
+          "expected_response": "Query Output: John Smith\n\nExplanation: For example:\nThe query will select the only record from the Appointment table that has no entry in the stylistID field. This record has a customerID of 1 which matches the customer name in the expected output.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for query output\n1 mark for explanation of how this output would be generated.",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "SQL",
+          "description": "Interpret the output of an SQL SELECT statement using wildcards and logical operators.",
+          "context": "Test data in the Customer and Appointment tables is shown below.\n\n**Customer**\n| cLastName | cFirstName | contactNumber | customerID |\n|---|---|---|---|\n| Smith | John | 01632774488 | 1 |\n| Ali | Muhammad | 01632776655 | 2 |\n| McMillan | Arthur | 07709223344 | 3 |\n| Doherty | Lesley | 07141189100 | 4 |\n\n**Appointment**\n| appDate | appTime | customerID | stylistID | treatmentID |\n|---|---|---|---|---|\n| 2022-01-10 | 09:00:00 | 1 | | 1 |\n| 2022-31-12 | 09:00:00 | 2 | 1 | 1 |\n| 2022-02-01 | 16:00:00 | 2 | 2 | 1 |\n| 2022-01-10 | 14:00:00 | 1 | 3 | 2 |\n\nThe test plan for the database includes the following query.\n\n\"\"\"sql\nSELECT cFirstName, cLastName\nFROM Customer, Appointment\nWHERE Customer.customerID = \nAppointment.customerID\nAND stylistID NOT LIKE \"*\";\n\"\"\"",
+          "question_text": "State the expected output of this query and explain your answer.",
+          "answer_template_md": "Expected output:\n<input (1)>\n\nExplanation:\n<input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(f)(i)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 5,
+              "bottom": 77
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 9,
+              "bottom": 18
+            }
+          ],
+          "expected_response": "During final testing, all tasks required to satisfy the test case are carried out by one of the development team who adopts the persona described.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for final testing\n1 mark for description",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Describe, exemplify and implement the following for SDD, DDD and WDD:",
+          "description": "Identify and describe usability testing methods involving the use of personas and test cases.",
+          "context": "Once developed, all aspects of the website will be tested.\n\nThe test plan for the completed website includes the persona and test case described below.\n\n| Persona | Test Case |\n|---|---|\n| Lesley is a 27-year-old who likes to make regular bookings to have her hair coloured every 12 weeks. | Log on to the system using customer ID 4. Make a booking for a hair colouring treatment on 22nd July 2022 and a follow-up booking 12 weeks later. |\n\nSome screen shots resulting from this section of testing are shown below:\n\n**introductory screen**\nContains LOG ON and REGISTER buttons. Note: \"Log in using your customer ID or your contact number.\"\n\n**appointment date screen**\nShows \"Welcome Lesley\", a date picker set to \"22 Jul 2022\", and a dropdown for Stylist Available with the note \"Leave blank if no preference\".\n\n**treatment screen**\nShows the Treatment required dropdown being used, with options: Trim, Hair Colouring, and Cut.",
+          "question_text": "Name and describe the type of testing illustrated above.",
+          "answer_template_md": "Name: <input (1)>\nDescription: <input (2)>",
+          "extra_context": null
+        },
+        {
+          "question_id": "8(f)(ii)",
+          "qp_bounds": [
+            {
+              "page": 15,
+              "top": 76,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 10,
+              "top": 18,
+              "bottom": 34
+            }
+          ],
+          "expected_response": "The solution shown is not fit for purpose because there is no option to make a follow-up booking so each booking needs to be made individually.\n\nThe solution shown is fit for purpose since it is possible to book a follow-up appointment by making an entirely new appointment.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for indicating that solution is not fit for purpose together with a supporting reason\nOR\n1 mark for indicating that solution is fit for purpose together with a supporting reason",
+          "exam_section": "SECTION 2 \u2014 DATABASE DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Database design and development",
+          "course_subsection": "Evaluate solution at this level in terms of:",
+          "description": "Evaluate a software solution's fitness for purpose based on provided test results and user interfaces.",
+          "context": "The test plan for the completed website includes the following persona and test case:\n\n| Persona | Test Case |\n|---|---|\n| Lesley is a 27-year-old who likes to make regular bookings to have her hair coloured every 12 weeks. | Log on to the system using customer ID 4. Make a booking for a hair colouring treatment on 22nd July 2022 and a follow-up booking 12 weeks later. |",
+          "question_text": "Explain whether the solution shown is fit for purpose.",
+          "answer_template_md": null,
+          "extra_context": ["Q8(f)(i)"]
+        }
+      ]
+    },
+    {
+      "question_id": "9",
+      "question_number": 9,
+      "question_context": "EcoVenture is a walking club. The club website allows registered walkers to record details about walking routes they complete. Data about the walkers and their completed walking routes is stored in an online database.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["9"],
+      "qp_top": {
+        "page": 17,
+        "top": 13
+      },
+      "subquestions": [
+        {
+          "question_id": "9",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 13,
+              "bottom": 60
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 12,
+              "bottom": 24
+            }
+          ],
+          "expected_response": "'<tr> \n<td>'.$walker['walkerID']. \n'</td>\n<td>'.$walker['walkerName']\n. '</td>\n</tr>';",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for two <td>...</td> pairs within <tr> ... </tr>\n1 mark for correct use of array and field names in correct sequence to match heading already displayed by code provided.",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "PHP",
+          "description": "Implement PHP code to retrieve data from a result set and display it within HTML table row elements.",
+          "context": "The Walker table has four attributes listed below:\n\n\"\"\"text\nWalker ( walkerID, walkerName, walkerExperience, walkerDOB )\n\"\"\"\n\nDuring processing, the details stored in the Walker table have been retrieved and stored temporarily in a PHP variable called $tableData. An extract from the PHP for this process is shown below.\n\n\"\"\"text\n...\nLine 44    echo \"<table border = \\\"2\\\">\n           <tr>\n           <th>Walker ID</th>\n           <th>Walker Name</th>\n           </tr>\";\nLine 45    while ($walker = mysqli_fetch_array($tableData))\nLine 46    {\nLine 47        // display walker details in HTML table\nLine 48        echo ___;\nLine 49    }\nLine 50    echo \"</table>\";\n...\n\"\"\"",
+          "question_text": "Write the PHP statement used in Line 48 to display the details of the walkers.",
+          "answer_template_md": "echo <input>;",
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "10",
+      "question_number": 10,
+      "question_context": "The following question relates to the use of PHP functions in the development of a website login system.",
+      "subquestion_count": 1,
+      "subquestion_ids": ["10"],
+      "qp_top": {
+        "page": 17,
+        "top": 58
+      },
+      "subquestions": [
+        {
+          "question_id": "10",
+          "qp_bounds": [
+            {
+              "page": 17,
+              "top": 58,
+              "bottom": 66
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 24,
+              "bottom": 39
+            }
+          ],
+          "expected_response": "Session variables are used to enable a website to retain information from one page to another.\n\nsession_start() used when user logs in to store user login details\n\nsession_destroy() used at logout to remove any stored data",
+          "max_mark": 3,
+          "additional_guidance": "1 mark for use of session variables to share values across pages of the website\n1 mark for accurate description of session_start() function\n1 mark for accurate description of session_destroy() function",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "PHP",
+          "description": "Explain the functions of starting and destroying user sessions within a server-side web application.",
+          "context": "",
+          "question_text": "Explain the use of session_start() and session_destroy() functions when using PHP to create a login system for a website.",
+          "answer_template_md": null,
+          "extra_context": null
+        }
+      ]
+    },
+    {
+      "question_id": "11",
+      "question_number": 11,
+      "question_context": "Hair by Harvey is a hair salon. A team of developers is creating a database-driven website to allow customers to book appointments for treatments at the salon.",
+      "subquestion_count": 8,
+      "subquestion_ids": [
+        "11(a)(i)",
+        "11(a)(ii)",
+        "11(b)",
+        "11(c)",
+        "11(d)",
+        "11(e)",
+        "11(f)(i)",
+        "11(f)(ii)"
+      ],
+      "qp_top": {
+        "page": 18,
+        "top": 5
+      },
+      "subquestions": [
+        {
+          "question_id": "11(a)(i)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 5,
+              "bottom": 23
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 39,
+              "bottom": 49
+            }
+          ],
+          "expected_response": "Legal feasibility\n\nThe description makes refers to personal data that would be stored by the system and this has an implication for GDPR.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for correct type of feasibility with reason\n\nNote: mark should not be awarded if no justification is provided",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Describe, exemplify and implement research for:",
+          "description": "Identify and justify a specific type of feasibility study based on project requirements.",
+          "context": "Part of the booking process requires a new customer to register before making an appointment. When registering, customers must provide their full name and contact telephone number.",
+          "question_text": "Name the type of feasibility study that is highlighted in the requirements for this part of the booking system. Justify your answer.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(a)(ii)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 22,
+              "bottom": 61
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 49,
+              "bottom": 55
+            }
+          ],
+          "expected_response": "This shows that the Registered User actor is a form of the User actor and will inherit all of its characteristics.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for the correct description",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Describe, exemplify and implement Unified Modelling Language (UML):",
+          "description": "Interpret the relationship between actors, such as generalization, within a UML use case diagram.",
+          "context": "Part of the use case diagram is shown.\n\n\"\"\"plantuml\n@startuml\nleft to right direction\nactor user\nactor \"registered user\" as reg_user\nreg_user -up-|> user\nrectangle \" \" {\n  (browse site) as UC1\n  (register) as UC2\n  (make appointment) as UC3\n  (modify appointment) as UC4\n}\nuser -- UC1\nuser -- UC2\nreg_user -- UC3\nreg_user -- UC4\n@enduml\n\"\"\"",
+          "question_text": "Describe the relationship between the actors in the diagram.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(b)",
+          "qp_bounds": [
+            {
+              "page": 18,
+              "top": 60,
+              "bottom": 83
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 55,
+              "bottom": 68
+            }
+          ],
+          "expected_response": "$apptID = $_GET[\"apptID\"];",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for use of $_GET\n1 mark for assignment to PHP variable using correct form element names\n\nNote: accept alternative PHP variable name",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "PHP",
+          "description": "Implement server-side processing to extract and assign values from an HTML form to variables.",
+          "context": "Customers who want to modify an existing appointment must enter the appointmentID in a HTML form. The code for this HTML form is shown below.\n\n\"\"\"text\nLine 1 <form action = \"modifyAppt.php\" method = \"GET\">\nLine 2 Appointment ID: <input type=\"text\" name=\"apptID\" />\nLine 3 <input type=\"submit\" value=\"Modify Appointment\">\nLine 4 </form >\n\"\"\"",
+          "question_text": "Write the PHP code for the file modifyAppt.php to assign the form data to suitable server-side variables.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(c)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 4,
+              "bottom": 31
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 11,
+              "top": 68,
+              "bottom": 93
+            }
+          ],
+          "expected_response": "$servername = \"db.hbh.com\"\n$username = \"Harvey\"\n$password = \"\u00a3dxG67*\"\n$dbase = \"hairbyharvey\"\n\n$conn = mysqli_connect($servername, $username, $password, $dbase)\n\nAcceptable alternative:\n$conn = mysqli_connect(\"db.hbh.com\", \"Harvey\", \"\u00a3dxG67*\", \"hairbyharvey\")",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for correct use of mysqli_connect() to assign connection to $conn variable\n1 mark for parameters in correct order (server, user, password, database)\n\nNote: accept alternative PHP variable names\n\nAlso: accept alternative solution that doesn't assign connection credentials to PHP variables",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "PHP",
+          "description": "Implement PHP code to establish a connection with an external database server using specific credentials.",
+          "context": "The website connects to an external database server using the following credentials.\n\n* Username: Harvey\n* Password: \u00a3dxG67*\n* Server: db.hbh.com\n* Database: hairbyharvey",
+          "question_text": "Write the PHP code used to establish a connection with the database server using a variable called $conn.",
+          "answer_template_md": "$conn = <input>",
+          "extra_context": null
+        },
+        {
+          "question_id": "11(d)",
+          "qp_bounds": [
+            {
+              "page": 19,
+              "top": 30,
+              "bottom": 79
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 9,
+              "bottom": 30
+            }
+          ],
+          "expected_response": "Line 3\nmysqli_query($conn, $sql);\n\nLine 5\nmysqli_num_rows($result);",
+          "max_mark": 4,
+          "additional_guidance": "1 mark for mysqli_query()\n1 mark for ($conn, $sql) arguments with mysqli_query()\n1 mark for mysqli_num_rows()\n1 mark for $result argument with mysqli_num_rows()",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "PHP",
+          "description": "Implement server-side logic to execute an SQL query and verify the number of returned records.",
+          "context": "The database table called Stylist is used to store details of all stylists who work in the salon. Sample data from the Stylist table is shown below.\n\n| stylistID | sFirstName | sLastName | ratePerHour |\n|---|---|---|---|\n| 1 | Harry | McCann | 14.25 |\n| 2 | Tina | Reid | 15.00 |\n| 3 | Jeremy | Gerrard | 14.50 |\n| ... | ... | ... | ... |\n\nA query is used to display the full name of all stylists who earn at least \u00a314.50 per hour.\n\nThe incomplete PHP code used to execute this query and display the results is shown below.\n\n\"\"\"text\nLine 1 $sql = \"SELECT sFirstName, sLastName FROM Stylist WHERE ratePerHour >= 14.50\";\nLine 2 // execute query and store results in $result\nLine 3 $result = ___ ;\nLine 4 // check query has returned at least one row of data\nLine 5 if ( ___ > 0 {\nLine 6 // process each row of data\n... \n\"\"\"",
+          "question_text": "Write the PHP code needed to complete Line 3 and Line 5.",
+          "answer_template_md": "Line 3: $result = <input (1)> ;\nLine 5: if ( <input (2)> > 0 {",
+          "extra_context": null
+        },
+        {
+          "question_id": "11(e)",
+          "qp_bounds": [
+            {
+              "page": 20,
+              "top": 5,
+              "bottom": 62
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 29,
+              "bottom": 60
+            }
+          ],
+          "expected_response": "Use @media print instead of @media screen. Change the background colour from light grey to white, remove the second image and reduce the size of the font used to display the heading.\n\nSample Code:\n@media print {\n  body { background-color: white }\n  .mirrorImg { width: 200px; height: 200px }\n  .combImg { display: none }\n  .heading { font-family: Arabic; font-size: 12px }\n}",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for use of @media print rather than @media screen\n\n1 mark for additional changes needed to produce the paper output. A minimum of two of the following must be included:\n- changing background colour to white or none\n- removing the second image\n- changing the font size in the heading\n\nAccept marks for correct code as alternative to a description",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "CSS",
+          "description": "Describe the adaptation of responsive web designs for print media using CSS media queries.",
+          "context": "The website will be used to output data to tablets and A4 paper. The planned layout for both forms of output media is shown below.\n\n* **planned layout of tablet output**: 800 px width, 1024 px height. Branding and heading \"Hair by Harvey\" with a comb icon are positioned on the top left.\n* **planned layout of A4 paper output**: Branding and heading \"Hair by Harvey\" with a comb icon are positioned on the top right.\n\nThe CSS used to create the tablet layout is shown below.\n\n\"\"\"css\n@media screen and (max-width:800px) {\nbody { background-color: light-grey }\n.mirrorImg { width: 200px; height: 200px }\n.combImg { width: 200px; height: 200px }\n.heading { font-family: Arabic; font-size: 32px }\n}\n\"\"\"",
+          "question_text": "Describe how the CSS could be adapted to produce the layout for paper output.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(f)(i)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 5,
+              "bottom": 76
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 60,
+              "bottom": 69
+            }
+          ],
+          "expected_response": "During final testing, all tasks required to satisfy the test case are carried out by one of the development team who adopts the persona described.",
+          "max_mark": 2,
+          "additional_guidance": "1 mark for final testing\n1 mark for description",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Describe, exemplify and implement the following for SDD, DDD and WDD:",
+          "description": "Identify and describe usability testing methods involving the use of personas and test cases.",
+          "context": "Once developed, all aspects of the website will be tested. The test plan for the completed website includes the persona and test case described below.\n\n| Persona | Test Case |\n|---|---|\n| Lesley is a 27-year-old who likes to make regular bookings to have her hair coloured every 12 weeks. | Log on to the system using customer ID 4. Make a booking for a hair colouring treatment on 22nd July 2022 and a follow-up booking 12 weeks later. |\n\nSome screen shots resulting from this section of testing are shown below:\n* **Introductory screen**: Shows \"Hair by Harvey APPOINTMENT BOOKING\" with buttons for \"LOG IN\" and \"REGISTER\".\n* **Appointment date**: Shows \"Welcome Lesley\", \"Date of Appointment: 22 Jul 2022\", and dropdowns for \"Stylist Available\" and \"Treatment required\".\n* **Treatment**: Shows the \"Treatment required\" dropdown open with options \"Trim\", \"Hair Colouring\", and \"Cut\", with \"Hair Colouring\" highlighted.",
+          "question_text": "Name and describe the type of testing illustrated above.",
+          "answer_template_md": null,
+          "extra_context": null
+        },
+        {
+          "question_id": "11(f)(ii)",
+          "qp_bounds": [
+            {
+              "page": 21,
+              "top": 76,
+              "bottom": 81
+            }
+          ],
+          "mi_bounds": [
+            {
+              "page": 12,
+              "top": 69,
+              "bottom": 85
+            }
+          ],
+          "expected_response": "The solution shown is not fit for purpose because there is no option to make a follow-up booking so each booking needs to be made individually.\n\nThe solution shown is fit for purpose since it is possible to book a follow-up appointment by making an entirely new appointment.",
+          "max_mark": 1,
+          "additional_guidance": "1 mark for indicating that solution is not fit for purpose together with a supporting reason that refers to the evidence provided\nOR\n1 mark for indicating that solution is fit for purpose together with a supporting reason",
+          "exam_section": "SECTION 3 \u2014 WEB DESIGN AND DEVELOPMENT \u2014 20 marks",
+          "course_section": "Web design and development",
+          "course_subsection": "Evaluate solution at this level in terms of:",
+          "description": "Evaluate a software solution's fitness for purpose based on provided test results and user interfaces.",
+          "context": "",
+          "question_text": "Explain whether the solution shown is fit for purpose.",
+          "answer_template_md": null,
+          "extra_context": ["Q11(f)(i)"]
+        }
+      ]
+    }
+  ]
+}
